@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>App Criterios de Referencia CCSS · AS Corredores</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <header class="hero">
+      <div class="hero__content">
+        <span class="badge">MVP clínico avanzado · Área de Salud Corredores</span>
+        <h1>Criterios de referencia CCSS</h1>
+        <p>
+          Búsqueda rápida por patología, condición clínica o especialidad. Incluye semáforo,
+          checklist de calidad de referencia y texto sugerido para copiar en EDUS.
+        </p>
+      </div>
+      <div class="hero__panel">
+        <div class="metric">
+          <span id="totalCriteria">0</span>
+          <small>criterios cargados</small>
+        </div>
+        <div class="metric">
+          <span id="totalSpecialties">0</span>
+          <small>especialidades</small>
+        </div>
+      </div>
+    </header>
+
+    <section class="controls" aria-label="Búsqueda y filtros">
+      <div class="search-card">
+        <label for="searchInput">Buscar condición clínica, diagnóstico o requisito</label>
+        <div class="search-row">
+          <input id="searchInput" type="search" placeholder="Ej.: cefalea, lumbalgia, pterigión, depresión, ictus..." autocomplete="off" />
+          <button id="clearBtn" type="button">Limpiar</button>
+        </div>
+      </div>
+
+      <div class="filters">
+        <label>
+          Especialidad
+          <select id="specialtyFilter">
+            <option value="">Todas</option>
+          </select>
+        </label>
+        <label>
+          Prioridad
+          <select id="priorityFilter">
+            <option value="">Todas</option>
+            <option value="urgente">Urgente / Emergencias</option>
+            <option value="prioridad">Prioridad</option>
+            <option value="cupo">A cupo</option>
+            <option value="no referir">No referir / Manejo local</option>
+          </select>
+        </label>
+      </div>
+    </section>
+
+    <main class="layout">
+      <section class="results-panel">
+        <div class="section-title">
+          <h2>Resultados</h2>
+          <span id="resultCount">0 encontrados</span>
+        </div>
+        <div id="results" class="results-grid"></div>
+      </section>
+
+      <aside class="detail-panel" id="detailPanel">
+        <div class="empty-state">
+          <h2>Seleccione un criterio</h2>
+          <p>Verá criterios clínicos, requisitos mínimos, checklist y texto para EDUS.</p>
+        </div>
+      </aside>
+    </main>
+
+    <footer class="footer">
+      <p>
+        Herramienta local de apoyo clínico. No sustituye el criterio profesional ni la normativa vigente.
+        Validar con la red de servicios correspondiente antes de implementación formal.
+      </p>
+    </footer>
+  </div>
+
+  <script src="criteria-data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
