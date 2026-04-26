@@ -1,0 +1,1565 @@
+[
+  {
+    "id": "mfc_hta_resistente",
+    "especialidad": "Medicina Familiar y Comunitaria",
+    "condicion": "Hipertensión arterial resistente o sospecha de secundaria",
+    "grupo_etario": "Adultos",
+    "cie10_sugeridos": [
+      "I10",
+      "I15"
+    ],
+    "nivel_referencia_sugerido": "Medicina Familiar / II nivel según red",
+    "severidad": [
+      {
+        "nivel": "Azul",
+        "criterio": "HTA controlada o ajustable en EBAIS",
+        "decision": "I nivel"
+      },
+      {
+        "nivel": "Naranja",
+        "criterio": "PA sobre meta con 3 antihipertensivos o 2 más diurético, con adherencia documentada",
+        "decision": "Medicina Familiar"
+      },
+      {
+        "nivel": "Rojo",
+        "criterio": "Crisis hipertensiva con daño de órgano blanco",
+        "decision": "Emergencias"
+      }
+    ],
+    "criterios_referencia": "Presión arterial por encima de meta pese a 3 antihipertensivos de diferentes clases, o dos antihipertensivos más diurético, con adherencia documentada. Paciente de difícil manejo o sospecha de HTA secundaria.",
+    "signos_alarma_urgencias": "Crisis hipertensiva con daño órgano blanco, déficit neurológico agudo, dolor torácico, disnea severa, edema agudo de pulmón.",
+    "examenes_laboratorio": "Perfil lipídico completo, hemograma, PFR, PFH, glicemia en ayunas, HbA1c si DM, electrolitos, CPK total/MB, pruebas tiroideas, EGO y proteinuria.",
+    "gabinete_requerido": "EKG y radiografía de tórax.",
+    "requisitos_expediente": "Cifras tensionales, técnica de medición, adherencia, fármacos/dosis, comorbilidades, daño órgano blanco y sospecha etiológica.",
+    "manejo_previo": "Optimización farmacológica, adherencia, estilo de vida y búsqueda de causas secundarias frecuentes.",
+    "alertas": [
+      "Falta EKG",
+      "Falta proteinuria/EGO",
+      "Validar adherencia antes de referir"
+    ],
+    "fuente": [
+      "LT.GM.DDSS-AAIP.29052022 Medicina Familiar y Comunitaria",
+      "EPSS/ECNT"
+    ]
+  },
+  {
+    "id": "mfc_dm2_descontrolada",
+    "especialidad": "Medicina Familiar y Comunitaria",
+    "condicion": "Diabetes mellitus tipo 2 de difícil control",
+    "grupo_etario": "Adultos",
+    "cie10_sugeridos": [
+      "E11"
+    ],
+    "nivel_referencia_sugerido": "Medicina Familiar / II nivel según red",
+    "severidad": [
+      {
+        "nivel": "Azul",
+        "criterio": "DM2 controlada o ajustable",
+        "decision": "I nivel"
+      },
+      {
+        "nivel": "Naranja",
+        "criterio": "HbA1c >8.5% por 6 meses pese a ajustes y/o insulina",
+        "decision": "Medicina Familiar"
+      },
+      {
+        "nivel": "Rojo",
+        "criterio": "Cetoacidosis, estado hiperosmolar o hipoglicemia severa",
+        "decision": "Emergencias"
+      }
+    ],
+    "criterios_referencia": "Glicemias por encima de meta pese a dos hipoglicemiantes orales y/o insulina. HbA1c >8.5% durante últimos 6 meses pese a ajustes e inicio de insulina.",
+    "signos_alarma_urgencias": "Cetoacidosis, estado hiperosmolar, hipoglicemia severa, deshidratación o alteración del sensorio.",
+    "examenes_laboratorio": "HbA1c, glicemia en ayunas, perfil lipídico, hemograma, PFR, electrolitos, EGO, proteinuria, pruebas tiroideas.",
+    "gabinete_requerido": "EKG y radiografía de tórax.",
+    "requisitos_expediente": "HbA1c seriadas, tratamiento actual/dosis, adherencia, técnica de insulina, comorbilidades y complicaciones.",
+    "manejo_previo": "Optimización farmacológica, insulinización si aplica, educación, adherencia, nutrición/PINEC si corresponde.",
+    "alertas": [
+      "Falta HbA1c reciente",
+      "Falta tratamiento/dosis",
+      "Validar técnica y adherencia"
+    ],
+    "fuente": [
+      "LT.GM.DDSS-AAIP.29052022 Medicina Familiar y Comunitaria",
+      "EPSS/ECNT"
+    ]
+  },
+  {
+    "id": "mfc_gastro_intermedio",
+    "especialidad": "Medicina Familiar y Comunitaria",
+    "condicion": "Patología gastrointestinal de complejidad intermedia",
+    "grupo_etario": "Adultos",
+    "cie10_sugeridos": [
+      "K59",
+      "K58",
+      "R63.4",
+      "B96.81",
+      "K76.0",
+      "K76.9",
+      "R13"
+    ],
+    "nivel_referencia_sugerido": "Medicina Familiar antes de Gastroenterología si no cumple criterio directo",
+    "severidad": [
+      {
+        "nivel": "Azul",
+        "criterio": "Funcional o manejable en I nivel",
+        "decision": "I nivel"
+      },
+      {
+        "nivel": "Naranja",
+        "criterio": "Diarrea/constipación crónica o SII tratado sin respuesta",
+        "decision": "Medicina Familiar"
+      },
+      {
+        "nivel": "Rojo",
+        "criterio": "Sangrado digestivo, abdomen agudo, obstrucción, pancreatitis aguda",
+        "decision": "Emergencias"
+      }
+    ],
+    "criterios_referencia": "Diarrea crónica, constipación crónica tras manejo, SII tratado sin respuesta, pérdida de peso >5% en 6 meses, H. pylori demostrado, hígado graso por US, hepatopatía crónica o disfagia predominante a líquidos.",
+    "signos_alarma_urgencias": "Hematemesis, melena, hematoquecia significativa, abdomen agudo, obstrucción, pancreatitis aguda, encefalopatía hepática.",
+    "examenes_laboratorio": "Hemograma, PFH, PFR, FIT/guayaco según caso, H. pylori, albúmina si pérdida de peso.",
+    "gabinete_requerido": "US abdominal, esofagograma, endoscopía previa o imagen según patología.",
+    "requisitos_expediente": "Síntomas, tiempo de evolución, manejo recibido, signos de alarma y estudios previos.",
+    "manejo_previo": "Manejo inicial en EBAIS según patología y documentación de respuesta.",
+    "alertas": [
+      "No referir Gastro si no hay criterio específico",
+      "Falta estudio inicial",
+      "Valorar Medicina Familiar como filtro resolutivo"
+    ],
+    "fuente": [
+      "LT.GM.DDSS-AAIP.29052022 Medicina Familiar y Comunitaria",
+      "LT.GM.DDSS-AAIP-23052025 Gastroenterología"
+    ]
+  },
+  {
+    "id": "gastro_erge",
+    "especialidad": "Gastroenterología",
+    "condicion": "ERGE / reflujo gastroesofágico / pirosis",
+    "grupo_etario": "Mayores de 13 años",
+    "cie10_sugeridos": [
+      "K21"
+    ],
+    "nivel_referencia_sugerido": "I nivel si sin alarma; Gastroenterología si >50 años o alarma",
+    "severidad": [
+      {
+        "nivel": "Azul",
+        "criterio": "<=50 años sin signos de alarma",
+        "decision": "I nivel"
+      },
+      {
+        "nivel": "Verde",
+        "criterio": ">50 años o signos de alarma",
+        "decision": "Gastroenterología"
+      },
+      {
+        "nivel": "Rojo",
+        "criterio": "Sangrado digestivo o obstrucción",
+        "decision": "Emergencias"
+      }
+    ],
+    "criterios_referencia": "No requiere endoscopía de rutina salvo signos de alarma o persona mayor de 50 años.",
+    "signos_alarma_urgencias": "Pérdida de peso, anemia, vómitos persistentes, sangre oculta positiva, hematemesis o melena.",
+    "examenes_laboratorio": "Hemograma, FIT/guayaco, albúmina/electrolitos si aplica.",
+    "gabinete_requerido": "Gastroscopía solo si criterios. No repetir esofagitis A/B; C/D según control especializado.",
+    "requisitos_expediente": "Edad, síntomas, tiempo de evolución, tratamiento IBP y signos de alarma.",
+    "manejo_previo": "IBP/antiácido según LOM y medidas higiénico-dietéticas.",
+    "alertas": [
+      "Este caso puede resolverse en I nivel si no hay alarma",
+      "No solicitar gastroscopía de rutina"
+    ],
+    "fuente": [
+      "LT.GM.DDSS-AAIP-23052025 Gastroenterología"
+    ]
+  },
+  {
+    "id": "gastro_dispepsia",
+    "especialidad": "Gastroenterología",
+    "condicion": "Dispepsia / síndrome ulceroso",
+    "grupo_etario": "Mayores de 13 años",
+    "cie10_sugeridos": [
+      "K30"
+    ],
+    "nivel_referencia_sugerido": "I nivel si sin alarma; Gastroenterología si >50 años o alarma",
+    "severidad": [
+      {
+        "nivel": "Azul",
+        "criterio": "<50 años sin alarma",
+        "decision": "I nivel"
+      },
+      {
+        "nivel": "Verde",
+        "criterio": ">50 años o FIT positivo/pérdida de peso/masa epigástrica",
+        "decision": "Gastroenterología"
+      },
+      {
+        "nivel": "Rojo",
+        "criterio": "Sangrado digestivo o síndrome pilórico",
+        "decision": "Emergencias"
+      }
+    ],
+    "criterios_referencia": "Indicar gastroscopía si edad >50 años o signos de alarma. La mayoría corresponde a trastorno funcional y no requiere gastroscopía.",
+    "signos_alarma_urgencias": "FIT/guayaco positivo, pérdida de peso objetiva, masa epigástrica, hematemesis, melena, síndrome pilórico.",
+    "examenes_laboratorio": "H. pylori en heces, hemograma, FIT/guayaco, albúmina si pérdida de peso.",
+    "gabinete_requerido": "Imagen si masa epigástrica. Gastroscopía si cumple criterio.",
+    "requisitos_expediente": "Epigastralgia/disconfort, H. pylori solicitado/tratado, tratamiento recibido y signos de alarma.",
+    "manejo_previo": "Control desencadenantes, tratamiento H. pylori si positivo e IBP según caso.",
+    "alertas": [
+      "Falta H. pylori",
+      "No cumple criterio de gastroscopía si sin alarma"
+    ],
+    "fuente": [
+      "LT.GM.DDSS-AAIP-23052025 Gastroenterología"
+    ]
+  },
+  {
+    "id": "gastro_anemia_fit",
+    "especialidad": "Gastroenterología",
+    "condicion": "Anemia crónica o sangre oculta positiva",
+    "grupo_etario": "Mayores de 13 años",
+    "cie10_sugeridos": [
+      "D50.9",
+      "D64.9",
+      "R19.5"
+    ],
+    "nivel_referencia_sugerido": "Gastroenterología si FIT/guayaco positivo; Emergencias si sangrado activo",
+    "severidad": [
+      {
+        "nivel": "Azul",
+        "criterio": "Anemia leve con causa evidente",
+        "decision": "I nivel"
+      },
+      {
+        "nivel": "Verde",
+        "criterio": "Anemia crónica + FIT/guayaco positivo",
+        "decision": "Gastroenterología"
+      },
+      {
+        "nivel": "Rojo",
+        "criterio": "Sangrado activo o anemia sintomática severa",
+        "decision": "Emergencias"
+      }
+    ],
+    "criterios_referencia": "Anemia microcítica hipocrómica o megaloblástica sin sangrado visible con FIT/guayaco positivo adjunto.",
+    "signos_alarma_urgencias": "Hematemesis, melena, hematoquecia, caída aguda de Hb, compromiso hemodinámico.",
+    "examenes_laboratorio": "FIT/guayaco, hemograma con índices, ferritina/índices férricos, B12, función renal/hepática.",
+    "gabinete_requerido": "Gastroscopía primero; colonoscopía si corresponde tras descartar origen alto.",
+    "requisitos_expediente": "Adjuntar FIT/guayaco y hemograma completo. Documentar estudios previos.",
+    "manejo_previo": "Estudio inicial de anemia y descarte de causas no digestivas.",
+    "alertas": [
+      "No referir anemia sin estudio inicial",
+      "Falta FIT/guayaco"
+    ],
+    "fuente": [
+      "LT.GM.DDSS-AAIP-23052025 Gastroenterología"
+    ]
+  },
+  {
+    "id": "gastro_higado_graso",
+    "especialidad": "Gastroenterología",
+    "condicion": "Hígado graso / hepatopatía crónica",
+    "grupo_etario": "Adultos",
+    "cie10_sugeridos": [
+      "K76.0",
+      "K74",
+      "K76.9"
+    ],
+    "nivel_referencia_sugerido": "I nivel si bajo riesgo; Gastroenterología si fibrosis avanzada sospechada",
+    "severidad": [
+      {
+        "nivel": "Azul",
+        "criterio": "Esteatosis por US con PFH normal y bajo riesgo",
+        "decision": "I nivel"
+      },
+      {
+        "nivel": "Naranja",
+        "criterio": "FIB-4 >2.67, elastografía >9.5 kPa, plaquetas <150 o AST/ALT >80",
+        "decision": "Gastroenterología"
+      },
+      {
+        "nivel": "Rojo",
+        "criterio": "Encefalopatía hepática, ascitis severa, sangrado variceal",
+        "decision": "Emergencias"
+      }
+    ],
+    "criterios_referencia": "Referir si FIB-4 alto >2.67 o intermedio con sospecha de fibrosis avanzada/cirrosis, elastografía >9.5 kPa, plaquetas <150 o AST/ALT >80.",
+    "signos_alarma_urgencias": "Encefalopatía hepática, ascitis grado 3, sangrado digestivo, coagulopatía severa.",
+    "examenes_laboratorio": "Hemograma, PFH, PFR, coagulación, glicemia, perfil lipídico, hepatitis B/C, Child-Pugh/MELD si hepatopatía.",
+    "gabinete_requerido": "US abdominal y elastografía si disponible.",
+    "requisitos_expediente": "IMC, DM/DLP, etilismo, FIB-4, laboratorios e imagen.",
+    "manejo_previo": "Pérdida de 10% del peso, control metabólico y suspensión de alcohol.",
+    "alertas": [
+      "No referir solo por esteatosis con PFH normal",
+      "Calcular FIB-4"
+    ],
+    "fuente": [
+      "LT.GM.DDSS-AAIP-23052025 Gastroenterología"
+    ]
+  },
+  {
+    "id": "nutricion_regla_general",
+    "especialidad": "Nutrición",
+    "condicion": "Requisitos generales de referencia a Nutrición",
+    "grupo_etario": "Todas las edades",
+    "cie10_sugeridos": [
+      "Z71.3"
+    ],
+    "nivel_referencia_sugerido": "I/II/III según lugar donde mantiene control y complejidad",
+    "severidad": [
+      {
+        "nivel": "Azul",
+        "criterio": "Condición manejable por educación y seguimiento local",
+        "decision": "I nivel"
+      },
+      {
+        "nivel": "Verde",
+        "criterio": "Cumple criterios con datos antropométricos/bioquímicos completos",
+        "decision": "Nutrición"
+      },
+      {
+        "nivel": "Naranja",
+        "criterio": "Comorbilidad compleja o ruta multidisciplinaria",
+        "decision": "II/III según red"
+      }
+    ],
+    "criterios_referencia": "Toda referencia debe incluir motivo, edad, diagnóstico, datos antropométricos, bioquímicos, clínicos, evolución, tratamiento establecido y recomendaciones.",
+    "signos_alarma_urgencias": "Inestabilidad clínica se atiende por ruta médica correspondiente, no como urgencia nutricional primaria.",
+    "examenes_laboratorio": "Bioquímica según patología: HbA1c/glicemia, perfil lipídico, renal, hepática, hemograma u otros.",
+    "gabinete_requerido": "Según patología.",
+    "requisitos_expediente": "Peso, talla, IMC/indicadores pediátricos, diagnóstico, evolución, tratamiento, laboratorio y control previo.",
+    "manejo_previo": "Educación y manejo inicial. Verificar control nutricional en últimos 3 años.",
+    "alertas": [
+      "Falta peso/talla/IMC",
+      "Falta laboratorio pertinente",
+      "Verifique si ya está en control de Nutrición"
+    ],
+    "fuente": [
+      "Lineamiento Nutrición L.GM.DDSS.ARSDT-CNN-01092025"
+    ]
+  },
+  {
+    "id": "nutricion_obesidad_pinec",
+    "especialidad": "Nutrición",
+    "condicion": "Obesidad / PINEC / ruta bariátrica",
+    "grupo_etario": "Adultos",
+    "cie10_sugeridos": [
+      "E66"
+    ],
+    "nivel_referencia_sugerido": "I nivel si hay nutricionista; II/III si mantiene control en ese nivel o ruta bariátrica",
+    "severidad": [
+      {
+        "nivel": "Azul",
+        "criterio": "Sobrepeso sin comorbilidad y sin intervención previa",
+        "decision": "I nivel"
+      },
+      {
+        "nivel": "Verde",
+        "criterio": "Obesidad I/II/III con comorbilidades o PINEC",
+        "decision": "Nutrición"
+      },
+      {
+        "nivel": "Naranja",
+        "criterio": "Candidato a cirugía bariátrica o reproducción asistida",
+        "decision": "Ruta multidisciplinaria/III"
+      }
+    ],
+    "criterios_referencia": "Obesidad grado I, II o III con o sin DM2, DLP o síndrome metabólico. Candidato a cirugía bariátrica debe participar en PINEC.",
+    "signos_alarma_urgencias": "Descompensación metabólica aguda: ruta médica/emergencias.",
+    "examenes_laboratorio": "Perfil lipídico, HbA1c/glicemia y laboratorios según comorbilidad.",
+    "gabinete_requerido": "Según ruta bariátrica.",
+    "requisitos_expediente": "Peso, talla, IMC, comorbilidades, evolución, manejo previo y participación PINEC.",
+    "manejo_previo": "Educación, dieta, actividad física, PINEC si aplica.",
+    "alertas": [
+      "No referir sin IMC",
+      "No referir sin manejo previo documentado"
+    ],
+    "fuente": [
+      "Lineamiento Nutrición L.GM.DDSS.ARSDT-CNN-01092025",
+      "EPSS/PINEC"
+    ]
+  },
+  {
+    "id": "uro_litiasis_colico",
+    "especialidad": "Urología",
+    "condicion": "Cólico renoureteral / litiasis urinaria",
+    "grupo_etario": "Adultos",
+    "cie10_sugeridos": [
+      "N20",
+      "N23"
+    ],
+    "nivel_referencia_sugerido": "I nivel si primer episodio no complicado; Urología si recurrente/confirmado; Emergencias si complicado",
+    "severidad": [
+      {
+        "nivel": "Azul",
+        "criterio": "Primer episodio no complicado, cálculo pequeño estable",
+        "decision": "I nivel"
+      },
+      {
+        "nivel": "Verde",
+        "criterio": "Segundo episodio o litiasis recurrente confirmada",
+        "decision": "Urología"
+      },
+      {
+        "nivel": "Rojo",
+        "criterio": "Sepsis, anuria, riñón único, trasplante, obstrucción bilateral o dolor intratable",
+        "decision": "Emergencias"
+      }
+    ],
+    "criterios_referencia": "Referir consulta externa si segundo episodio o recurrente, diagnóstico confirmado por imagen y estudios básicos.",
+    "signos_alarma_urgencias": "Riñón único/trasplantado, obstrucción bilateral, sepsis urinaria, anuria, función renal alterada, gestante, cólico intratable.",
+    "examenes_laboratorio": "EGO, urocultivo si aplica, función renal, calcio, ácido úrico.",
+    "gabinete_requerido": "US vías urinarias, Rx abdomen simple, pielograma según disponibilidad.",
+    "requisitos_expediente": "Número de episodios, dolor, Giordano, respuesta a tratamiento, laboratorios e imagen.",
+    "manejo_previo": "Analgesia, hidratación y manejo conservador si estable.",
+    "alertas": [
+      "Falta imagen",
+      "Falta función renal",
+      "Derivar emergencia si sepsis/anuria/dolor intratable"
+    ],
+    "fuente": [
+      "Protocolos Urología Región Brunca"
+    ]
+  },
+  {
+    "id": "uro_hematuria",
+    "especialidad": "Urología",
+    "condicion": "Hematuria",
+    "grupo_etario": "Adultos",
+    "cie10_sugeridos": [
+      "R31"
+    ],
+    "nivel_referencia_sugerido": "Urología si persistente sin causa; Nefrología si glomerular; Emergencias si anemizante",
+    "severidad": [
+      {
+        "nivel": "Azul",
+        "criterio": "Hematuria asociada a ITU confirmada",
+        "decision": "Tratar y reevaluar"
+      },
+      {
+        "nivel": "Verde",
+        "criterio": ">=3 eritrocitos/campo persistente sin causa",
+        "decision": "Urología"
+      },
+      {
+        "nivel": "Rojo",
+        "criterio": "Hematuria anemizante, coágulos con retención o inestabilidad",
+        "decision": "Emergencias"
+      }
+    ],
+    "criterios_referencia": "Hematuria confirmada >=3 eritrocitos/campo sin causa tras estudio inicial.",
+    "signos_alarma_urgencias": "Hematuria anemizante, coágulos, retención, compromiso hemodinámico.",
+    "examenes_laboratorio": "EGO, urocultivo, hemograma, coagulación, función renal.",
+    "gabinete_requerido": "US renal/vías urinarias, Rx o pielograma según criterio.",
+    "requisitos_expediente": "Confirmación, medicamentos, examen físico, estudios y causas descartadas.",
+    "manejo_previo": "Tratar ITU si cultivo positivo; valorar patrón glomerular.",
+    "alertas": [
+      "No referir sin EGO",
+      "Tratar ITU primero",
+      "Nefrología si patrón glomerular"
+    ],
+    "fuente": [
+      "Protocolos Urología Región Brunca"
+    ]
+  },
+  {
+    "id": "oftalmo_disminucion_visual",
+    "especialidad": "Oftalmología",
+    "condicion": "Disminución visual / pérdida visual",
+    "grupo_etario": "Todas las edades",
+    "cie10_sugeridos": [
+      "H54"
+    ],
+    "nivel_referencia_sugerido": "I nivel si refractivo simple; Oftalmología si progresiva; Emergencias si súbita",
+    "severidad": [
+      {
+        "nivel": "Azul",
+        "criterio": "Error refractivo simple",
+        "decision": "Optometría/I nivel"
+      },
+      {
+        "nivel": "Verde",
+        "criterio": "Disminución progresiva no aclarada",
+        "decision": "Oftalmología"
+      },
+      {
+        "nivel": "Rojo",
+        "criterio": "Pérdida visual súbita, dolor ocular severo o trauma",
+        "decision": "Emergencias"
+      }
+    ],
+    "criterios_referencia": "Referir si disminución visual progresiva, causa no clara, catarata funcional, glaucoma o retinopatía.",
+    "signos_alarma_urgencias": "Pérdida súbita, dolor severo, ojo rojo con baja visión, trauma, quemadura química.",
+    "examenes_laboratorio": "Según comorbilidad, HbA1c si diabético.",
+    "gabinete_requerido": "Agudeza visual, fondo de ojo si disponible, presión ocular si disponible.",
+    "requisitos_expediente": "Agudeza visual obligatoria, ojo afectado, evolución, dolor, secreción, trauma y manejo previo.",
+    "manejo_previo": "Descartar causa refractiva o infección simple.",
+    "alertas": [
+      "Falta agudeza visual",
+      "Pérdida visual súbita es emergencia"
+    ],
+    "fuente": [
+      "Criterios Oftalmología CCSS / flujogramas locales"
+    ]
+  },
+  {
+    "id": "orl_hipoacusia",
+    "especialidad": "Otorrinolaringología",
+    "condicion": "Hipoacusia persistente",
+    "grupo_etario": "Todas las edades",
+    "cie10_sugeridos": [
+      "H91"
+    ],
+    "nivel_referencia_sugerido": "I nivel si causa reversible; ORL si persistente/unilateral; III si neurosensorial severa",
+    "severidad": [
+      {
+        "nivel": "Azul",
+        "criterio": "Tapón cerumen o causa reversible",
+        "decision": "I nivel"
+      },
+      {
+        "nivel": "Verde",
+        "criterio": "Hipoacusia persistente o unilateral",
+        "decision": "ORL"
+      },
+      {
+        "nivel": "Naranja",
+        "criterio": "Neurosensorial severa/candidato a implante",
+        "decision": "III nivel"
+      }
+    ],
+    "criterios_referencia": "Hipoacusia persistente, progresiva, unilateral o con sospecha neurosensorial.",
+    "signos_alarma_urgencias": "Hipoacusia súbita, vértigo severo, síntomas neurológicos.",
+    "examenes_laboratorio": "No obligatorio de rutina.",
+    "gabinete_requerido": "Otoscopía, prueba auditiva/audiometría si disponible.",
+    "requisitos_expediente": "Otoscopía, lateralidad, evolución, síntomas asociados y manejo de causas reversibles.",
+    "manejo_previo": "Descartar tapón, otitis y causas reversibles.",
+    "alertas": [
+      "Falta otoscopía",
+      "Descartar tapón de cerumen"
+    ],
+    "fuente": [
+      "Criterios ORL CCSS"
+    ]
+  },
+  {
+    "id": "cardio_dolor_toracico",
+    "especialidad": "Cardiología",
+    "condicion": "Dolor torácico",
+    "grupo_etario": "Adultos",
+    "cie10_sugeridos": [
+      "R07.4",
+      "I20"
+    ],
+    "nivel_referencia_sugerido": "Emergencias si típico/agudo; Cardiología si estable con estudios",
+    "severidad": [
+      {
+        "nivel": "Azul",
+        "criterio": "Musculoesquelético claro",
+        "decision": "I nivel"
+      },
+      {
+        "nivel": "Verde",
+        "criterio": "Dolor atípico persistente con riesgo",
+        "decision": "Cardiología"
+      },
+      {
+        "nivel": "Rojo",
+        "criterio": "Dolor típico, disnea, diaforesis o sospecha IAM",
+        "decision": "Emergencias"
+      }
+    ],
+    "criterios_referencia": "Referir a Cardiología si dolor estable, riesgo cardiovascular o ECG alterado. Dolor típico agudo se deriva a Emergencias.",
+    "signos_alarma_urgencias": "Dolor opresivo, irradiado, diaforesis, disnea, síncope, hipotensión, ECG sugestivo.",
+    "examenes_laboratorio": "Perfil lipídico, glicemia/HbA1c, biomarcadores si ruta de emergencias.",
+    "gabinete_requerido": "EKG obligatorio; Rx tórax si aplica.",
+    "requisitos_expediente": "Características del dolor, factores de riesgo, ECG, signos vitales y tratamiento.",
+    "manejo_previo": "Estratificación de riesgo y manejo inicial según caso.",
+    "alertas": [
+      "Dolor torácico típico no va por consulta externa",
+      "Falta EKG"
+    ],
+    "fuente": [
+      "Criterios Cardiología / Medicina Familiar CCSS"
+    ]
+  },
+  {
+    "id": "ort_lumbalgia",
+    "especialidad": "Ortopedia / Fisiatría / Neurocirugía",
+    "condicion": "Lumbalgia",
+    "grupo_etario": "Adultos",
+    "cie10_sugeridos": [
+      "M54.5",
+      "M54.1",
+      "G83.4"
+    ],
+    "nivel_referencia_sugerido": "I nivel si mecánica; Medicina Familiar/Fisiatría si persistente; Ortopedia/Neuro si déficit; Emergencias si cauda equina",
+    "severidad": [
+      {
+        "nivel": "Azul",
+        "criterio": "Mecánica <6 semanas sin alarma",
+        "decision": "I nivel"
+      },
+      {
+        "nivel": "Verde",
+        "criterio": "Persistente >6 semanas con impacto funcional",
+        "decision": "Medicina Familiar/Fisiatría"
+      },
+      {
+        "nivel": "Naranja",
+        "criterio": "Radiculopatía severa o déficit",
+        "decision": "Ortopedia/Neuro"
+      },
+      {
+        "nivel": "Rojo",
+        "criterio": "Cauda equina, trauma mayor, fiebre o déficit progresivo",
+        "decision": "Emergencias"
+      }
+    ],
+    "criterios_referencia": "Referir si dolor persistente con limitación funcional, radiculopatía severa, déficit neurológico o sospecha estructural.",
+    "signos_alarma_urgencias": "Cauda equina, anestesia en silla de montar, retención/incontinencia, déficit progresivo, fiebre, trauma mayor.",
+    "examenes_laboratorio": "Según sospecha infecciosa/inflamatoria.",
+    "gabinete_requerido": "Rx/MRI según alarma y criterio; no imagen de rutina en lumbalgia mecánica simple.",
+    "requisitos_expediente": "Evolución, examen neurológico, fuerza/reflejos/sensibilidad, banderas rojas, manejo previo.",
+    "manejo_previo": "Analgesia, actividad, fisioterapia/educación según disponibilidad.",
+    "alertas": [
+      "Este caso puede resolverse en I nivel si sin alarma",
+      "Falta examen neurológico"
+    ],
+    "fuente": [
+      "Criterios musculoesqueléticos CCSS / Medicina Familiar"
+    ]
+  },
+  {
+    "id": "peds_anemia",
+    "especialidad": "Pediatría",
+    "condicion": "Anemia infantil",
+    "grupo_etario": "Niños y niñas",
+    "cie10_sugeridos": [
+      "D50.9",
+      "D64.9"
+    ],
+    "nivel_referencia_sugerido": "I nivel si leve; Pediatría si severa o no respuesta; Emergencias si inestable",
+    "severidad": [
+      {
+        "nivel": "Azul",
+        "criterio": "Anemia ferropénica leve/moderada con respuesta esperada",
+        "decision": "I nivel"
+      },
+      {
+        "nivel": "Naranja",
+        "criterio": "Hb <8 o no respuesta tras tratamiento adecuado",
+        "decision": "Pediatría"
+      },
+      {
+        "nivel": "Rojo",
+        "criterio": "Inestabilidad, sangrado o síntomas severos",
+        "decision": "Emergencias"
+      }
+    ],
+    "criterios_referencia": "Referir si anemia severa, no respuesta a tratamiento adecuado o sospecha etiología no nutricional.",
+    "signos_alarma_urgencias": "Compromiso hemodinámico, letargia, dificultad respiratoria, sangrado activo.",
+    "examenes_laboratorio": "Hemograma, ferritina/índices, reticulocitos según caso.",
+    "gabinete_requerido": "No obligatorio de rutina.",
+    "requisitos_expediente": "Hb, tratamiento con hierro, adherencia, evolución, alimentación y crecimiento.",
+    "manejo_previo": "Hierro oral, educación y control de laboratorio en tiempo indicado.",
+    "alertas": [
+      "Falta Hb",
+      "Falta adherencia/tratamiento documentado"
+    ],
+    "fuente": [
+      "EPSS niñez / flujogramas locales"
+    ]
+  },
+  {
+    "id": "saludmental_depresion",
+    "especialidad": "Psicología / Psiquiatría",
+    "condicion": "Depresión",
+    "grupo_etario": "Adolescentes y adultos",
+    "cie10_sugeridos": [
+      "F32",
+      "F33"
+    ],
+    "nivel_referencia_sugerido": "I nivel/Psicología si leve-moderada; Psiquiatría si severa/refractaria; Emergencias si riesgo agudo",
+    "severidad": [
+      {
+        "nivel": "Azul",
+        "criterio": "Síntomas leves, funcionalidad conservada",
+        "decision": "I nivel / Psicología"
+      },
+      {
+        "nivel": "Naranja",
+        "criterio": "Moderada-severa, refractaria o con deterioro funcional",
+        "decision": "Psiquiatría/Psicología según red"
+      },
+      {
+        "nivel": "Rojo",
+        "criterio": "Riesgo agudo de autolesión o psicosis",
+        "decision": "Emergencias"
+      }
+    ],
+    "criterios_referencia": "Referir si moderada-severa, refractaria, comorbilidad compleja o deterioro funcional.",
+    "signos_alarma_urgencias": "Riesgo agudo, psicosis, agitación severa o peligro para terceros.",
+    "examenes_laboratorio": "Según diagnóstico diferencial: TSH, hemograma u otros si aplica.",
+    "gabinete_requerido": "No aplica de rutina.",
+    "requisitos_expediente": "Evaluación mental, funcionalidad, evolución, tratamiento previo, red de apoyo y riesgo.",
+    "manejo_previo": "Intervención inicial, psicoeducación y tratamiento según competencia.",
+    "alertas": [
+      "Riesgo agudo no va por consulta externa",
+      "Falta evaluación de riesgo y funcionalidad"
+    ],
+    "fuente": [
+      "Lineamiento Psicología CCSS",
+      "Criterios Salud Mental"
+    ]
+  },
+  {
+    "id": "derma_lesion_sospechosa",
+    "especialidad": "Dermatología",
+    "condicion": "Lesión cutánea sospechosa de malignidad",
+    "grupo_etario": "Todas las edades",
+    "cie10_sugeridos": [
+      "C43",
+      "C44",
+      "D48.5"
+    ],
+    "nivel_referencia_sugerido": "Dermatología / III nivel si cáncer confirmado",
+    "severidad": [
+      {
+        "nivel": "Azul",
+        "criterio": "Lesión benigna típica",
+        "decision": "I nivel"
+      },
+      {
+        "nivel": "Naranja",
+        "criterio": "Lesión sospechosa, crecimiento, sangrado, cambio ABCDE",
+        "decision": "Dermatología"
+      },
+      {
+        "nivel": "Rojo",
+        "criterio": "Compromiso sistémico o infección severa",
+        "decision": "Emergencias"
+      }
+    ],
+    "criterios_referencia": "Lesión pigmentada o no pigmentada con crecimiento, sangrado, ulceración, cambios ABCDE o sospecha clínica.",
+    "signos_alarma_urgencias": "Celulitis severa, fascitis, angioedema o reacción cutánea severa.",
+    "examenes_laboratorio": "No obligatorio salvo sospecha sistémica.",
+    "gabinete_requerido": "Fotografías clínicas de calidad si teleconsulta; dermatoscopía si disponible.",
+    "requisitos_expediente": "Descripción, localización, tamaño, evolución, síntomas, fotos y antecedentes.",
+    "manejo_previo": "No retrasar referencia si sospecha oncológica.",
+    "alertas": [
+      "Falta descripción/foto",
+      "No retrasar sospecha de cáncer"
+    ],
+    "fuente": [
+      "Criterios Dermatología / HEP teleconsulta"
+    ]
+  },
+  {
+    "id": "add_001",
+    "especialidad": "Nutrición",
+    "condicion": "Embarazo con riesgo nutricional",
+    "grupo_etario": "Según condición",
+    "cie10_sugeridos": [
+      "O09",
+      "O24",
+      "O13"
+    ],
+    "nivel_referencia_sugerido": "Nutrición I/II/III según control prenatal",
+    "severidad": [
+      {
+        "nivel": "Azul",
+        "criterio": "Manejable en I nivel si leve y sin alarma",
+        "decision": "I nivel"
+      },
+      {
+        "nivel": "Naranja",
+        "criterio": "Persistente, compleja, refractaria o con requisitos completos",
+        "decision": "Nutrición I/II/III según control prenatal"
+      },
+      {
+        "nivel": "Rojo",
+        "criterio": "Signos de alarma o inestabilidad",
+        "decision": "Emergencias"
+      }
+    ],
+    "criterios_referencia": "Obesidad, HTA, DM/DMG, bajo peso, desnutrición o ganancia ponderal inadecuada.",
+    "signos_alarma_urgencias": "Inestabilidad clínica, compromiso sistémico, deterioro agudo o signos de alarma propios de la condición.",
+    "examenes_laboratorio": "Según patología y lineamiento aplicable.",
+    "gabinete_requerido": "Según patología y lineamiento aplicable.",
+    "requisitos_expediente": "Motivo, evolución, examen dirigido, manejo previo, estudios y justificación.",
+    "manejo_previo": "Manejo inicial en I nivel salvo urgencia o criterio de alta complejidad.",
+    "alertas": [
+      "Validar requisitos específicos",
+      "No referir sin manejo previo si aplica"
+    ],
+    "fuente": [
+      "Criterios consolidados RefiereCR / documentos CCSS adjuntos"
+    ]
+  },
+  {
+    "id": "add_002",
+    "especialidad": "Gastroenterología",
+    "condicion": "Disfagia",
+    "grupo_etario": "Según condición",
+    "cie10_sugeridos": [
+      "R13"
+    ],
+    "nivel_referencia_sugerido": "Gastroenterología; Emergencias si obstrucción completa",
+    "severidad": [
+      {
+        "nivel": "Azul",
+        "criterio": "Manejable en I nivel si leve y sin alarma",
+        "decision": "I nivel"
+      },
+      {
+        "nivel": "Naranja",
+        "criterio": "Persistente, compleja, refractaria o con requisitos completos",
+        "decision": "Gastroenterología; Emergencias si obstrucción completa"
+      },
+      {
+        "nivel": "Rojo",
+        "criterio": "Signos de alarma o inestabilidad",
+        "decision": "Emergencias"
+      }
+    ],
+    "criterios_referencia": "Disfagia con esofagograma alterado, signos de alarma o edad de riesgo.",
+    "signos_alarma_urgencias": "Inestabilidad clínica, compromiso sistémico, deterioro agudo o signos de alarma propios de la condición.",
+    "examenes_laboratorio": "Según patología y lineamiento aplicable.",
+    "gabinete_requerido": "Según patología y lineamiento aplicable.",
+    "requisitos_expediente": "Motivo, evolución, examen dirigido, manejo previo, estudios y justificación.",
+    "manejo_previo": "Manejo inicial en I nivel salvo urgencia o criterio de alta complejidad.",
+    "alertas": [
+      "Validar requisitos específicos",
+      "No referir sin manejo previo si aplica"
+    ],
+    "fuente": [
+      "Criterios consolidados RefiereCR / documentos CCSS adjuntos"
+    ]
+  },
+  {
+    "id": "add_003",
+    "especialidad": "Gastroenterología",
+    "condicion": "Diarrea crónica / sospecha EII",
+    "grupo_etario": "Según condición",
+    "cie10_sugeridos": [
+      "K52",
+      "K50",
+      "K51"
+    ],
+    "nivel_referencia_sugerido": "Medicina Familiar/Gastroenterología",
+    "severidad": [
+      {
+        "nivel": "Azul",
+        "criterio": "Manejable en I nivel si leve y sin alarma",
+        "decision": "I nivel"
+      },
+      {
+        "nivel": "Naranja",
+        "criterio": "Persistente, compleja, refractaria o con requisitos completos",
+        "decision": "Medicina Familiar/Gastroenterología"
+      },
+      {
+        "nivel": "Rojo",
+        "criterio": "Signos de alarma o inestabilidad",
+        "decision": "Emergencias"
+      }
+    ],
+    "criterios_referencia": "Diarrea >4 semanas con sangre, pérdida de peso, anemia o marcadores inflamatorios.",
+    "signos_alarma_urgencias": "Inestabilidad clínica, compromiso sistémico, deterioro agudo o signos de alarma propios de la condición.",
+    "examenes_laboratorio": "Según patología y lineamiento aplicable.",
+    "gabinete_requerido": "Según patología y lineamiento aplicable.",
+    "requisitos_expediente": "Motivo, evolución, examen dirigido, manejo previo, estudios y justificación.",
+    "manejo_previo": "Manejo inicial en I nivel salvo urgencia o criterio de alta complejidad.",
+    "alertas": [
+      "Validar requisitos específicos",
+      "No referir sin manejo previo si aplica"
+    ],
+    "fuente": [
+      "Criterios consolidados RefiereCR / documentos CCSS adjuntos"
+    ]
+  },
+  {
+    "id": "add_004",
+    "especialidad": "Urología",
+    "condicion": "APE elevado / sospecha cáncer próstata",
+    "grupo_etario": "Según condición",
+    "cie10_sugeridos": [
+      "R97.2",
+      "C61",
+      "N40"
+    ],
+    "nivel_referencia_sugerido": "Urología",
+    "severidad": [
+      {
+        "nivel": "Azul",
+        "criterio": "Manejable en I nivel si leve y sin alarma",
+        "decision": "I nivel"
+      },
+      {
+        "nivel": "Naranja",
+        "criterio": "Persistente, compleja, refractaria o con requisitos completos",
+        "decision": "Urología"
+      },
+      {
+        "nivel": "Rojo",
+        "criterio": "Signos de alarma o inestabilidad",
+        "decision": "Emergencias"
+      }
+    ],
+    "criterios_referencia": "APE >=3, tacto rectal sospechoso o velocidad de incremento significativa.",
+    "signos_alarma_urgencias": "Inestabilidad clínica, compromiso sistémico, deterioro agudo o signos de alarma propios de la condición.",
+    "examenes_laboratorio": "Según patología y lineamiento aplicable.",
+    "gabinete_requerido": "Según patología y lineamiento aplicable.",
+    "requisitos_expediente": "Motivo, evolución, examen dirigido, manejo previo, estudios y justificación.",
+    "manejo_previo": "Manejo inicial en I nivel salvo urgencia o criterio de alta complejidad.",
+    "alertas": [
+      "Validar requisitos específicos",
+      "No referir sin manejo previo si aplica"
+    ],
+    "fuente": [
+      "Criterios consolidados RefiereCR / documentos CCSS adjuntos"
+    ]
+  },
+  {
+    "id": "add_005",
+    "especialidad": "Urología",
+    "condicion": "Retención aguda de orina",
+    "grupo_etario": "Según condición",
+    "cie10_sugeridos": [
+      "R33"
+    ],
+    "nivel_referencia_sugerido": "Urología si resuelta; Emergencias si no resuelta",
+    "severidad": [
+      {
+        "nivel": "Azul",
+        "criterio": "Manejable en I nivel si leve y sin alarma",
+        "decision": "I nivel"
+      },
+      {
+        "nivel": "Naranja",
+        "criterio": "Persistente, compleja, refractaria o con requisitos completos",
+        "decision": "Urología si resuelta; Emergencias si no resuelta"
+      },
+      {
+        "nivel": "Rojo",
+        "criterio": "Signos de alarma o inestabilidad",
+        "decision": "Emergencias"
+      }
+    ],
+    "criterios_referencia": "Primer episodio resuelto requiere valoración; no resuelta o complicada es emergencia.",
+    "signos_alarma_urgencias": "Inestabilidad clínica, compromiso sistémico, deterioro agudo o signos de alarma propios de la condición.",
+    "examenes_laboratorio": "Según patología y lineamiento aplicable.",
+    "gabinete_requerido": "Según patología y lineamiento aplicable.",
+    "requisitos_expediente": "Motivo, evolución, examen dirigido, manejo previo, estudios y justificación.",
+    "manejo_previo": "Manejo inicial en I nivel salvo urgencia o criterio de alta complejidad.",
+    "alertas": [
+      "Validar requisitos específicos",
+      "No referir sin manejo previo si aplica"
+    ],
+    "fuente": [
+      "Criterios consolidados RefiereCR / documentos CCSS adjuntos"
+    ]
+  },
+  {
+    "id": "add_006",
+    "especialidad": "Oftalmología",
+    "condicion": "Glaucoma sospechado",
+    "grupo_etario": "Según condición",
+    "cie10_sugeridos": [
+      "H40"
+    ],
+    "nivel_referencia_sugerido": "Oftalmología; Emergencias si glaucoma agudo",
+    "severidad": [
+      {
+        "nivel": "Azul",
+        "criterio": "Manejable en I nivel si leve y sin alarma",
+        "decision": "I nivel"
+      },
+      {
+        "nivel": "Naranja",
+        "criterio": "Persistente, compleja, refractaria o con requisitos completos",
+        "decision": "Oftalmología; Emergencias si glaucoma agudo"
+      },
+      {
+        "nivel": "Rojo",
+        "criterio": "Signos de alarma o inestabilidad",
+        "decision": "Emergencias"
+      }
+    ],
+    "criterios_referencia": "PIO elevada, campo alterado o sospecha clínica.",
+    "signos_alarma_urgencias": "Inestabilidad clínica, compromiso sistémico, deterioro agudo o signos de alarma propios de la condición.",
+    "examenes_laboratorio": "Según patología y lineamiento aplicable.",
+    "gabinete_requerido": "Según patología y lineamiento aplicable.",
+    "requisitos_expediente": "Motivo, evolución, examen dirigido, manejo previo, estudios y justificación.",
+    "manejo_previo": "Manejo inicial en I nivel salvo urgencia o criterio de alta complejidad.",
+    "alertas": [
+      "Validar requisitos específicos",
+      "No referir sin manejo previo si aplica"
+    ],
+    "fuente": [
+      "Criterios consolidados RefiereCR / documentos CCSS adjuntos"
+    ]
+  },
+  {
+    "id": "add_007",
+    "especialidad": "Oftalmología",
+    "condicion": "Retinopatía diabética",
+    "grupo_etario": "Según condición",
+    "cie10_sugeridos": [
+      "E11.3",
+      "H36.0"
+    ],
+    "nivel_referencia_sugerido": "Oftalmología/III según severidad",
+    "severidad": [
+      {
+        "nivel": "Azul",
+        "criterio": "Manejable en I nivel si leve y sin alarma",
+        "decision": "I nivel"
+      },
+      {
+        "nivel": "Naranja",
+        "criterio": "Persistente, compleja, refractaria o con requisitos completos",
+        "decision": "Oftalmología/III según severidad"
+      },
+      {
+        "nivel": "Rojo",
+        "criterio": "Signos de alarma o inestabilidad",
+        "decision": "Emergencias"
+      }
+    ],
+    "criterios_referencia": "Alteraciones en fondo de ojo, edema macular o proliferativa.",
+    "signos_alarma_urgencias": "Inestabilidad clínica, compromiso sistémico, deterioro agudo o signos de alarma propios de la condición.",
+    "examenes_laboratorio": "Según patología y lineamiento aplicable.",
+    "gabinete_requerido": "Según patología y lineamiento aplicable.",
+    "requisitos_expediente": "Motivo, evolución, examen dirigido, manejo previo, estudios y justificación.",
+    "manejo_previo": "Manejo inicial en I nivel salvo urgencia o criterio de alta complejidad.",
+    "alertas": [
+      "Validar requisitos específicos",
+      "No referir sin manejo previo si aplica"
+    ],
+    "fuente": [
+      "Criterios consolidados RefiereCR / documentos CCSS adjuntos"
+    ]
+  },
+  {
+    "id": "add_008",
+    "especialidad": "ORL",
+    "condicion": "Rinosinusitis crónica/recurrente",
+    "grupo_etario": "Según condición",
+    "cie10_sugeridos": [
+      "J32"
+    ],
+    "nivel_referencia_sugerido": "ORL",
+    "severidad": [
+      {
+        "nivel": "Azul",
+        "criterio": "Manejable en I nivel si leve y sin alarma",
+        "decision": "I nivel"
+      },
+      {
+        "nivel": "Naranja",
+        "criterio": "Persistente, compleja, refractaria o con requisitos completos",
+        "decision": "ORL"
+      },
+      {
+        "nivel": "Rojo",
+        "criterio": "Signos de alarma o inestabilidad",
+        "decision": "Emergencias"
+      }
+    ],
+    "criterios_referencia": "Síntomas >12 semanas o >=4 episodios/año.",
+    "signos_alarma_urgencias": "Inestabilidad clínica, compromiso sistémico, deterioro agudo o signos de alarma propios de la condición.",
+    "examenes_laboratorio": "Según patología y lineamiento aplicable.",
+    "gabinete_requerido": "Según patología y lineamiento aplicable.",
+    "requisitos_expediente": "Motivo, evolución, examen dirigido, manejo previo, estudios y justificación.",
+    "manejo_previo": "Manejo inicial en I nivel salvo urgencia o criterio de alta complejidad.",
+    "alertas": [
+      "Validar requisitos específicos",
+      "No referir sin manejo previo si aplica"
+    ],
+    "fuente": [
+      "Criterios consolidados RefiereCR / documentos CCSS adjuntos"
+    ]
+  },
+  {
+    "id": "add_009",
+    "especialidad": "ORL",
+    "condicion": "Epistaxis recurrente",
+    "grupo_etario": "Según condición",
+    "cie10_sugeridos": [
+      "R04.0"
+    ],
+    "nivel_referencia_sugerido": "ORL; Emergencias si severa",
+    "severidad": [
+      {
+        "nivel": "Azul",
+        "criterio": "Manejable en I nivel si leve y sin alarma",
+        "decision": "I nivel"
+      },
+      {
+        "nivel": "Naranja",
+        "criterio": "Persistente, compleja, refractaria o con requisitos completos",
+        "decision": "ORL; Emergencias si severa"
+      },
+      {
+        "nivel": "Rojo",
+        "criterio": "Signos de alarma o inestabilidad",
+        "decision": "Emergencias"
+      }
+    ],
+    "criterios_referencia": "Sangrado recurrente o no controlado.",
+    "signos_alarma_urgencias": "Inestabilidad clínica, compromiso sistémico, deterioro agudo o signos de alarma propios de la condición.",
+    "examenes_laboratorio": "Según patología y lineamiento aplicable.",
+    "gabinete_requerido": "Según patología y lineamiento aplicable.",
+    "requisitos_expediente": "Motivo, evolución, examen dirigido, manejo previo, estudios y justificación.",
+    "manejo_previo": "Manejo inicial en I nivel salvo urgencia o criterio de alta complejidad.",
+    "alertas": [
+      "Validar requisitos específicos",
+      "No referir sin manejo previo si aplica"
+    ],
+    "fuente": [
+      "Criterios consolidados RefiereCR / documentos CCSS adjuntos"
+    ]
+  },
+  {
+    "id": "add_010",
+    "especialidad": "Cardiología",
+    "condicion": "Insuficiencia cardíaca sospechada",
+    "grupo_etario": "Según condición",
+    "cie10_sugeridos": [
+      "I50"
+    ],
+    "nivel_referencia_sugerido": "Cardiología/Medicina Interna; Emergencias si descompensada",
+    "severidad": [
+      {
+        "nivel": "Azul",
+        "criterio": "Manejable en I nivel si leve y sin alarma",
+        "decision": "I nivel"
+      },
+      {
+        "nivel": "Naranja",
+        "criterio": "Persistente, compleja, refractaria o con requisitos completos",
+        "decision": "Cardiología/Medicina Interna; Emergencias si descompensada"
+      },
+      {
+        "nivel": "Rojo",
+        "criterio": "Signos de alarma o inestabilidad",
+        "decision": "Emergencias"
+      }
+    ],
+    "criterios_referencia": "Disnea, edema, crépitos, galope, ingurgitación yugular.",
+    "signos_alarma_urgencias": "Inestabilidad clínica, compromiso sistémico, deterioro agudo o signos de alarma propios de la condición.",
+    "examenes_laboratorio": "Según patología y lineamiento aplicable.",
+    "gabinete_requerido": "Según patología y lineamiento aplicable.",
+    "requisitos_expediente": "Motivo, evolución, examen dirigido, manejo previo, estudios y justificación.",
+    "manejo_previo": "Manejo inicial en I nivel salvo urgencia o criterio de alta complejidad.",
+    "alertas": [
+      "Validar requisitos específicos",
+      "No referir sin manejo previo si aplica"
+    ],
+    "fuente": [
+      "Criterios consolidados RefiereCR / documentos CCSS adjuntos"
+    ]
+  },
+  {
+    "id": "add_011",
+    "especialidad": "Cardiología",
+    "condicion": "Arritmia documentada",
+    "grupo_etario": "Según condición",
+    "cie10_sugeridos": [
+      "I49"
+    ],
+    "nivel_referencia_sugerido": "Cardiología; Emergencias si inestable",
+    "severidad": [
+      {
+        "nivel": "Azul",
+        "criterio": "Manejable en I nivel si leve y sin alarma",
+        "decision": "I nivel"
+      },
+      {
+        "nivel": "Naranja",
+        "criterio": "Persistente, compleja, refractaria o con requisitos completos",
+        "decision": "Cardiología; Emergencias si inestable"
+      },
+      {
+        "nivel": "Rojo",
+        "criterio": "Signos de alarma o inestabilidad",
+        "decision": "Emergencias"
+      }
+    ],
+    "criterios_referencia": "Palpitaciones con ECG alterado o síntomas recurrentes.",
+    "signos_alarma_urgencias": "Inestabilidad clínica, compromiso sistémico, deterioro agudo o signos de alarma propios de la condición.",
+    "examenes_laboratorio": "Según patología y lineamiento aplicable.",
+    "gabinete_requerido": "Según patología y lineamiento aplicable.",
+    "requisitos_expediente": "Motivo, evolución, examen dirigido, manejo previo, estudios y justificación.",
+    "manejo_previo": "Manejo inicial en I nivel salvo urgencia o criterio de alta complejidad.",
+    "alertas": [
+      "Validar requisitos específicos",
+      "No referir sin manejo previo si aplica"
+    ],
+    "fuente": [
+      "Criterios consolidados RefiereCR / documentos CCSS adjuntos"
+    ]
+  },
+  {
+    "id": "add_012",
+    "especialidad": "Pediatría",
+    "condicion": "Asma no controlada",
+    "grupo_etario": "Según condición",
+    "cie10_sugeridos": [
+      "J45"
+    ],
+    "nivel_referencia_sugerido": "Pediatría; Emergencias si crisis grave",
+    "severidad": [
+      {
+        "nivel": "Azul",
+        "criterio": "Manejable en I nivel si leve y sin alarma",
+        "decision": "I nivel"
+      },
+      {
+        "nivel": "Naranja",
+        "criterio": "Persistente, compleja, refractaria o con requisitos completos",
+        "decision": "Pediatría; Emergencias si crisis grave"
+      },
+      {
+        "nivel": "Rojo",
+        "criterio": "Signos de alarma o inestabilidad",
+        "decision": "Emergencias"
+      }
+    ],
+    "criterios_referencia": "Mal control, exacerbaciones frecuentes u hospitalizaciones.",
+    "signos_alarma_urgencias": "Inestabilidad clínica, compromiso sistémico, deterioro agudo o signos de alarma propios de la condición.",
+    "examenes_laboratorio": "Según patología y lineamiento aplicable.",
+    "gabinete_requerido": "Según patología y lineamiento aplicable.",
+    "requisitos_expediente": "Motivo, evolución, examen dirigido, manejo previo, estudios y justificación.",
+    "manejo_previo": "Manejo inicial en I nivel salvo urgencia o criterio de alta complejidad.",
+    "alertas": [
+      "Validar requisitos específicos",
+      "No referir sin manejo previo si aplica"
+    ],
+    "fuente": [
+      "Criterios consolidados RefiereCR / documentos CCSS adjuntos"
+    ]
+  },
+  {
+    "id": "add_013",
+    "especialidad": "Pediatría",
+    "condicion": "Dolor torácico pediátrico",
+    "grupo_etario": "Según condición",
+    "cie10_sugeridos": [
+      "R07.4"
+    ],
+    "nivel_referencia_sugerido": "Pediatría/Cardiología; Emergencias si síncope o cuadro severo",
+    "severidad": [
+      {
+        "nivel": "Azul",
+        "criterio": "Manejable en I nivel si leve y sin alarma",
+        "decision": "I nivel"
+      },
+      {
+        "nivel": "Naranja",
+        "criterio": "Persistente, compleja, refractaria o con requisitos completos",
+        "decision": "Pediatría/Cardiología; Emergencias si síncope o cuadro severo"
+      },
+      {
+        "nivel": "Rojo",
+        "criterio": "Signos de alarma o inestabilidad",
+        "decision": "Emergencias"
+      }
+    ],
+    "criterios_referencia": "Persistente o con signos de alarma; Rx tórax y ECG si alarma.",
+    "signos_alarma_urgencias": "Inestabilidad clínica, compromiso sistémico, deterioro agudo o signos de alarma propios de la condición.",
+    "examenes_laboratorio": "Según patología y lineamiento aplicable.",
+    "gabinete_requerido": "Según patología y lineamiento aplicable.",
+    "requisitos_expediente": "Motivo, evolución, examen dirigido, manejo previo, estudios y justificación.",
+    "manejo_previo": "Manejo inicial en I nivel salvo urgencia o criterio de alta complejidad.",
+    "alertas": [
+      "Validar requisitos específicos",
+      "No referir sin manejo previo si aplica"
+    ],
+    "fuente": [
+      "Criterios consolidados RefiereCR / documentos CCSS adjuntos"
+    ]
+  },
+  {
+    "id": "add_014",
+    "especialidad": "Pediatría",
+    "condicion": "Retraso del desarrollo",
+    "grupo_etario": "Según condición",
+    "cie10_sugeridos": [
+      "R62"
+    ],
+    "nivel_referencia_sugerido": "Consulta riesgo del desarrollo/Pediatría",
+    "severidad": [
+      {
+        "nivel": "Azul",
+        "criterio": "Manejable en I nivel si leve y sin alarma",
+        "decision": "I nivel"
+      },
+      {
+        "nivel": "Naranja",
+        "criterio": "Persistente, compleja, refractaria o con requisitos completos",
+        "decision": "Consulta riesgo del desarrollo/Pediatría"
+      },
+      {
+        "nivel": "Rojo",
+        "criterio": "Signos de alarma o inestabilidad",
+        "decision": "Emergencias"
+      }
+    ],
+    "criterios_referencia": "Alteración persistente tras intervención inicial.",
+    "signos_alarma_urgencias": "Inestabilidad clínica, compromiso sistémico, deterioro agudo o signos de alarma propios de la condición.",
+    "examenes_laboratorio": "Según patología y lineamiento aplicable.",
+    "gabinete_requerido": "Según patología y lineamiento aplicable.",
+    "requisitos_expediente": "Motivo, evolución, examen dirigido, manejo previo, estudios y justificación.",
+    "manejo_previo": "Manejo inicial en I nivel salvo urgencia o criterio de alta complejidad.",
+    "alertas": [
+      "Validar requisitos específicos",
+      "No referir sin manejo previo si aplica"
+    ],
+    "fuente": [
+      "Criterios consolidados RefiereCR / documentos CCSS adjuntos"
+    ]
+  },
+  {
+    "id": "add_015",
+    "especialidad": "Ginecología",
+    "condicion": "Sangrado uterino anormal",
+    "grupo_etario": "Según condición",
+    "cie10_sugeridos": [
+      "N93"
+    ],
+    "nivel_referencia_sugerido": "Ginecología; Emergencias si abundante/inestable",
+    "severidad": [
+      {
+        "nivel": "Azul",
+        "criterio": "Manejable en I nivel si leve y sin alarma",
+        "decision": "I nivel"
+      },
+      {
+        "nivel": "Naranja",
+        "criterio": "Persistente, compleja, refractaria o con requisitos completos",
+        "decision": "Ginecología; Emergencias si abundante/inestable"
+      },
+      {
+        "nivel": "Rojo",
+        "criterio": "Signos de alarma o inestabilidad",
+        "decision": "Emergencias"
+      }
+    ],
+    "criterios_referencia": "Persistente, anemia, falla tratamiento, posmenopáusico o sospecha orgánica.",
+    "signos_alarma_urgencias": "Inestabilidad clínica, compromiso sistémico, deterioro agudo o signos de alarma propios de la condición.",
+    "examenes_laboratorio": "Según patología y lineamiento aplicable.",
+    "gabinete_requerido": "Según patología y lineamiento aplicable.",
+    "requisitos_expediente": "Motivo, evolución, examen dirigido, manejo previo, estudios y justificación.",
+    "manejo_previo": "Manejo inicial en I nivel salvo urgencia o criterio de alta complejidad.",
+    "alertas": [
+      "Validar requisitos específicos",
+      "No referir sin manejo previo si aplica"
+    ],
+    "fuente": [
+      "Criterios consolidados RefiereCR / documentos CCSS adjuntos"
+    ]
+  },
+  {
+    "id": "add_016",
+    "especialidad": "Ginecología",
+    "condicion": "Infertilidad",
+    "grupo_etario": "Según condición",
+    "cie10_sugeridos": [
+      "N97"
+    ],
+    "nivel_referencia_sugerido": "Ginecología/Reproducción",
+    "severidad": [
+      {
+        "nivel": "Azul",
+        "criterio": "Manejable en I nivel si leve y sin alarma",
+        "decision": "I nivel"
+      },
+      {
+        "nivel": "Naranja",
+        "criterio": "Persistente, compleja, refractaria o con requisitos completos",
+        "decision": "Ginecología/Reproducción"
+      },
+      {
+        "nivel": "Rojo",
+        "criterio": "Signos de alarma o inestabilidad",
+        "decision": "Emergencias"
+      }
+    ],
+    "criterios_referencia": ">=12 meses búsqueda; >=6 meses si >=35 años.",
+    "signos_alarma_urgencias": "Inestabilidad clínica, compromiso sistémico, deterioro agudo o signos de alarma propios de la condición.",
+    "examenes_laboratorio": "Según patología y lineamiento aplicable.",
+    "gabinete_requerido": "Según patología y lineamiento aplicable.",
+    "requisitos_expediente": "Motivo, evolución, examen dirigido, manejo previo, estudios y justificación.",
+    "manejo_previo": "Manejo inicial en I nivel salvo urgencia o criterio de alta complejidad.",
+    "alertas": [
+      "Validar requisitos específicos",
+      "No referir sin manejo previo si aplica"
+    ],
+    "fuente": [
+      "Criterios consolidados RefiereCR / documentos CCSS adjuntos"
+    ]
+  },
+  {
+    "id": "add_017",
+    "especialidad": "Neurología",
+    "condicion": "Cefalea compleja",
+    "grupo_etario": "Según condición",
+    "cie10_sugeridos": [
+      "R51"
+    ],
+    "nivel_referencia_sugerido": "Medicina Familiar/Neurología; Emergencias si súbita severa",
+    "severidad": [
+      {
+        "nivel": "Azul",
+        "criterio": "Manejable en I nivel si leve y sin alarma",
+        "decision": "I nivel"
+      },
+      {
+        "nivel": "Naranja",
+        "criterio": "Persistente, compleja, refractaria o con requisitos completos",
+        "decision": "Medicina Familiar/Neurología; Emergencias si súbita severa"
+      },
+      {
+        "nivel": "Rojo",
+        "criterio": "Signos de alarma o inestabilidad",
+        "decision": "Emergencias"
+      }
+    ],
+    "criterios_referencia": "Crónica, refractaria o con banderas rojas.",
+    "signos_alarma_urgencias": "Inestabilidad clínica, compromiso sistémico, deterioro agudo o signos de alarma propios de la condición.",
+    "examenes_laboratorio": "Según patología y lineamiento aplicable.",
+    "gabinete_requerido": "Según patología y lineamiento aplicable.",
+    "requisitos_expediente": "Motivo, evolución, examen dirigido, manejo previo, estudios y justificación.",
+    "manejo_previo": "Manejo inicial en I nivel salvo urgencia o criterio de alta complejidad.",
+    "alertas": [
+      "Validar requisitos específicos",
+      "No referir sin manejo previo si aplica"
+    ],
+    "fuente": [
+      "Criterios consolidados RefiereCR / documentos CCSS adjuntos"
+    ]
+  },
+  {
+    "id": "add_018",
+    "especialidad": "Neurología",
+    "condicion": "Epilepsia / convulsiones",
+    "grupo_etario": "Según condición",
+    "cie10_sugeridos": [
+      "G40",
+      "R56"
+    ],
+    "nivel_referencia_sugerido": "Neurología; Emergencias si primera convulsión activa o status",
+    "severidad": [
+      {
+        "nivel": "Azul",
+        "criterio": "Manejable en I nivel si leve y sin alarma",
+        "decision": "I nivel"
+      },
+      {
+        "nivel": "Naranja",
+        "criterio": "Persistente, compleja, refractaria o con requisitos completos",
+        "decision": "Neurología; Emergencias si primera convulsión activa o status"
+      },
+      {
+        "nivel": "Rojo",
+        "criterio": "Signos de alarma o inestabilidad",
+        "decision": "Emergencias"
+      }
+    ],
+    "criterios_referencia": "Crisis recurrentes o debut según estabilidad.",
+    "signos_alarma_urgencias": "Inestabilidad clínica, compromiso sistémico, deterioro agudo o signos de alarma propios de la condición.",
+    "examenes_laboratorio": "Según patología y lineamiento aplicable.",
+    "gabinete_requerido": "Según patología y lineamiento aplicable.",
+    "requisitos_expediente": "Motivo, evolución, examen dirigido, manejo previo, estudios y justificación.",
+    "manejo_previo": "Manejo inicial en I nivel salvo urgencia o criterio de alta complejidad.",
+    "alertas": [
+      "Validar requisitos específicos",
+      "No referir sin manejo previo si aplica"
+    ],
+    "fuente": [
+      "Criterios consolidados RefiereCR / documentos CCSS adjuntos"
+    ]
+  },
+  {
+    "id": "add_019",
+    "especialidad": "Paliativos",
+    "condicion": "Ingreso a Cuidados Paliativos",
+    "grupo_etario": "Según condición",
+    "cie10_sugeridos": [
+      "Z51.5"
+    ],
+    "nivel_referencia_sugerido": "Clínica Dolor y Cuidados Paliativos",
+    "severidad": [
+      {
+        "nivel": "Azul",
+        "criterio": "Manejable en I nivel si leve y sin alarma",
+        "decision": "I nivel"
+      },
+      {
+        "nivel": "Naranja",
+        "criterio": "Persistente, compleja, refractaria o con requisitos completos",
+        "decision": "Clínica Dolor y Cuidados Paliativos"
+      },
+      {
+        "nivel": "Rojo",
+        "criterio": "Signos de alarma o inestabilidad",
+        "decision": "Emergencias"
+      }
+    ],
+    "criterios_referencia": "Enfermedad avanzada, progresiva, incurable, síntomas intensos y pronóstico limitado.",
+    "signos_alarma_urgencias": "Inestabilidad clínica, compromiso sistémico, deterioro agudo o signos de alarma propios de la condición.",
+    "examenes_laboratorio": "Según patología y lineamiento aplicable.",
+    "gabinete_requerido": "Según patología y lineamiento aplicable.",
+    "requisitos_expediente": "Motivo, evolución, examen dirigido, manejo previo, estudios y justificación.",
+    "manejo_previo": "Manejo inicial en I nivel salvo urgencia o criterio de alta complejidad.",
+    "alertas": [
+      "Validar requisitos específicos",
+      "No referir sin manejo previo si aplica"
+    ],
+    "fuente": [
+      "Criterios consolidados RefiereCR / documentos CCSS adjuntos"
+    ]
+  },
+  {
+    "id": "add_020",
+    "especialidad": "Radiología",
+    "condicion": "Solicitud de estudio de gabinete",
+    "grupo_etario": "Según condición",
+    "cie10_sugeridos": [
+      "Z01.8"
+    ],
+    "nivel_referencia_sugerido": "Radiología según indicación",
+    "severidad": [
+      {
+        "nivel": "Azul",
+        "criterio": "Manejable en I nivel si leve y sin alarma",
+        "decision": "I nivel"
+      },
+      {
+        "nivel": "Naranja",
+        "criterio": "Persistente, compleja, refractaria o con requisitos completos",
+        "decision": "Radiología según indicación"
+      },
+      {
+        "nivel": "Rojo",
+        "criterio": "Signos de alarma o inestabilidad",
+        "decision": "Emergencias"
+      }
+    ],
+    "criterios_referencia": "Solicitar solo si cambia conducta y tiene indicación clínica documentada.",
+    "signos_alarma_urgencias": "Inestabilidad clínica, compromiso sistémico, deterioro agudo o signos de alarma propios de la condición.",
+    "examenes_laboratorio": "Según patología y lineamiento aplicable.",
+    "gabinete_requerido": "Según patología y lineamiento aplicable.",
+    "requisitos_expediente": "Motivo, evolución, examen dirigido, manejo previo, estudios y justificación.",
+    "manejo_previo": "Manejo inicial en I nivel salvo urgencia o criterio de alta complejidad.",
+    "alertas": [
+      "Validar requisitos específicos",
+      "No referir sin manejo previo si aplica"
+    ],
+    "fuente": [
+      "Criterios consolidados RefiereCR / documentos CCSS adjuntos"
+    ]
+  }
+]

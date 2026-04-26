@@ -1,89 +1,100 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>App Criterios de Referencia CCSS · AS Corredores</title>
-  <link rel="stylesheet" href="styles.css" />
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>RefiereCR v4</title>
+  <link rel="stylesheet" href="styles.css"/>
+  <link rel="manifest" href="manifest.json"/>
 </head>
 <body>
-  <div class="app-shell">
-    <header class="hero">
-      <div class="hero__content">
-        <span class="badge">MVP clínico avanzado · Área de Salud Corredores</span>
-        <h1>Criterios de referencia CCSS</h1>
-        <p>
-          Búsqueda rápida por patología, condición clínica o especialidad. Incluye semáforo,
-          checklist de calidad de referencia y texto sugerido para copiar en EDUS.
-        </p>
+<div class="app">
+  <header class="topbar">
+    <div class="brand">
+      <div class="logo">RCR</div>
+      <div>
+        <h1>RefiereCR</h1>
+        <p>Sistema de apoyo a la referencia – Área de Salud Corredores</p>
       </div>
-      <div class="hero__panel">
-        <div class="metric">
-          <span id="totalCriteria">0</span>
-          <small>criterios cargados</small>
-        </div>
-        <div class="metric">
-          <span id="totalSpecialties">0</span>
-          <small>especialidades</small>
-        </div>
-      </div>
-    </header>
+    </div>
+    <nav>
+      <button class="tab active" data-view="consulta">Consulta</button>
+      <button class="tab" data-view="dashboard">Dashboard</button>
+      <button class="tab" data-view="bitacora">Bitácora</button>
+      <button class="tab" data-view="config">Config</button>
+    </nav>
+  </header>
 
-    <section class="controls" aria-label="Búsqueda y filtros">
-      <div class="search-card">
-        <label for="searchInput">Buscar condición clínica, diagnóstico o requisito</label>
-        <div class="search-row">
-          <input id="searchInput" type="search" placeholder="Ej.: cefalea, lumbalgia, pterigión, depresión, ictus..." autocomplete="off" />
-          <button id="clearBtn" type="button">Limpiar</button>
-        </div>
-      </div>
+  <section class="hero">
+    <div>
+      <span>CCSS · EPSS · Criterios de referencia · Piloto institucional</span>
+      <h2>Motor clínico de apoyo a referencias</h2>
+      <p>Busca por patología o especialidad. RefiereCR sugiere severidad, CIE-10, ruta, alertas, checklist, texto EDUS y registra datos para análisis.</p>
+    </div>
+    <div class="metrics">
+      <div><b id="totalCriteria">0</b><small>criterios</small></div>
+      <div><b id="totalSpecialties">0</b><small>especialidades</small></div>
+    </div>
+  </section>
 
-      <div class="filters">
-        <label>
-          Especialidad
-          <select id="specialtyFilter">
-            <option value="">Todas</option>
-          </select>
-        </label>
-        <label>
-          Prioridad
-          <select id="priorityFilter">
-            <option value="">Todas</option>
-            <option value="urgente">Urgente / Emergencias</option>
-            <option value="prioridad">Prioridad</option>
-            <option value="cupo">A cupo</option>
-            <option value="no referir">No referir / Manejo local</option>
-          </select>
-        </label>
-      </div>
+  <main id="consulta" class="view active-view">
+    <section class="filters">
+      <label>Búsqueda clínica<input id="searchInput" placeholder="Ej.: HTA resistente, dispepsia, hematuria, cefalea..."></label>
+      <label>Especialidad<select id="specialtyFilter"><option value="">Todas</option></select></label>
+      <label>Ruta<select id="routeFilter"><option value="">Todas</option><option>Emergencias</option><option>Medicina Familiar</option><option>II nivel</option><option>III nivel</option><option>I nivel</option></select></label>
+      <button id="clearBtn">Limpiar</button>
     </section>
-
-    <main class="layout">
+    <section class="workspace">
       <section class="results-panel">
-        <div class="section-title">
-          <h2>Resultados</h2>
-          <span id="resultCount">0 encontrados</span>
-        </div>
-        <div id="results" class="results-grid"></div>
+        <div class="section-head"><h3>Resultados</h3><span id="resultCount">0</span></div>
+        <div id="results" class="results"></div>
       </section>
-
-      <aside class="detail-panel" id="detailPanel">
-        <div class="empty-state">
-          <h2>Seleccione un criterio</h2>
-          <p>Verá criterios clínicos, requisitos mínimos, checklist y texto para EDUS.</p>
-        </div>
+      <aside id="detailPanel" class="detail">
+        <div class="empty"><h3>Seleccione un criterio</h3><p>Verá severidad, CIE-10, requisitos, alertas, texto EDUS y fuente normativa.</p></div>
       </aside>
-    </main>
+    </section>
+  </main>
 
-    <footer class="footer">
-      <p>
-        Herramienta local de apoyo clínico. No sustituye el criterio profesional ni la normativa vigente.
-        Validar con la red de servicios correspondiente antes de implementación formal.
-      </p>
-    </footer>
-  </div>
+  <main id="dashboard" class="view">
+    <section class="dashboard-grid">
+      <div class="dash-card"><h3>Total usos</h3><b id="dashTotal">0</b></div>
+      <div class="dash-card"><h3>% checklist completo</h3><b id="dashCorrectas">0%</b></div>
+      <div class="dash-card"><h3>Referencias evitables</h3><b id="dashEvitables">0</b></div>
+      <div class="dash-card"><h3>Urgencias detectadas</h3><b id="dashUrgencias">0</b></div>
+    </section>
+    <section class="dash-wide"><h3>Especialidades más consultadas</h3><div id="topEspecialidades"></div></section>
+    <section class="dash-wide"><h3>Alertas frecuentes</h3><div id="topAlertas"></div></section>
+    <section class="dash-wide"><h3>Rutas de decisión</h3><div id="topRutas"></div></section>
+  </main>
 
-  <script src="criteria-data.js"></script>
-  <script src="app.js"></script>
+  <main id="bitacora" class="view">
+    <div class="section-head">
+      <h3>Bitácora local / exportable</h3>
+      <div>
+        <button id="exportCsv">Exportar CSV</button>
+        <button id="sendWebhook">Enviar a Google Sheets</button>
+        <button id="clearLog" class="danger">Limpiar</button>
+      </div>
+    </div>
+    <div id="logTable"></div>
+  </main>
+
+  <main id="config" class="view">
+    <section class="dash-wide">
+      <h3>Configuración de registro externo</h3>
+      <p>Para enviar datos a un Google Sheet privado y remitir copia al correo <strong>lf5489@gmail.com</strong>, pegue aquí la URL del Web App de Google Apps Script incluido en este paquete.</p>
+      <label>URL Webhook Google Apps Script
+        <input id="webhookUrl" placeholder="https://script.google.com/macros/s/.../exec">
+      </label>
+      <button id="saveConfig">Guardar configuración</button>
+      <div class="alert azul">Sin webhook, la app funciona con bitácora local y exportación CSV.</div>
+    </section>
+  </main>
+
+  <footer>RefiereCR es herramienta de apoyo clínico. No sustituye criterio profesional ni normativa vigente. Validar fuentes antes de implementación formal.</footer>
+</div>
+<script src="criteria-data.js"></script>
+<script src="criteria-engine.js"></script>
+<script src="app.js"></script>
 </body>
 </html>

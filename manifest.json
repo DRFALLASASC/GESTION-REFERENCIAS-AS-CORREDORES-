@@ -1,9 +1,9 @@
 {
-  "name": "Criterios de Referencia CCSS AS Corredores",
-  "short_name": "Referencias CCSS",
+  "name": "RefiereCR",
+  "short_name": "RefiereCR",
   "start_url": "./index.html",
   "display": "standalone",
   "background_color": "#F5F8FC",
   "theme_color": "#005DAA",
-  "description": "Herramienta clínica local para criterios de referencia, checklist y texto EDUS."
+  "description": "Sistema de apoyo a la referencia – Área de Salud Corredores."
 }
