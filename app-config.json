@@ -1,10 +1,7 @@
 {
   "nombre": "RefiereCR",
-  "subtitulo": "Sistema de apoyo a la referencia – Área de Salud Corredores",
-  "version": "v4 institucional real",
+  "version": "v6 validada nutrición exhaustiva",
   "fecha_generacion": "2026-04-26",
-  "criterios": 145,
-  "webhook_google_apps_script": "",
-  "correo_reporte": "lf5489@gmail.com",
-  "modo_registro": "localStorage + export CSV + webhook opcional Google Sheets"
+  "criterios": 156,
+  "validacion": "Nutrición no clasifica como Emergencias; condiciones agudas son alertas de seguridad/ruta médica."
 }

@@ -2401,101 +2401,664 @@
     ]
   },
   {
-    "id": "nutricion_obesidad_tipo_iii_bariatrica",
+    "id": "nutricion_cancer_2025",
     "especialidad": "Nutrición",
-    "condicion": "Obesidad tipo III y cirugía bariátrica",
+    "condicion": "Cáncer y tratamiento oncológico/paliativo",
     "grupo_etario": "Adultos",
-    "prioridad": "Ruta multidisciplinaria",
+    "prioridad": "Según nivel",
     "cie10_sugeridos": [
-      "E66"
+      "C00-D49",
+      "Z51.5"
     ],
-    "nivel_referencia_sugerido": "II nivel / consulta externa según red",
+    "nivel_referencia_sugerido": "I nivel si Clínica del Dolor en AS tipo 3; II/III si Oncología, Hemato-oncología, Paliativos, quimioterapia/radioterapia",
     "severidad": [
       {
-        "nivel": "Por clasificar",
-        "criterio": "Clasificar según severidad clínica.",
-        "decision": "Validar"
+        "nivel": "Azul",
+        "criterio": "Manejo nutricional en I nivel si cuenta con profesional y no hay alta complejidad.",
+        "decision": "I nivel"
+      },
+      {
+        "nivel": "Naranja",
+        "criterio": "Comorbilidad, control en II/III nivel o condición compleja.",
+        "decision": "II/III nivel"
+      },
+      {
+        "nivel": "Rojo",
+        "criterio": "Inestabilidad clínica o emergencia médica asociada.",
+        "decision": "Emergencias/ruta médica"
       }
     ],
-    "criterios_referencia": "Obesidad III con o sin comorbilidades según nivel. Candidatos a cirugía bariátrica deben cumplir programa multidisciplinario para ENT como requisito de inclusión.",
-    "signos_alarma_urgencias": "",
-    "examenes_laboratorio": "Bioquímica metabólica.",
-    "gabinete_requerido": "Según protocolo bariátrico.",
-    "requisitos_expediente": "IMC, comorbilidades, candidatura, participación en programa, evolución nutricional.",
-    "manejo_previo": "",
-    "pasos_previos": "Programa multidisciplinario y preparación preoperatoria.",
-    "no_corresponde_o_destino_alterno": "Cirugía bariátrica/Medicina Interna/Psicología/Psiquiatría según ruta.",
-    "observaciones": "",
-    "alertas": [],
+    "criterios_referencia": "I nivel: persona en control en Clínica del Dolor de AS tipo 3 con o sin terapia oncológica. II/III: control en Oncología Médica, Oncología Quirúrgica, Unidades Hemato-oncológicas, Medicina Paliativa u otros servicios del nivel. Quimioterapia y radioterapia solo III nivel.",
+    "signos_alarma_urgencias": "Inestabilidad clínica, descompensación metabólica, compromiso hemodinámico, emergencia obstétrica, pancreatitis, urgencia renal, dificultad respiratoria o complicación aguda: canalizar por ruta médica/emergencias.",
+    "examenes_laboratorio": "Hemograma, albúmina/proteínas si aplica, función renal/hepática según tratamiento.",
+    "gabinete_requerido": "Según patología oncológica.",
+    "requisitos_expediente": "Diagnóstico oncológico, tratamiento actual, síntomas nutricionales, pérdida de peso, nivel de control.",
+    "manejo_previo": "Intervención inicial y educación nutricional según capacidad resolutiva. Verificar si ya está en control nutricional en EDUS en los últimos 3 años.",
+    "pasos_previos": "Validar adscripción, nivel donde mantiene control, disponibilidad de nutricionista, completitud de referencia y criterios.",
+    "no_corresponde_o_destino_alterno": "Devolver si la referencia está incompleta, no corresponde por adscripción, no cumple criterios o no corresponde al servicio.",
+    "observaciones": "Referencia incompleta puede ser devuelta a REDES/EBAIS para corrección.",
+    "alertas": [
+      "Falta diagnóstico oncológico/servicio tratante",
+      "Falta pérdida de peso o evaluación nutricional",
+      "Complicación aguda no es consulta nutricional"
+    ],
     "fuente": [
-      "Nutrición ASC 2023",
-      "Archivo combinado: criteria-data.js"
+      "L.GM.DDSS.ARSDT-CNN-01092025. Lineamiento de referencia y contrarreferencia a Consulta Externa de Nutrición CCSS. Vigencia 2025-2029."
     ]
   },
   {
-    "id": "nutricion_requisitos_generales",
+    "id": "nutricion_desnutricion_perdida_peso_2025",
     "especialidad": "Nutrición",
-    "condicion": "Requisitos generales de referencia a Nutrición",
-    "grupo_etario": "Todas las edades",
-    "prioridad": "Según condición",
+    "condicion": "Desnutrición, riesgo nutricional y pérdida de peso involuntaria",
+    "grupo_etario": "Adultos",
+    "prioridad": "Según nivel",
     "cie10_sugeridos": [
-      "Por definir según diagnóstico final"
+      "E46",
+      "R63.4"
     ],
-    "nivel_referencia_sugerido": "II nivel / consulta externa según red",
+    "nivel_referencia_sugerido": "I nivel si seguimiento local; II/III si patología compleja o control especializado",
     "severidad": [
       {
-        "nivel": "Por clasificar",
-        "criterio": "Clasificar según severidad clínica.",
-        "decision": "Validar"
+        "nivel": "Azul",
+        "criterio": "Manejo nutricional en I nivel si cuenta con profesional y no hay alta complejidad.",
+        "decision": "I nivel"
+      },
+      {
+        "nivel": "Naranja",
+        "criterio": "Comorbilidad, control en II/III nivel o condición compleja.",
+        "decision": "II/III nivel"
+      },
+      {
+        "nivel": "Rojo",
+        "criterio": "Inestabilidad clínica o emergencia médica asociada.",
+        "decision": "Emergencias/ruta médica"
       }
     ],
-    "criterios_referencia": "Referencia para intervención nutricional según patología, comorbilidad y nivel.",
-    "signos_alarma_urgencias": "",
-    "examenes_laboratorio": "Bioquímica pertinente.",
-    "gabinete_requerido": "",
-    "requisitos_expediente": "Motivo, diagnóstico, datos antropométricos, bioquímicos y clínicos, evolución, tratamiento instituido y recomendaciones.",
-    "manejo_previo": "",
-    "pasos_previos": "Documentar intervención previa.",
-    "no_corresponde_o_destino_alterno": "",
-    "observaciones": "La app debe obligar estos campos antes de generar referencia.",
-    "alertas": [],
+    "criterios_referencia": "I nivel: riesgo nutricional, desnutrición, con o sin pérdida de peso involuntaria, en control local. II/III: riesgo nutricional/desnutrición con patologías asociadas como cáncer, disfagia, trastornos endocrinos, cirugía TGI, alimentación enteral, enfermedades respiratorias, pérdida completa de piezas dentales, discapacidad física/mental/deformidad, trastornos de alimentación, entre otras, en control del establecimiento.",
+    "signos_alarma_urgencias": "Inestabilidad clínica, descompensación metabólica, compromiso hemodinámico, emergencia obstétrica, pancreatitis, urgencia renal, dificultad respiratoria o complicación aguda: canalizar por ruta médica/emergencias.",
+    "examenes_laboratorio": "Hemograma, albúmina/proteínas si aplica, electrolitos, función renal/hepática según condición.",
+    "gabinete_requerido": "Según causa de pérdida de peso/desnutrición.",
+    "requisitos_expediente": "Peso previo, peso actual, porcentaje de pérdida, diagnóstico, causa probable, comorbilidades y evolución.",
+    "manejo_previo": "Intervención inicial y educación nutricional según capacidad resolutiva. Verificar si ya está en control nutricional en EDUS en los últimos 3 años.",
+    "pasos_previos": "Validar adscripción, nivel donde mantiene control, disponibilidad de nutricionista, completitud de referencia y criterios.",
+    "no_corresponde_o_destino_alterno": "Devolver si la referencia está incompleta, no corresponde por adscripción, no cumple criterios o no corresponde al servicio.",
+    "observaciones": "Referencia incompleta puede ser devuelta a REDES/EBAIS para corrección.",
+    "alertas": [
+      "Falta peso previo/actual",
+      "Falta porcentaje de pérdida de peso",
+      "Valorar causa orgánica y ruta médica"
+    ],
     "fuente": [
-      "Nutrición ASC 2023",
-      "Archivo combinado: criteria-data.js"
+      "L.GM.DDSS.ARSDT-CNN-01092025. Lineamiento de referencia y contrarreferencia a Consulta Externa de Nutrición CCSS. Vigencia 2025-2029."
     ]
   },
   {
-    "id": "nutricion_obesidad_sobrepeso",
+    "id": "nutricion_dm_2025",
     "especialidad": "Nutrición",
-    "condicion": "Sobrepeso y obesidad tipo I-II",
+    "condicion": "Diabetes mellitus y comorbilidades cardiometabólicas",
     "grupo_etario": "Adultos",
-    "prioridad": "Según nivel/comorbilidad",
+    "prioridad": "Según nivel",
     "cie10_sugeridos": [
+      "E10",
       "E11",
-      "E78.5",
-      "E66"
+      "E13"
     ],
-    "nivel_referencia_sugerido": "III nivel / alta complejidad",
+    "nivel_referencia_sugerido": "I nivel para DM2 y PINEC; II/III si DM1/DM2 con complicaciones o control médico en esos niveles",
     "severidad": [
       {
-        "nivel": "Por clasificar",
-        "criterio": "Clasificar según severidad clínica.",
-        "decision": "Validar"
+        "nivel": "Azul",
+        "criterio": "Manejo nutricional en I nivel si cuenta con profesional y no hay alta complejidad.",
+        "decision": "I nivel"
+      },
+      {
+        "nivel": "Naranja",
+        "criterio": "Comorbilidad, control en II/III nivel o condición compleja.",
+        "decision": "II/III nivel"
+      },
+      {
+        "nivel": "Rojo",
+        "criterio": "Inestabilidad clínica o emergencia médica asociada.",
+        "decision": "Emergencias/ruta médica"
       }
     ],
-    "criterios_referencia": "I nivel: sobrepeso u obesidad I-II sin comorbilidades o con DM2, dislipidemia, síndrome metabólico, intolerancias o trastornos GI. II nivel: TG ≥1000 o seguimiento referido por tercer nivel. III nivel: TG ≥1000 en control, nefropatía en diálisis/hemodiálisis, hepatopatías o cardiopatías.",
-    "signos_alarma_urgencias": "",
-    "examenes_laboratorio": "Perfil lipídico, glicemia/HbA1c según caso.",
-    "gabinete_requerido": "",
-    "requisitos_expediente": "IMC, comorbilidades, antropometría, bioquímica, evolución y tratamiento previo.",
-    "manejo_previo": "",
-    "pasos_previos": "Intervención estilo de vida y manejo médico.",
-    "no_corresponde_o_destino_alterno": "Especialidad según comorbilidad descompensada.",
-    "observaciones": "",
-    "alertas": [],
+    "criterios_referencia": "I nivel: DM2 que requiere cambios en estilo de vida; DM2 con HTA, DLP, obesidad y SM; DM atendida en PINEC. II/III: DM1 y DM2 con HTA, DLP con TG >1000, sobrepeso/obesidad I-III, SM, cardiopatías, ECV y enfermedad renal con o sin terapia de reemplazo, en control del nivel de atención.",
+    "signos_alarma_urgencias": "Inestabilidad clínica, descompensación metabólica, compromiso hemodinámico, emergencia obstétrica, pancreatitis, urgencia renal, dificultad respiratoria o complicación aguda: canalizar por ruta médica/emergencias.",
+    "examenes_laboratorio": "HbA1c, glicemia, perfil lipídico, función renal, proteinuria si aplica.",
+    "gabinete_requerido": "Según complicaciones cardiovasculares o renales.",
+    "requisitos_expediente": "Tipo de DM, HbA1c, tratamiento, comorbilidades, complicaciones y nivel de control.",
+    "manejo_previo": "Intervención inicial y educación nutricional según capacidad resolutiva. Verificar si ya está en control nutricional en EDUS en los últimos 3 años.",
+    "pasos_previos": "Validar adscripción, nivel donde mantiene control, disponibilidad de nutricionista, completitud de referencia y criterios.",
+    "no_corresponde_o_destino_alterno": "Devolver si la referencia está incompleta, no corresponde por adscripción, no cumple criterios o no corresponde al servicio.",
+    "observaciones": "Referencia incompleta puede ser devuelta a REDES/EBAIS para corrección.",
+    "alertas": [
+      "Falta HbA1c",
+      "DM con ER/ECV/cardiopatía puede corresponder a II/III",
+      "Descompensación aguda no es consulta nutricional"
+    ],
     "fuente": [
-      "Nutrición ASC 2023",
-      "Archivo combinado: criteria-data.js"
+      "L.GM.DDSS.ARSDT-CNN-01092025. Lineamiento de referencia y contrarreferencia a Consulta Externa de Nutrición CCSS. Vigencia 2025-2029."
+    ]
+  },
+  {
+    "id": "nutricion_dislipidemia_2025",
+    "especialidad": "Nutrición",
+    "condicion": "Dislipidemia, hipertrigliceridemia e hipercolesterolemia",
+    "grupo_etario": "Adultos",
+    "prioridad": "Según nivel",
+    "cie10_sugeridos": [
+      "E78.5",
+      "E78.0",
+      "E78.1"
+    ],
+    "nivel_referencia_sugerido": "I nivel para cambios de estilo de vida; II/III si muy alto riesgo, LDL >190 o pancreatitis por hipertrigliceridemia",
+    "severidad": [
+      {
+        "nivel": "Azul",
+        "criterio": "Manejo nutricional en I nivel si cuenta con profesional y no hay alta complejidad.",
+        "decision": "I nivel"
+      },
+      {
+        "nivel": "Naranja",
+        "criterio": "Comorbilidad, control en II/III nivel o condición compleja.",
+        "decision": "II/III nivel"
+      },
+      {
+        "nivel": "Rojo",
+        "criterio": "Inestabilidad clínica o emergencia médica asociada.",
+        "decision": "Emergencias/ruta médica"
+      }
+    ],
+    "criterios_referencia": "I nivel: DLP que requiere cambios en estilo de vida; obesidad I/II con DM2, DLP, SM, intolerancias o TGI; DM2 con HTA, DLP, obesidad o SM; OB III con comorbilidades y valoración por especialista si requiere pérdida de peso para cirugía/procedimiento. II/III: muy alto riesgo cardiovascular, sospecha de hipercolesterolemia familiar heterocigota con LDL >190 mg/dl, o antecedente de pancreatitis secundaria a hipertrigliceridemia.",
+    "signos_alarma_urgencias": "Inestabilidad clínica, descompensación metabólica, compromiso hemodinámico, emergencia obstétrica, pancreatitis, urgencia renal, dificultad respiratoria o complicación aguda: canalizar por ruta médica/emergencias.",
+    "examenes_laboratorio": "Perfil lipídico completo, glicemia/HbA1c si aplica, función hepática/renal según tratamiento.",
+    "gabinete_requerido": "Según complicaciones cardiovasculares.",
+    "requisitos_expediente": "LDL, TG, riesgo cardiovascular, comorbilidades, tratamiento y nivel de control médico.",
+    "manejo_previo": "Intervención inicial y educación nutricional según capacidad resolutiva. Verificar si ya está en control nutricional en EDUS en los últimos 3 años.",
+    "pasos_previos": "Validar adscripción, nivel donde mantiene control, disponibilidad de nutricionista, completitud de referencia y criterios.",
+    "no_corresponde_o_destino_alterno": "Devolver si la referencia está incompleta, no corresponde por adscripción, no cumple criterios o no corresponde al servicio.",
+    "observaciones": "Referencia incompleta puede ser devuelta a REDES/EBAIS para corrección.",
+    "alertas": [
+      "Falta perfil lipídico",
+      "TG ≥1000 o pancreatitis requiere priorización médica",
+      "LDL >190 sugiere ruta de alto riesgo"
+    ],
+    "fuente": [
+      "L.GM.DDSS.ARSDT-CNN-01092025. Lineamiento de referencia y contrarreferencia a Consulta Externa de Nutrición CCSS. Vigencia 2025-2029."
+    ]
+  },
+  {
+    "id": "nutricion_embarazo_2025",
+    "especialidad": "Nutrición",
+    "condicion": "Embarazo con riesgo nutricional o comorbilidad",
+    "grupo_etario": "Mujer embarazada",
+    "prioridad": "Según nivel",
+    "cie10_sugeridos": [
+      "O09",
+      "O24",
+      "O13",
+      "E66.0",
+      "E46"
+    ],
+    "nivel_referencia_sugerido": "I nivel si control prenatal en I nivel; II/III si control prenatal en esos niveles",
+    "severidad": [
+      {
+        "nivel": "Azul",
+        "criterio": "Manejo nutricional en I nivel si cuenta con profesional y no hay alta complejidad.",
+        "decision": "I nivel"
+      },
+      {
+        "nivel": "Naranja",
+        "criterio": "Comorbilidad, control en II/III nivel o condición compleja.",
+        "decision": "II/III nivel"
+      },
+      {
+        "nivel": "Rojo",
+        "criterio": "Inestabilidad clínica o emergencia médica asociada.",
+        "decision": "Emergencias/ruta médica"
+      }
+    ],
+    "criterios_referencia": "I nivel: embarazada con obesidad, HTA, pre-DM o DM2; desnutrición o ganancia insuficiente de peso en control prenatal del I nivel. II/III: adolescente embarazada temprana, embarazada en control prenatal en II/III, DM1/DM2/DMG, preeclampsia, desnutrición o ganancia insuficiente en el nivel de control.",
+    "signos_alarma_urgencias": "Inestabilidad clínica, descompensación metabólica, compromiso hemodinámico, emergencia obstétrica, pancreatitis, urgencia renal, dificultad respiratoria o complicación aguda: canalizar por ruta médica/emergencias.",
+    "examenes_laboratorio": "Glicemia/HbA1c o curvas según control, hemograma y bioquímica prenatal pertinente.",
+    "gabinete_requerido": "Según control prenatal.",
+    "requisitos_expediente": "Edad gestacional, peso pregestacional si disponible, peso actual, IMC, ganancia ponderal, comorbilidades, laboratorios y nivel de control.",
+    "manejo_previo": "Intervención inicial y educación nutricional según capacidad resolutiva. Verificar si ya está en control nutricional en EDUS en los últimos 3 años.",
+    "pasos_previos": "Validar adscripción, nivel donde mantiene control, disponibilidad de nutricionista, completitud de referencia y criterios.",
+    "no_corresponde_o_destino_alterno": "Devolver si la referencia está incompleta, no corresponde por adscripción, no cumple criterios o no corresponde al servicio.",
+    "observaciones": "Referencia incompleta puede ser devuelta a REDES/EBAIS para corrección.",
+    "alertas": [
+      "Falta edad gestacional",
+      "Falta ganancia ponderal",
+      "Definir nivel de control prenatal"
+    ],
+    "fuente": [
+      "L.GM.DDSS.ARSDT-CNN-01092025. Lineamiento de referencia y contrarreferencia a Consulta Externa de Nutrición CCSS. Vigencia 2025-2029."
+    ]
+  },
+  {
+    "id": "nutricion_enfermedad_renal_2025",
+    "especialidad": "Nutrición",
+    "condicion": "Enfermedad renal",
+    "grupo_etario": "Adultos",
+    "prioridad": "Según nivel",
+    "cie10_sugeridos": [
+      "N18"
+    ],
+    "nivel_referencia_sugerido": "I nivel para ERC 1-3 y AS tipo 3 con terapia de reemplazo; II/III para ERC 3 en Nefrología, 4-5 y trasplante renal III",
+    "severidad": [
+      {
+        "nivel": "Azul",
+        "criterio": "Manejo nutricional en I nivel si cuenta con profesional y no hay alta complejidad.",
+        "decision": "I nivel"
+      },
+      {
+        "nivel": "Naranja",
+        "criterio": "Comorbilidad, control en II/III nivel o condición compleja.",
+        "decision": "II/III nivel"
+      },
+      {
+        "nivel": "Rojo",
+        "criterio": "Inestabilidad clínica o emergencia médica asociada.",
+        "decision": "Emergencias/ruta médica"
+      }
+    ],
+    "criterios_referencia": "I nivel: ERC estadio 1, 2 y 3 en PINEC o seguimiento local; estadio 4 y 5 que asisten a Área de Salud tipo 3 con unidades de terapia de reemplazo. II/III: estadio 3 en control con Nefrología, estadios 4-5. Trasplante renal solo III nivel.",
+    "signos_alarma_urgencias": "Inestabilidad clínica, descompensación metabólica, compromiso hemodinámico, emergencia obstétrica, pancreatitis, urgencia renal, dificultad respiratoria o complicación aguda: canalizar por ruta médica/emergencias.",
+    "examenes_laboratorio": "Creatinina, TFG, electrolitos, proteinuria/albuminuria, hemograma, calcio/fósforo según caso.",
+    "gabinete_requerido": "Según Nefrología o programa renal.",
+    "requisitos_expediente": "Estadio ERC, TFG, tratamiento, diálisis/hemodiálisis si aplica, trasplante, control nefrológico.",
+    "manejo_previo": "Intervención inicial y educación nutricional según capacidad resolutiva. Verificar si ya está en control nutricional en EDUS en los últimos 3 años.",
+    "pasos_previos": "Validar adscripción, nivel donde mantiene control, disponibilidad de nutricionista, completitud de referencia y criterios.",
+    "no_corresponde_o_destino_alterno": "Devolver si la referencia está incompleta, no corresponde por adscripción, no cumple criterios o no corresponde al servicio.",
+    "observaciones": "Referencia incompleta puede ser devuelta a REDES/EBAIS para corrección.",
+    "alertas": [
+      "Falta TFG/creatinina",
+      "Definir estadio ERC",
+      "Trasplante renal corresponde III nivel"
+    ],
+    "fuente": [
+      "L.GM.DDSS.ARSDT-CNN-01092025. Lineamiento de referencia y contrarreferencia a Consulta Externa de Nutrición CCSS. Vigencia 2025-2029."
+    ]
+  },
+  {
+    "id": "nutricion_hepatobiliar_pancreas_2025",
+    "especialidad": "Nutrición",
+    "condicion": "Enfermedades de hígado, páncreas, vesícula y vías biliares",
+    "grupo_etario": "Adultos",
+    "prioridad": "Según nivel",
+    "cie10_sugeridos": [
+      "K76.0",
+      "K74",
+      "K85",
+      "K86",
+      "K80",
+      "K81",
+      "K83"
+    ],
+    "nivel_referencia_sugerido": "I nivel o AS tipo 3 según patología; II/III si control especializado; trasplante hepático solo III",
+    "severidad": [
+      {
+        "nivel": "Azul",
+        "criterio": "Manejo nutricional en I nivel si cuenta con profesional y no hay alta complejidad.",
+        "decision": "I nivel"
+      },
+      {
+        "nivel": "Naranja",
+        "criterio": "Comorbilidad, control en II/III nivel o condición compleja.",
+        "decision": "II/III nivel"
+      },
+      {
+        "nivel": "Rojo",
+        "criterio": "Inestabilidad clínica o emergencia médica asociada.",
+        "decision": "Emergencias/ruta médica"
+      }
+    ],
+    "criterios_referencia": "I nivel: esteatosis hepática; colecistitis aguda/crónica, colangitis, colelitiasis; en AS tipo 3 pancreatitis aguda/crónica, tumores hepáticos malignos, Wilson, insuficiencia hepática y cirrosis. II/III: cualquiera de estas patologías si mantiene control en ese nivel, incluyendo pancreatitis, tumores pancreáticos, vesícula/vía biliar malignos. Trasplante hepático solo III nivel.",
+    "signos_alarma_urgencias": "Inestabilidad clínica, descompensación metabólica, compromiso hemodinámico, emergencia obstétrica, pancreatitis, urgencia renal, dificultad respiratoria o complicación aguda: canalizar por ruta médica/emergencias.",
+    "examenes_laboratorio": "PFH, bilirrubinas, albúmina, INR si aplica, perfil metabólico, función renal.",
+    "gabinete_requerido": "US, TAC, RM u otros según patología y nivel.",
+    "requisitos_expediente": "Diagnóstico hepatobiliar/pancreático, nivel de control, laboratorios, imagen y tratamiento actual.",
+    "manejo_previo": "Intervención inicial y educación nutricional según capacidad resolutiva. Verificar si ya está en control nutricional en EDUS en los últimos 3 años.",
+    "pasos_previos": "Validar adscripción, nivel donde mantiene control, disponibilidad de nutricionista, completitud de referencia y criterios.",
+    "no_corresponde_o_destino_alterno": "Devolver si la referencia está incompleta, no corresponde por adscripción, no cumple criterios o no corresponde al servicio.",
+    "observaciones": "Referencia incompleta puede ser devuelta a REDES/EBAIS para corrección.",
+    "alertas": [
+      "Falta PFH/bilirrubinas",
+      "Pancreatitis/colangitis aguda no es consulta nutricional ordinaria",
+      "Trasplante hepático corresponde III nivel"
+    ],
+    "fuente": [
+      "L.GM.DDSS.ARSDT-CNN-01092025. Lineamiento de referencia y contrarreferencia a Consulta Externa de Nutrición CCSS. Vigencia 2025-2029."
+    ]
+  },
+  {
+    "id": "nutricion_hta_2025",
+    "especialidad": "Nutrición",
+    "condicion": "Hipertensión arterial con requerimiento de intervención nutricional",
+    "grupo_etario": "Adultos",
+    "prioridad": "Según nivel",
+    "cie10_sugeridos": [
+      "I10",
+      "I15"
+    ],
+    "nivel_referencia_sugerido": "I nivel para HTA con/sin comorbilidades; II/III si HTA resistente, secundaria o daño órgano blanco en control de ese nivel",
+    "severidad": [
+      {
+        "nivel": "Azul",
+        "criterio": "Manejo nutricional en I nivel si cuenta con profesional y no hay alta complejidad.",
+        "decision": "I nivel"
+      },
+      {
+        "nivel": "Naranja",
+        "criterio": "Comorbilidad, control en II/III nivel o condición compleja.",
+        "decision": "II/III nivel"
+      },
+      {
+        "nivel": "Rojo",
+        "criterio": "Inestabilidad clínica o emergencia médica asociada.",
+        "decision": "Emergencias/ruta médica"
+      }
+    ],
+    "criterios_referencia": "I nivel: HTA que requiere cambios en estilo de vida, con o sin DM2, obesidad, DLP o SM. II/III: HTA resistente, secundaria, cardiopatía isquémica o congénita, trastornos del ritmo, insuficiencia cardíaca, ECV, proteinuria ≥1000 mg/24h, DM con proteinuria >500 mg/24h pese a control adecuado de PA, o HTA con ERC estadio 4-5.",
+    "signos_alarma_urgencias": "Inestabilidad clínica, descompensación metabólica, compromiso hemodinámico, emergencia obstétrica, pancreatitis, urgencia renal, dificultad respiratoria o complicación aguda: canalizar por ruta médica/emergencias.",
+    "examenes_laboratorio": "Función renal, electrolitos, proteinuria si aplica, perfil lipídico, glicemia/HbA1c según comorbilidad.",
+    "gabinete_requerido": "Según evaluación médica.",
+    "requisitos_expediente": "PA, comorbilidades, proteinuria/función renal si aplica, tratamiento y nivel de control.",
+    "manejo_previo": "Intervención inicial y educación nutricional según capacidad resolutiva. Verificar si ya está en control nutricional en EDUS en los últimos 3 años.",
+    "pasos_previos": "Validar adscripción, nivel donde mantiene control, disponibilidad de nutricionista, completitud de referencia y criterios.",
+    "no_corresponde_o_destino_alterno": "Devolver si la referencia está incompleta, no corresponde por adscripción, no cumple criterios o no corresponde al servicio.",
+    "observaciones": "Referencia incompleta puede ser devuelta a REDES/EBAIS para corrección.",
+    "alertas": [
+      "Falta PA registrada",
+      "HTA resistente requiere ruta médica además de nutrición",
+      "Proteinuria/ECV/IC sugieren II/III"
+    ],
+    "fuente": [
+      "L.GM.DDSS.ARSDT-CNN-01092025. Lineamiento de referencia y contrarreferencia a Consulta Externa de Nutrición CCSS. Vigencia 2025-2029."
+    ]
+  },
+  {
+    "id": "nutricion_maltrato_negligencia_2025",
+    "especialidad": "Nutrición",
+    "condicion": "Malnutrición en menor de edad con sospecha de maltrato o negligencia",
+    "grupo_etario": "Persona menor de edad",
+    "prioridad": "Actuación inmediata y notificación obligatoria",
+    "cie10_sugeridos": [
+      "T74.8",
+      "E46"
+    ],
+    "nivel_referencia_sugerido": "Ruta de violencia, CEINNAA/PANI/Ministerio Público y servicios de apoyo",
+    "severidad": [
+      {
+        "nivel": "Azul",
+        "criterio": "Manejo nutricional en I nivel si cuenta con profesional y no hay alta complejidad.",
+        "decision": "I nivel"
+      },
+      {
+        "nivel": "Naranja",
+        "criterio": "Comorbilidad, control en II/III nivel o condición compleja.",
+        "decision": "II/III nivel"
+      },
+      {
+        "nivel": "Rojo",
+        "criterio": "Inestabilidad clínica o emergencia médica asociada.",
+        "decision": "Emergencias/ruta médica"
+      }
+    ],
+    "criterios_referencia": "Si se identifica menor con malnutrición sin evolución satisfactoria en las últimas 3 atenciones y sospecha de negligencia, maltrato, abuso o violencia, se debe documentar en SIES, diagnosticar con CIE-10 T74.8, generar VE-01 y elaborar referencias a servicios de apoyo, comisiones locales, CEINNAA, PANI y Ministerio Público según canales institucionales.",
+    "signos_alarma_urgencias": "Inestabilidad clínica, descompensación metabólica, compromiso hemodinámico, emergencia obstétrica, pancreatitis, urgencia renal, dificultad respiratoria o complicación aguda: canalizar por ruta médica/emergencias.",
+    "examenes_laboratorio": "Según condición nutricional y clínica.",
+    "gabinete_requerido": "Según valoración médica.",
+    "requisitos_expediente": "Documentación completa en SIES/EDUS, evolución de últimas 3 atenciones, sospecha fundamentada, diagnóstico T74.8 y notificación.",
+    "manejo_previo": "Intervención inicial y educación nutricional según capacidad resolutiva. Verificar si ya está en control nutricional en EDUS en los últimos 3 años.",
+    "pasos_previos": "Validar adscripción, nivel donde mantiene control, disponibilidad de nutricionista, completitud de referencia y criterios.",
+    "no_corresponde_o_destino_alterno": "Devolver si la referencia está incompleta, no corresponde por adscripción, no cumple criterios o no corresponde al servicio.",
+    "observaciones": "Referencia incompleta puede ser devuelta a REDES/EBAIS para corrección.",
+    "alertas": [
+      "Usar CIE-10 T74.8",
+      "Generar VE-01",
+      "No entregar denuncia externa al usuario"
+    ],
+    "fuente": [
+      "L.GM.DDSS.ARSDT-CNN-01092025. Lineamiento de referencia y contrarreferencia a Consulta Externa de Nutrición CCSS. Vigencia 2025-2029."
+    ]
+  },
+  {
+    "id": "nutricion_menores_12_2025",
+    "especialidad": "Nutrición",
+    "condicion": "Niños menores de 12 años con criterios de referencia a Nutrición",
+    "grupo_etario": "Niños menores de 12 años",
+    "prioridad": "Según nivel",
+    "cie10_sugeridos": [
+      "E46",
+      "E66.0",
+      "D50.9",
+      "E78.5",
+      "R62.5",
+      "F84"
+    ],
+    "nivel_referencia_sugerido": "I nivel si cuenta con nutricionista; II si no cuenta o mantiene control; III si alta complejidad",
+    "severidad": [
+      {
+        "nivel": "Azul",
+        "criterio": "Manejo nutricional en I nivel si cuenta con profesional y no hay alta complejidad.",
+        "decision": "I nivel"
+      },
+      {
+        "nivel": "Naranja",
+        "criterio": "Comorbilidad, control en II/III nivel o condición compleja.",
+        "decision": "II/III nivel"
+      },
+      {
+        "nivel": "Rojo",
+        "criterio": "Inestabilidad clínica o emergencia médica asociada.",
+        "decision": "Emergencias/ruta médica"
+      }
+    ],
+    "criterios_referencia": "I nivel: desnutrición sin complicaciones que comprometan la vida, ENT, sobrepeso/obesidad, desnutrición leve/moderada, falla para progresar, intolerancia a carbohidratos sin DM confirmada o glicemia 100-125, sonda con licuados artesanales, PCI vía oral, TEA con problemas nutricionales, gastritis/estreñimiento, sialorrea leve-moderada, enfermedad celíaca, anemia ferropénica, DLP en >2 años con riesgo cardiovascular, PA elevada/HTA que requiere cambios de estilo de vida, alimentación complementaria con estado nutricional inadecuado, riesgo del desarrollo con malnutrición. II nivel: criterios de I si no hay nutricionista o mantiene control II; TEA en seguimiento con Pediatría/Neurodesarrollo; PCI con problemas de ingesta, mala ganancia, desnutrición, disfunción motora oral, RGE complicado, traqueostomía con sospecha de aspiración; sialorrea moderada-severa. III nivel: criterios I/II en control III; DM confirmada; PCI compleja sin vía oral/licuados; alergia alimentaria múltiple por Alergología; nefrología, fibrosis quística, metabólicas, dieta cetogénica, neurología, neuromuscular/neuromotora, obesidad con complicaciones, oxígeno dependiente, cardiopatía difícil manejo, hepatopatías, atresias, trasplantes, desnutrición proteico-calórica, bajo peso con causa orgánica, encefalopatía crónica, TEA con capacidad resolutiva agotada.",
+    "signos_alarma_urgencias": "Inestabilidad clínica, descompensación metabólica, compromiso hemodinámico, emergencia obstétrica, pancreatitis, urgencia renal, dificultad respiratoria o complicación aguda: canalizar por ruta médica/emergencias.",
+    "examenes_laboratorio": "Según condición: hemograma, perfil lipídico, glicemia, bioquímica nutricional, estudios pediátricos indicados.",
+    "gabinete_requerido": "Según PCI, disfagia, cardiopatía, hepatopatía, nefrología u otra condición.",
+    "requisitos_expediente": "Edad, antropometría, indicadores pediátricos, diagnóstico, evolución, alimentación, comorbilidades, laboratorios y nivel de control.",
+    "manejo_previo": "Intervención inicial y educación nutricional según capacidad resolutiva. Verificar si ya está en control nutricional en EDUS en los últimos 3 años.",
+    "pasos_previos": "Validar adscripción, nivel donde mantiene control, disponibilidad de nutricionista, completitud de referencia y criterios.",
+    "no_corresponde_o_destino_alterno": "Devolver si la referencia está incompleta, no corresponde por adscripción, no cumple criterios o no corresponde al servicio.",
+    "observaciones": "Referencia incompleta puede ser devuelta a REDES/EBAIS para corrección.",
+    "alertas": [
+      "Falta antropometría pediátrica",
+      "TCA <17 años: referir primero a Pediatría",
+      "No referir al HNN solo para solicitar fórmula"
+    ],
+    "fuente": [
+      "L.GM.DDSS.ARSDT-CNN-01092025. Lineamiento de referencia y contrarreferencia a Consulta Externa de Nutrición CCSS. Vigencia 2025-2029."
+    ]
+  },
+  {
+    "id": "nutricion_obesidad_grados_2025",
+    "especialidad": "Nutrición",
+    "condicion": "Obesidad grado I, II y III",
+    "grupo_etario": "Adultos",
+    "prioridad": "Según nivel",
+    "cie10_sugeridos": [
+      "E66.0",
+      "E66.9",
+      "E66.8"
+    ],
+    "nivel_referencia_sugerido": "I nivel si cuenta con nutricionista; II/III si no hay nutricionista en I nivel o continúa control médico en ese nivel",
+    "severidad": [
+      {
+        "nivel": "Azul",
+        "criterio": "Manejo nutricional en I nivel si cuenta con profesional y no hay alta complejidad.",
+        "decision": "I nivel"
+      },
+      {
+        "nivel": "Naranja",
+        "criterio": "Comorbilidad, control en II/III nivel o condición compleja.",
+        "decision": "II/III nivel"
+      },
+      {
+        "nivel": "Rojo",
+        "criterio": "Inestabilidad clínica o emergencia médica asociada.",
+        "decision": "Emergencias/ruta médica"
+      }
+    ],
+    "criterios_referencia": "I nivel: obesidad grado I, II y III con o sin comorbilidades DM2, DLP o SM; atención mediante PINEC o consulta individual. Obesidad grado III candidata a cirugía bariátrica debe participar en PINEC. II/III nivel: mismas condiciones cuando no hay nutricionista en I nivel o la persona mantiene control médico en II/III. Codificación RefiereCR: obesidad grado I E66.0; grado II E66.9; grado III E66.8.",
+    "signos_alarma_urgencias": "Inestabilidad clínica, descompensación metabólica, compromiso hemodinámico, emergencia obstétrica, pancreatitis, urgencia renal, dificultad respiratoria o complicación aguda: canalizar por ruta médica/emergencias.",
+    "examenes_laboratorio": "Perfil lipídico, glicemia, HbA1c si DM/prediabetes, función renal/hepática según comorbilidad.",
+    "gabinete_requerido": "Según ruta bariátrica, reproductiva o comorbilidades.",
+    "requisitos_expediente": "Peso, talla, IMC, grado de obesidad, comorbilidades, tratamiento previo, PINEC si aplica y nivel de control médico.",
+    "manejo_previo": "Intervención inicial y educación nutricional según capacidad resolutiva. Verificar si ya está en control nutricional en EDUS en los últimos 3 años.",
+    "pasos_previos": "Validar adscripción, nivel donde mantiene control, disponibilidad de nutricionista, completitud de referencia y criterios.",
+    "no_corresponde_o_destino_alterno": "Devolver si la referencia está incompleta, no corresponde por adscripción, no cumple criterios o no corresponde al servicio.",
+    "observaciones": "Referencia incompleta puede ser devuelta a REDES/EBAIS para corrección.",
+    "alertas": [
+      "Debe registrar IMC y grado de obesidad",
+      "Codifique grado I E66.0, grado II E66.9, grado III E66.8",
+      "PINEC obligatorio si candidato bariátrico"
+    ],
+    "fuente": [
+      "L.GM.DDSS.ARSDT-CNN-01092025. Lineamiento de referencia y contrarreferencia a Consulta Externa de Nutrición CCSS. Vigencia 2025-2029."
+    ]
+  },
+  {
+    "id": "nutricion_hnn_2025",
+    "especialidad": "Nutrición",
+    "condicion": "Referencia a Nutrición del Hospital Nacional de Niños",
+    "grupo_etario": "Niños, niñas y adolescentes",
+    "prioridad": "Alta complejidad pediátrica",
+    "cie10_sugeridos": [
+      "E46",
+      "F50",
+      "Z93.1",
+      "K90.9"
+    ],
+    "nivel_referencia_sugerido": "III nivel / HNN según criterios",
+    "severidad": [
+      {
+        "nivel": "Azul",
+        "criterio": "Manejo nutricional en I nivel si cuenta con profesional y no hay alta complejidad.",
+        "decision": "I nivel"
+      },
+      {
+        "nivel": "Naranja",
+        "criterio": "Comorbilidad, control en II/III nivel o condición compleja.",
+        "decision": "II/III nivel"
+      },
+      {
+        "nivel": "Rojo",
+        "criterio": "Inestabilidad clínica o emergencia médica asociada.",
+        "decision": "Emergencias/ruta médica"
+      }
+    ],
+    "criterios_referencia": "Toda referencia al HNN debe incluir motivo, diagnóstico médico, datos antropométricos, bioquímicos, dietéticos y clínicos, síntesis de evolución y justificación detallada de necesidad de hospital especializado. Si emite Nutrición, debe incluir intervención realizada, resultados y justificación. Soporte nutricional HNN: fallo intestinal, egresos con sonda yeyunal en bomba, atresia de esófago con compromiso nutricional importante, enteropatías perdedoras de proteína por alergia a proteína de leche de vaca. TCA menores de 17 años deben dirigirse primero a Pediatría, no directamente a Nutrición.",
+    "signos_alarma_urgencias": "Inestabilidad clínica, descompensación metabólica, compromiso hemodinámico, emergencia obstétrica, pancreatitis, urgencia renal, dificultad respiratoria o complicación aguda: canalizar por ruta médica/emergencias.",
+    "examenes_laboratorio": "Según caso; TCA requiere diagnóstico, estudios previos, laboratorio, ECG y valoración hemodinámica.",
+    "gabinete_requerido": "Según condición especializada.",
+    "requisitos_expediente": "Justificación detallada, antropometría, bioquímica, dietética, clínica, evolución, intervención nutricional previa si aplica.",
+    "manejo_previo": "Intervención inicial y educación nutricional según capacidad resolutiva. Verificar si ya está en control nutricional en EDUS en los últimos 3 años.",
+    "pasos_previos": "Validar adscripción, nivel donde mantiene control, disponibilidad de nutricionista, completitud de referencia y criterios.",
+    "no_corresponde_o_destino_alterno": "Devolver si la referencia está incompleta, no corresponde por adscripción, no cumple criterios o no corresponde al servicio.",
+    "observaciones": "Referencia incompleta puede ser devuelta a REDES/EBAIS para corrección.",
+    "alertas": [
+      "No usar HNN para solicitar fórmula",
+      "TCA <17 años debe ir primero a Pediatría",
+      "Debe justificar necesidad de hospital especializado"
+    ],
+    "fuente": [
+      "L.GM.DDSS.ARSDT-CNN-01092025. Lineamiento de referencia y contrarreferencia a Consulta Externa de Nutrición CCSS. Vigencia 2025-2029."
+    ]
+  },
+  {
+    "id": "nutricion_requisitos_generales_2025",
+    "especialidad": "Nutrición",
+    "condicion": "Requisitos generales para referencia a Consulta Externa de Nutrición",
+    "grupo_etario": "Todas las edades",
+    "prioridad": "Según nivel",
+    "cie10_sugeridos": [
+      "Z71.3"
+    ],
+    "nivel_referencia_sugerido": "I, II o III nivel según adscripción, control actual y complejidad",
+    "severidad": [
+      {
+        "nivel": "Azul",
+        "criterio": "Manejo nutricional en I nivel si cuenta con profesional y no hay alta complejidad.",
+        "decision": "I nivel"
+      },
+      {
+        "nivel": "Naranja",
+        "criterio": "Comorbilidad, control en II/III nivel o condición compleja.",
+        "decision": "II/III nivel"
+      },
+      {
+        "nivel": "Rojo",
+        "criterio": "Inestabilidad clínica o emergencia médica asociada.",
+        "decision": "Emergencias/ruta médica"
+      }
+    ],
+    "criterios_referencia": "Toda referencia debe contener motivo, edad, diagnóstico, datos antropométricos, bioquímicos, clínicos, síntesis de evolución, tratamiento establecido y recomendaciones. Si el paciente está en control en Nutrición en EDUS en los últimos 3 años, no requiere nueva referencia salvo nuevo diagnóstico o interrupción por ausentismo injustificado.",
+    "signos_alarma_urgencias": "Inestabilidad clínica, descompensación metabólica, compromiso hemodinámico, emergencia obstétrica, pancreatitis, urgencia renal, dificultad respiratoria o complicación aguda: canalizar por ruta médica/emergencias.",
+    "examenes_laboratorio": "Bioquímica pertinente según patología: glicemia/HbA1c, perfil lipídico, función renal, hepática, hemograma u otros.",
+    "gabinete_requerido": "Según patología.",
+    "requisitos_expediente": "Motivo, edad, diagnóstico, antropometría, bioquímica, clínica, evolución, tratamiento, recomendaciones y control nutricional previo en EDUS.",
+    "manejo_previo": "Intervención inicial y educación nutricional según capacidad resolutiva. Verificar si ya está en control nutricional en EDUS en los últimos 3 años.",
+    "pasos_previos": "Validar adscripción, nivel donde mantiene control, disponibilidad de nutricionista, completitud de referencia y criterios.",
+    "no_corresponde_o_destino_alterno": "Devolver si la referencia está incompleta, no corresponde por adscripción, no cumple criterios o no corresponde al servicio.",
+    "observaciones": "Referencia incompleta puede ser devuelta a REDES/EBAIS para corrección.",
+    "alertas": [
+      "Falta antropometría",
+      "Falta bioquímica pertinente",
+      "Verificar control nutricional en EDUS últimos 3 años",
+      "Referencia incompleta puede ser devuelta"
+    ],
+    "fuente": [
+      "L.GM.DDSS.ARSDT-CNN-01092025. Lineamiento de referencia y contrarreferencia a Consulta Externa de Nutrición CCSS. Vigencia 2025-2029."
+    ]
+  },
+  {
+    "id": "nutricion_soporte_nutricional_2025",
+    "especialidad": "Nutrición",
+    "condicion": "Soporte nutricional y suplementación",
+    "grupo_etario": "Mayores de 13 años y población según comité local",
+    "prioridad": "Según nivel",
+    "cie10_sugeridos": [
+      "Z71.3",
+      "E46",
+      "Z93.1"
+    ],
+    "nivel_referencia_sugerido": "Nutrición local y comité/servicio correspondiente según criterio nutricional",
+    "severidad": [
+      {
+        "nivel": "Azul",
+        "criterio": "Manejo nutricional en I nivel si cuenta con profesional y no hay alta complejidad.",
+        "decision": "I nivel"
+      },
+      {
+        "nivel": "Naranja",
+        "criterio": "Comorbilidad, control en II/III nivel o condición compleja.",
+        "decision": "II/III nivel"
+      },
+      {
+        "nivel": "Rojo",
+        "criterio": "Inestabilidad clínica o emergencia médica asociada.",
+        "decision": "Emergencias/ruta médica"
+      }
+    ],
+    "criterios_referencia": "Inclusión: condición nutricional vulnerable previamente evaluada por Nutrición que no mejora tras intervención dietoterapéutica 3-4 meses; casos nuevos con sonda, gastrostomía o PEG cuya dieta artesanal es insuficiente; fórmula polimérica estándar referida de II/III; ileostomía de alto gasto, fístulas enterocutáneas o intestino corto. Exclusión: pérdida de peso, desnutrición, malnutrición, DLP, DM o baja ingesta sin valoración/revaloración por Nutrición; condición social como única indicación; expectativa de vida corta.",
+    "signos_alarma_urgencias": "Inestabilidad clínica, descompensación metabólica, compromiso hemodinámico, emergencia obstétrica, pancreatitis, urgencia renal, dificultad respiratoria o complicación aguda: canalizar por ruta médica/emergencias.",
+    "examenes_laboratorio": "Electrolitos, renal, hepática, hemograma, albúmina/proteínas si aplica.",
+    "gabinete_requerido": "Según vía de alimentación y complicaciones.",
+    "requisitos_expediente": "Valoración nutricional objetiva, intervención realizada, resultados obtenidos y motivo claro de solicitud.",
+    "manejo_previo": "Intervención inicial y educación nutricional según capacidad resolutiva. Verificar si ya está en control nutricional en EDUS en los últimos 3 años.",
+    "pasos_previos": "Validar adscripción, nivel donde mantiene control, disponibilidad de nutricionista, completitud de referencia y criterios.",
+    "no_corresponde_o_destino_alterno": "Devolver si la referencia está incompleta, no corresponde por adscripción, no cumple criterios o no corresponde al servicio.",
+    "observaciones": "Referencia incompleta puede ser devuelta a REDES/EBAIS para corrección.",
+    "alertas": [
+      "No solicitar fórmula sin valoración nutricional",
+      "Debe documentar intervención 3-4 meses si aplica",
+      "Condición social sola no indica suplementación"
+    ],
+    "fuente": [
+      "L.GM.DDSS.ARSDT-CNN-01092025. Lineamiento de referencia y contrarreferencia a Consulta Externa de Nutrición CCSS. Vigencia 2025-2029."
     ]
   },
   {
