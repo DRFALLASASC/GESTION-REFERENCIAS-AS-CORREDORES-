@@ -1,7 +1,6 @@
 {
   "nombre": "RefiereCR",
-  "version": "v6 validada nutrición exhaustiva",
-  "fecha_generacion": "2026-04-26",
-  "criterios": 156,
-  "validacion": "Nutrición no clasifica como Emergencias; condiciones agudas son alertas de seguridad/ruta médica."
+  "version": "v8 anemia + motor validado",
+  "fecha_generacion": "2026-04-27",
+  "criterios": 161
 }

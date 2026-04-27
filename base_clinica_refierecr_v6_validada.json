@@ -29,7 +29,8 @@
     "fuente": [
       "Criterio específico de valoración de disnea y edemas en protocolo de cardiología HCN.",
       "Archivo combinado: criteria_data_expanded.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "cardio_ref_general_adultos",
@@ -77,7 +78,8 @@
     "fuente": [
       "Protocolo Cardiología HCN",
       "Archivo combinado: criteria-data.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "cardio-consulta-valoracion-general-hcn-2021",
@@ -109,7 +111,8 @@
     "fuente": [
       "Requisitos de referencia a cardiología de adultos y procedimientos. Fuente: Protocolo Cardiología HCN y addendum 2021.",
       "Archivo combinado: criteria_data_expanded.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "bariatrica_niveles_atencion",
@@ -141,7 +144,8 @@
     "fuente": [
       "Manual de cirugía bariátrica 2020",
       "Archivo combinado: criteria-data.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "bariatrica_candidatura",
@@ -173,7 +177,8 @@
     "fuente": [
       "Manual de cirugía bariátrica 2020",
       "Archivo combinado: criteria-data.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "bariatrica_educacion_preoperatoria",
@@ -205,7 +210,8 @@
     "fuente": [
       "Manual de cirugía bariátrica 2020",
       "Archivo combinado: criteria-data.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "bariatrica_valoracion_psico_psiquia",
@@ -237,7 +243,8 @@
     "fuente": [
       "Manual de cirugía bariátrica 2020",
       "Archivo combinado: criteria-data.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "bariatrica_sesion_seguimiento",
@@ -269,7 +276,8 @@
     "fuente": [
       "Manual de cirugía bariátrica 2020",
       "Archivo combinado: criteria-data.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "cirugia_pediatrica_absceso_perianal",
@@ -301,7 +309,8 @@
     "fuente": [
       "Cirugía Pediátrica 2020",
       "Archivo combinado: criteria-data.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "cirugia_pediatrica_apendices_preauriculares",
@@ -333,7 +342,8 @@
     "fuente": [
       "Cirugía Pediátrica Hospital Ciudad Neily 2023",
       "Archivo combinado: criteria-data.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "cirugia_pediatrica_criptorquidea",
@@ -365,7 +375,8 @@
     "fuente": [
       "Cirugía Pediátrica Hospital Ciudad Neily 2023",
       "Archivo combinado: criteria-data.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "cirugia_pediatrica_fimosis",
@@ -397,7 +408,8 @@
     "fuente": [
       "Cirugía Pediátrica Hospital Ciudad Neily 2023",
       "Archivo combinado: criteria-data.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "cirugia_pediatrica_fusion_labios_menores",
@@ -429,7 +441,8 @@
     "fuente": [
       "Cirugía Pediátrica 2020",
       "Archivo combinado: criteria-data.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "cirugia_pediatrica_fistula_preauricular",
@@ -461,7 +474,8 @@
     "fuente": [
       "Cirugía Pediátrica Hospital Ciudad Neily 2023",
       "Archivo combinado: criteria-data.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "cirugia_pediatrica_hernia_umbilical",
@@ -493,7 +507,8 @@
     "fuente": [
       "Cirugía Pediátrica Hospital Ciudad Neily 2023",
       "Archivo combinado: criteria-data.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "cirugia_pediatrica_hernias_inguinales",
@@ -525,7 +540,8 @@
     "fuente": [
       "Cirugía Pediátrica Hospital Ciudad Neily 2023",
       "Archivo combinado: criteria-data.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "cirugia_pediatrica_hidrocele_quiste_cordon",
@@ -557,7 +573,8 @@
     "fuente": [
       "Cirugía Pediátrica Hospital Ciudad Neily 2023",
       "Archivo combinado: criteria-data.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "cirugia_pediatrica_hipertrofia_labios_menores",
@@ -589,7 +606,8 @@
     "fuente": [
       "Cirugía Pediátrica Hospital Ciudad Neily 2023",
       "Archivo combinado: criteria-data.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "cirugia_pediatrica_malformaciones_anorrectales",
@@ -621,7 +639,8 @@
     "fuente": [
       "Cirugía Pediátrica Hospital Ciudad Neily 2023",
       "Archivo combinado: criteria-data.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "cirugia_pediatrica_parafimosis",
@@ -653,7 +672,8 @@
     "fuente": [
       "Cirugía Pediátrica Hospital Ciudad Neily 2023 / Cirugía Pediátrica 2020",
       "Archivo combinado: criteria-data.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "cirugia_pediatrica_quiste_tirogloso",
@@ -685,7 +705,8 @@
     "fuente": [
       "Cirugía Pediátrica 2020 / HCN 2023",
       "Archivo combinado: criteria-data.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "cirugia_pediatrica_quistes_fistulas_cervicales",
@@ -717,7 +738,8 @@
     "fuente": [
       "Cirugía Pediátrica 2020 / HCN 2023",
       "Archivo combinado: criteria-data.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "cirugia_pediatrica_general",
@@ -754,7 +776,8 @@
     "fuente": [
       "Cirugía Pediátrica 2020",
       "Archivo combinado: criteria-data.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "cirugia_pediatrica_torsion_testicular",
@@ -786,7 +809,8 @@
     "fuente": [
       "Cirugía Pediátrica Hospital Ciudad Neily 2023",
       "Archivo combinado: criteria-data.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "derm_leishmaniasis",
@@ -818,7 +842,8 @@
     "fuente": [
       "Criterios de referencia Dermatología",
       "Archivo combinado: criteria-data.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "derm_onicomicosis",
@@ -850,7 +875,8 @@
     "fuente": [
       "Criterios de referencia Dermatología",
       "Archivo combinado: criteria-data.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "derm_pitiriasis_versicolor",
@@ -882,7 +908,8 @@
     "fuente": [
       "Criterios de referencia Dermatología",
       "Archivo combinado: criteria-data.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "derm_tina_capitis_querion",
@@ -914,7 +941,8 @@
     "fuente": [
       "Criterios de referencia Dermatología",
       "Archivo combinado: criteria-data.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "derm_tinas_candidas",
@@ -946,7 +974,8 @@
     "fuente": [
       "Criterios de referencia Dermatología",
       "Archivo combinado: criteria-data.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "derm_verrugas_condilomatosis",
@@ -983,7 +1012,8 @@
     "fuente": [
       "Criterios de referencia Dermatología",
       "Archivo combinado: criteria-data.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "pedia_rinosinusitis_bacteriana",
@@ -1018,7 +1048,8 @@
     "fuente": [
       "Rinosinusitis bacteriana aguda 2025-2030",
       "Archivo combinado: criteria-data.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "infectologia_meningitis_bacteriana",
@@ -1050,7 +1081,8 @@
     "fuente": [
       "Protocolo meningitis bacteriana 2023",
       "Archivo combinado: criteria-data.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "lumbar_cauda_equina",
@@ -1082,7 +1114,8 @@
     "fuente": [
       "Patología lumbar CCSS 2024-2028",
       "Archivo combinado: criteria-data.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "neurologia_ictus_agudo",
@@ -1119,7 +1152,8 @@
     "fuente": [
       "Protocolo ECV isquémico agudo CCSS 2023",
       "Archivo combinado: criteria-data.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "neurologia_encefalitis_meningoencefalitis",
@@ -1151,7 +1185,8 @@
     "fuente": [
       "Protocolo encefalitis y meningoencefalitis virales Costa Rica",
       "Archivo combinado: criteria-data.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "pedia_crup",
@@ -1185,7 +1220,8 @@
     "fuente": [
       "Crup 2025-2030",
       "Archivo combinado: criteria-data.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "lumbar_lumbago_ciatica",
@@ -1223,7 +1259,8 @@
     "fuente": [
       "Patología lumbar CCSS 2024-2028",
       "Archivo combinado: criteria-data.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "gastro-disfagia",
@@ -1255,7 +1292,8 @@
     "fuente": [
       "Fuente: Gastroenterología 2021.",
       "Archivo combinado: criteria_data_expanded.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "gastro-pirosis-reflujo-rutina",
@@ -1287,7 +1325,8 @@
     "fuente": [
       "Esofagitis C y D se refieren a consulta de gastroenterología; esofagitis A y B no ameritan control endoscópico, solo manejo en primer nivel. Fuente: Gastroenterología 2021.",
       "Archivo combinado: criteria_data_expanded.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "gastro_pirosis_reflujo",
@@ -1319,7 +1358,8 @@
     "fuente": [
       "Gastroenterología 2021",
       "Archivo combinado: criteria-data.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "gastro_ref_general",
@@ -1356,7 +1396,8 @@
     "fuente": [
       "Gastroenterología 2021",
       "Archivo combinado: criteria-data.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "gastro-generales-2021",
@@ -1403,7 +1444,8 @@
     "fuente": [
       "No referir síndrome digestivo irritable sin signos de alarma, hemorroides, pancreatitis, masa epigástrica, entre otros excluidos expresamente. Fuente: LT.GM.DDSS-AAIP-06052021.",
       "Archivo combinado: criteria_data_expanded.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "gastro-dispepsia",
@@ -1441,7 +1483,8 @@
     "fuente": [
       "Si la gastroscopía es negativa no amerita control. Fuente: Gastroenterología 2021.",
       "Archivo combinado: criteria_data_expanded.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "geriatria_comorbilidades_descompensadas",
@@ -1473,7 +1516,8 @@
     "fuente": [
       "Geriatría 2022",
       "Archivo combinado: criteria-data.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "geriatria_deterioro_funcional_subagudo",
@@ -1505,7 +1549,8 @@
     "fuente": [
       "Geriatría 2022",
       "Archivo combinado: criteria-data.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "geriatria_enfermedad_renal_cronica",
@@ -1537,7 +1582,8 @@
     "fuente": [
       "Geriatría 2022",
       "Archivo combinado: criteria-data.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "geriatria_incontinencia_urinaria",
@@ -1570,7 +1616,8 @@
     "fuente": [
       "Geriatría 2022",
       "Archivo combinado: criteria-data.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "geriatria_malnutricion",
@@ -1602,7 +1649,8 @@
     "fuente": [
       "Geriatría 2022",
       "Archivo combinado: criteria-data.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "geriatria_osteoporosis",
@@ -1634,7 +1682,8 @@
     "fuente": [
       "Geriatría 2022",
       "Archivo combinado: criteria-data.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "geriatria_perdida_peso_involuntaria",
@@ -1666,7 +1715,8 @@
     "fuente": [
       "Geriatría 2022",
       "Archivo combinado: criteria-data.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "geriatria_general",
@@ -1703,7 +1753,8 @@
     "fuente": [
       "Geriatría 2022",
       "Archivo combinado: criteria-data.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "geriatria_sindrome_caidas",
@@ -1735,7 +1786,8 @@
     "fuente": [
       "Geriatría 2022",
       "Archivo combinado: criteria-data.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "geriatria_sindrome_depresivo",
@@ -1774,7 +1826,8 @@
     "fuente": [
       "Geriatría 2022",
       "Archivo combinado: criteria-data.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "geriatria_memoria_cognicion",
@@ -1806,7 +1859,8 @@
     "fuente": [
       "Geriatría 2022",
       "Archivo combinado: criteria-data.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "iu_abordaje_inicial",
@@ -1839,7 +1893,8 @@
     "fuente": [
       "Protocolo de incontinencia urinaria 2022",
       "Archivo combinado: criteria-data.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "iu_ref_2do_3er_nivel",
@@ -1872,7 +1927,8 @@
     "fuente": [
       "Protocolo de incontinencia urinaria 2022",
       "Archivo combinado: criteria-data.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "iu_rehabilitacion",
@@ -1905,7 +1961,8 @@
     "fuente": [
       "Protocolo de incontinencia urinaria 2022",
       "Archivo combinado: criteria-data.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "iu_psicologia",
@@ -1938,7 +1995,8 @@
     "fuente": [
       "Protocolo de incontinencia urinaria 2022",
       "Archivo combinado: criteria-data.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "iu_complicaciones_postquirurgicas",
@@ -1971,7 +2029,8 @@
     "fuente": [
       "Protocolo de incontinencia urinaria 2022",
       "Archivo combinado: criteria-data.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "fisiatria_algias_cronicas_no_referir",
@@ -2009,7 +2068,8 @@
     "fuente": [
       "Criterios referencia Fisiatría nuevos HEP",
       "Archivo combinado: criteria-data.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "fisiatria_amputaciones",
@@ -2041,7 +2101,8 @@
     "fuente": [
       "Criterios referencia Fisiatría nuevos HEP",
       "Archivo combinado: criteria-data.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "fisiatria_pediatrica_defecto_postural",
@@ -2073,7 +2134,8 @@
     "fuente": [
       "Criterios referencia Fisiatría nuevos HEP",
       "Archivo combinado: criteria-data.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "fisiatria_rehab_general_requisitos",
@@ -2110,7 +2172,8 @@
     "fuente": [
       "Criterios referencia Fisiatría nuevos HEP",
       "Archivo combinado: criteria-data.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "fisiatria_ecv_secuelas",
@@ -2142,7 +2205,8 @@
     "fuente": [
       "Criterios referencia Fisiatría nuevos HEP",
       "Archivo combinado: criteria-data.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "fisiatria_lesion_medular_tce",
@@ -2174,7 +2238,8 @@
     "fuente": [
       "Criterios referencia Fisiatría nuevos HEP",
       "Archivo combinado: criteria-data.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "fisiatria_postquirurgicos_ortopedicos",
@@ -2206,7 +2271,8 @@
     "fuente": [
       "Criterios referencia Fisiatría nuevos HEP",
       "Archivo combinado: criteria-data.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "fisiatria_paralisis_facial",
@@ -2238,7 +2304,8 @@
     "fuente": [
       "Criterios referencia Fisiatría nuevos HEP",
       "Archivo combinado: criteria-data.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "paliativos-dolor-cronico-dificil-manejo",
@@ -2270,7 +2337,8 @@
     "fuente": [
       "Referencia por especialista en medicina paliativa o médico tratante de enfermedad dolorosa crónica cuando cumpla criterios. Fuente: Consolidado Cuidados Paliativos CCSS.",
       "Archivo combinado: criteria_data_expanded.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "paliativos-enfermedad-oncologica",
@@ -2302,7 +2370,8 @@
     "fuente": [
       "Todo paciente con patología oncológica puede ser atendido en unidad de control del dolor y cuidados paliativos. Fuente: Consolidado Cuidados Paliativos CCSS.",
       "Archivo combinado: criteria_data_expanded.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "lumbar_trastorno_disco_mielopatia",
@@ -2334,7 +2403,8 @@
     "fuente": [
       "Patología lumbar CCSS 2024-2028",
       "Archivo combinado: criteria-data.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "cefalalgia_manejo_referencia_neurologia",
@@ -2366,7 +2436,8 @@
     "fuente": [
       "Lineamiento cefaleas Neurología CCSS",
       "Archivo combinado: criteria-data.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "neurologia-cefalea-general-2022",
@@ -2398,7 +2469,8 @@
     "fuente": [
       "Fuente: LT.GM.DDSS.AAIP.140522.",
       "Archivo combinado: criteria_data_expanded.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "nut_2025_cancer",
@@ -2444,7 +2516,9 @@
     ],
     "fuente": [
       "L.GM.DDSS.ARSDT-CNN-01092025. Lineamiento de referencia y contrarreferencia a los Servicios de Consulta Externa de Nutrición en los establecimientos de salud de la CCSS. Vigencia 2025-2029."
-    ]
+    ],
+    "clasificacion_motor": "consulta_externa_nutricion",
+    "nota_validacion": "Nutrición se maneja como especialidad de consulta externa por nivel I, II o III. No clasifica casos como Emergencias; si hay inestabilidad, se emite alerta de seguridad para ruta médica correspondiente."
   },
   {
     "id": "nut_2025_desnutricion_perdida_peso",
@@ -2490,7 +2564,9 @@
     ],
     "fuente": [
       "L.GM.DDSS.ARSDT-CNN-01092025. Lineamiento de referencia y contrarreferencia a los Servicios de Consulta Externa de Nutrición en los establecimientos de salud de la CCSS. Vigencia 2025-2029."
-    ]
+    ],
+    "clasificacion_motor": "consulta_externa_nutricion",
+    "nota_validacion": "Nutrición se maneja como especialidad de consulta externa por nivel I, II o III. No clasifica casos como Emergencias; si hay inestabilidad, se emite alerta de seguridad para ruta médica correspondiente."
   },
   {
     "id": "nut_2025_dm",
@@ -2537,7 +2613,9 @@
     ],
     "fuente": [
       "L.GM.DDSS.ARSDT-CNN-01092025. Lineamiento de referencia y contrarreferencia a los Servicios de Consulta Externa de Nutrición en los establecimientos de salud de la CCSS. Vigencia 2025-2029."
-    ]
+    ],
+    "clasificacion_motor": "consulta_externa_nutricion",
+    "nota_validacion": "Nutrición se maneja como especialidad de consulta externa por nivel I, II o III. No clasifica casos como Emergencias; si hay inestabilidad, se emite alerta de seguridad para ruta médica correspondiente."
   },
   {
     "id": "nut_2025_dislipidemias",
@@ -2584,7 +2662,9 @@
     ],
     "fuente": [
       "L.GM.DDSS.ARSDT-CNN-01092025. Lineamiento de referencia y contrarreferencia a los Servicios de Consulta Externa de Nutrición en los establecimientos de salud de la CCSS. Vigencia 2025-2029."
-    ]
+    ],
+    "clasificacion_motor": "consulta_externa_nutricion",
+    "nota_validacion": "Nutrición se maneja como especialidad de consulta externa por nivel I, II o III. No clasifica casos como Emergencias; si hay inestabilidad, se emite alerta de seguridad para ruta médica correspondiente."
   },
   {
     "id": "nut_2025_embarazo",
@@ -2633,7 +2713,9 @@
     ],
     "fuente": [
       "L.GM.DDSS.ARSDT-CNN-01092025. Lineamiento de referencia y contrarreferencia a los Servicios de Consulta Externa de Nutrición en los establecimientos de salud de la CCSS. Vigencia 2025-2029."
-    ]
+    ],
+    "clasificacion_motor": "consulta_externa_nutricion",
+    "nota_validacion": "Nutrición se maneja como especialidad de consulta externa por nivel I, II o III. No clasifica casos como Emergencias; si hay inestabilidad, se emite alerta de seguridad para ruta médica correspondiente."
   },
   {
     "id": "nut_2025_enfermedad_renal",
@@ -2678,7 +2760,9 @@
     ],
     "fuente": [
       "L.GM.DDSS.ARSDT-CNN-01092025. Lineamiento de referencia y contrarreferencia a los Servicios de Consulta Externa de Nutrición en los establecimientos de salud de la CCSS. Vigencia 2025-2029."
-    ]
+    ],
+    "clasificacion_motor": "consulta_externa_nutricion",
+    "nota_validacion": "Nutrición se maneja como especialidad de consulta externa por nivel I, II o III. No clasifica casos como Emergencias; si hay inestabilidad, se emite alerta de seguridad para ruta médica correspondiente."
   },
   {
     "id": "nut_2025_hepatobiliar_pancreas",
@@ -2729,7 +2813,9 @@
     ],
     "fuente": [
       "L.GM.DDSS.ARSDT-CNN-01092025. Lineamiento de referencia y contrarreferencia a los Servicios de Consulta Externa de Nutrición en los establecimientos de salud de la CCSS. Vigencia 2025-2029."
-    ]
+    ],
+    "clasificacion_motor": "consulta_externa_nutricion",
+    "nota_validacion": "Nutrición se maneja como especialidad de consulta externa por nivel I, II o III. No clasifica casos como Emergencias; si hay inestabilidad, se emite alerta de seguridad para ruta médica correspondiente."
   },
   {
     "id": "nut_2025_hta",
@@ -2775,7 +2861,9 @@
     ],
     "fuente": [
       "L.GM.DDSS.ARSDT-CNN-01092025. Lineamiento de referencia y contrarreferencia a los Servicios de Consulta Externa de Nutrición en los establecimientos de salud de la CCSS. Vigencia 2025-2029."
-    ]
+    ],
+    "clasificacion_motor": "consulta_externa_nutricion",
+    "nota_validacion": "Nutrición se maneja como especialidad de consulta externa por nivel I, II o III. No clasifica casos como Emergencias; si hay inestabilidad, se emite alerta de seguridad para ruta médica correspondiente."
   },
   {
     "id": "nut_2025_maltrato_negligencia",
@@ -2821,7 +2909,9 @@
     ],
     "fuente": [
       "L.GM.DDSS.ARSDT-CNN-01092025. Lineamiento de referencia y contrarreferencia a los Servicios de Consulta Externa de Nutrición en los establecimientos de salud de la CCSS. Vigencia 2025-2029."
-    ]
+    ],
+    "clasificacion_motor": "consulta_externa_nutricion",
+    "nota_validacion": "Nutrición se maneja como especialidad de consulta externa por nivel I, II o III. No clasifica casos como Emergencias; si hay inestabilidad, se emite alerta de seguridad para ruta médica correspondiente."
   },
   {
     "id": "nut_2025_menores_12",
@@ -2874,7 +2964,9 @@
     ],
     "fuente": [
       "L.GM.DDSS.ARSDT-CNN-01092025. Lineamiento de referencia y contrarreferencia a los Servicios de Consulta Externa de Nutrición en los establecimientos de salud de la CCSS. Vigencia 2025-2029."
-    ]
+    ],
+    "clasificacion_motor": "consulta_externa_nutricion",
+    "nota_validacion": "Nutrición se maneja como especialidad de consulta externa por nivel I, II o III. No clasifica casos como Emergencias; si hay inestabilidad, se emite alerta de seguridad para ruta médica correspondiente."
   },
   {
     "id": "nut_2025_obesidad",
@@ -2922,7 +3014,9 @@
     ],
     "fuente": [
       "L.GM.DDSS.ARSDT-CNN-01092025. Lineamiento de referencia y contrarreferencia a los Servicios de Consulta Externa de Nutrición en los establecimientos de salud de la CCSS. Vigencia 2025-2029."
-    ]
+    ],
+    "clasificacion_motor": "consulta_externa_nutricion",
+    "nota_validacion": "Nutrición se maneja como especialidad de consulta externa por nivel I, II o III. No clasifica casos como Emergencias; si hay inestabilidad, se emite alerta de seguridad para ruta médica correspondiente."
   },
   {
     "id": "nut_2025_hnn",
@@ -2970,7 +3064,9 @@
     ],
     "fuente": [
       "L.GM.DDSS.ARSDT-CNN-01092025. Lineamiento de referencia y contrarreferencia a los Servicios de Consulta Externa de Nutrición en los establecimientos de salud de la CCSS. Vigencia 2025-2029."
-    ]
+    ],
+    "clasificacion_motor": "consulta_externa_nutricion",
+    "nota_validacion": "Nutrición se maneja como especialidad de consulta externa por nivel I, II o III. No clasifica casos como Emergencias; si hay inestabilidad, se emite alerta de seguridad para ruta médica correspondiente."
   },
   {
     "id": "nut_2025_requisitos_generales",
@@ -3015,7 +3111,9 @@
     ],
     "fuente": [
       "L.GM.DDSS.ARSDT-CNN-01092025. Lineamiento de referencia y contrarreferencia a los Servicios de Consulta Externa de Nutrición en los establecimientos de salud de la CCSS. Vigencia 2025-2029."
-    ]
+    ],
+    "clasificacion_motor": "consulta_externa_nutricion",
+    "nota_validacion": "Nutrición se maneja como especialidad de consulta externa por nivel I, II o III. No clasifica casos como Emergencias; si hay inestabilidad, se emite alerta de seguridad para ruta médica correspondiente."
   },
   {
     "id": "nut_2025_soporte_nutricional",
@@ -3062,7 +3160,9 @@
     ],
     "fuente": [
       "L.GM.DDSS.ARSDT-CNN-01092025. Lineamiento de referencia y contrarreferencia a los Servicios de Consulta Externa de Nutrición en los establecimientos de salud de la CCSS. Vigencia 2025-2029."
-    ]
+    ],
+    "clasificacion_motor": "consulta_externa_nutricion",
+    "nota_validacion": "Nutrición se maneja como especialidad de consulta externa por nivel I, II o III. No clasifica casos como Emergencias; si hay inestabilidad, se emite alerta de seguridad para ruta médica correspondiente."
   },
   {
     "id": "oftalmo_diabetes_fondo_ojo",
@@ -3095,7 +3195,8 @@
     "fuente": [
       "Oftalmología HCN 2024",
       "Archivo combinado: criteria-data.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "oftalmo_estrabismo",
@@ -3127,7 +3228,8 @@
     "fuente": [
       "Oftalmología HCN 2024",
       "Archivo combinado: criteria-data.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "oftalmo-pterigion",
@@ -3159,7 +3261,8 @@
     "fuente": [
       "Fuente: Oftalmología HCN.",
       "Archivo combinado: criteria_data_expanded.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "oftalmo_perdida_visual_subita",
@@ -3191,7 +3294,8 @@
     "fuente": [
       "Oftalmología HCN 2024",
       "Archivo combinado: criteria-data.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "oftalmo_general",
@@ -3229,7 +3333,8 @@
     "fuente": [
       "Protocolo Oftalmología HCN",
       "Archivo combinado: criteria-data.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "oftalmo-referencia-general-hcn",
@@ -3267,7 +3372,8 @@
     "fuente": [
       "Fuente: Protocolo Oftalmología HCN.",
       "Archivo combinado: criteria_data_expanded.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "oftalmo_requisitos_generales",
@@ -3300,7 +3406,8 @@
     "fuente": [
       "Oftalmología HCN 2024",
       "Archivo combinado: criteria-data.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "oftalmo_glaucoma_sospecha",
@@ -3333,7 +3440,8 @@
     "fuente": [
       "Oftalmología HCN 2024",
       "Archivo combinado: criteria-data.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "lumbar_radiculopatia_espondilosis",
@@ -3371,7 +3479,8 @@
     "fuente": [
       "Patología lumbar CCSS 2024-2028",
       "Archivo combinado: criteria-data.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "orl-absceso-periamigdalino",
@@ -3403,7 +3512,8 @@
     "fuente": [
       "Al palpar pueden sentirse fluctuaciones o crépitos, no solo induración. Fuente: ORL 2021.",
       "Archivo combinado: criteria_data_expanded.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "orl-amigdalitis-cronica",
@@ -3435,7 +3545,8 @@
     "fuente": [
       "Fuente: ORL 2021.",
       "Archivo combinado: criteria_data_expanded.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "orl-general-2021",
@@ -3467,7 +3578,8 @@
     "fuente": [
       "Fuente: ORL 2021.",
       "Archivo combinado: criteria_data_expanded.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "pedia_adenopatias_prioridad",
@@ -3499,7 +3611,8 @@
     "fuente": [
       "Pediatría 2020",
       "Archivo combinado: criteria-data.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "pedia_adenopatias_cupo",
@@ -3531,7 +3644,8 @@
     "fuente": [
       "Pediatría 2020",
       "Archivo combinado: criteria-data.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "pedia_arritmia_cupo",
@@ -3563,7 +3677,8 @@
     "fuente": [
       "Pediatría 2020",
       "Archivo combinado: criteria-data.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "pedia_arritmia_urgencias",
@@ -3595,7 +3710,8 @@
     "fuente": [
       "Pediatría 2020",
       "Archivo combinado: criteria-data.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "pedia_asma",
@@ -3627,7 +3743,8 @@
     "fuente": [
       "Pediatría 2020",
       "Archivo combinado: criteria-data.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "pedia_baja_talla",
@@ -3659,7 +3776,8 @@
     "fuente": [
       "Pediatría 2020",
       "Archivo combinado: criteria-data.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "pedia_bronquiolitis",
@@ -3691,7 +3809,8 @@
     "fuente": [
       "Pediatría 2020",
       "Archivo combinado: criteria-data.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "pedia_cefalea_cupo",
@@ -3723,7 +3842,8 @@
     "fuente": [
       "Pediatría 2020",
       "Archivo combinado: criteria-data.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "pedia_cefalea_prioridad",
@@ -3760,7 +3880,8 @@
     "fuente": [
       "Pediatría 2020",
       "Archivo combinado: criteria-data.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "pedia_crup_recurrente",
@@ -3792,7 +3913,8 @@
     "fuente": [
       "Pediatría 2020",
       "Archivo combinado: criteria-data.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "pedia_dermatitis_atopica",
@@ -3825,7 +3947,8 @@
     "fuente": [
       "Pediatría 2020",
       "Archivo combinado: criteria-data.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "pedia_desnutricion_acupo",
@@ -3862,7 +3985,8 @@
     "fuente": [
       "Pediatría 2020",
       "Archivo combinado: criteria-data.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "pedia_desnutricion_prioridad",
@@ -3894,7 +4018,8 @@
     "fuente": [
       "Pediatría 2020",
       "Archivo combinado: criteria-data.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "pedia_dolor_abdominal_recurrente_prioridad",
@@ -3926,7 +4051,8 @@
     "fuente": [
       "Pediatría 2020",
       "Archivo combinado: criteria-data.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "pedia_dolor_toracico_prioridad",
@@ -3964,7 +4090,8 @@
     "fuente": [
       "Pediatría 2020",
       "Archivo combinado: criteria-data.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "pedia_dolor_toracico_cupo",
@@ -4001,7 +4128,8 @@
     "fuente": [
       "Pediatría 2020",
       "Archivo combinado: criteria-data.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "pedia_no_referir_dolores_crecimiento",
@@ -4033,7 +4161,8 @@
     "fuente": [
       "Pediatría 2020",
       "Archivo combinado: criteria-data.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "pedia_encopresis",
@@ -4065,7 +4194,8 @@
     "fuente": [
       "Pediatría 2020",
       "Archivo combinado: criteria-data.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "pedia_estrenimiento",
@@ -4102,7 +4232,8 @@
     "fuente": [
       "Pediatría 2020",
       "Archivo combinado: criteria-data.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "pedia_hipertrofia_adenoides",
@@ -4134,7 +4265,8 @@
     "fuente": [
       "Pediatría 2020",
       "Archivo combinado: criteria-data.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "pedia_hipertrofia_amigdalas",
@@ -4171,7 +4303,8 @@
     "fuente": [
       "Pediatría 2020",
       "Archivo combinado: criteria-data.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "pedia_ictericia",
@@ -4203,7 +4336,8 @@
     "fuente": [
       "Pediatría 2020",
       "Archivo combinado: criteria-data.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "pedia_itu_prioridad",
@@ -4240,7 +4374,8 @@
     "fuente": [
       "Pediatría 2020",
       "Archivo combinado: criteria-data.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "pedia_itu_acupo",
@@ -4272,7 +4407,8 @@
     "fuente": [
       "Pediatría 2020",
       "Archivo combinado: criteria-data.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "pedia_infeccion_recurrente",
@@ -4304,7 +4440,8 @@
     "fuente": [
       "Pediatría 2020",
       "Archivo combinado: criteria-data.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "pedia_leucopenia_prioridad",
@@ -4336,7 +4473,8 @@
     "fuente": [
       "Pediatría 2020",
       "Archivo combinado: criteria-data.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "pedia_leucopenia_acupo",
@@ -4368,7 +4506,8 @@
     "fuente": [
       "Pediatría 2020",
       "Archivo combinado: criteria-data.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "pedia_macrocefalia_prioridad",
@@ -4400,7 +4539,8 @@
     "fuente": [
       "Pediatría 2020",
       "Archivo combinado: criteria-data.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "pedia_macrocefalia_acupo",
@@ -4432,7 +4572,8 @@
     "fuente": [
       "Pediatría 2020",
       "Archivo combinado: criteria-data.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "pedia_microcefalia_prioridad",
@@ -4464,7 +4605,8 @@
     "fuente": [
       "Pediatría 2020",
       "Archivo combinado: criteria-data.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "pedia_microcefalia_acupo",
@@ -4496,7 +4638,8 @@
     "fuente": [
       "Pediatría 2020",
       "Archivo combinado: criteria-data.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "pedia_hta_presion_elevada",
@@ -4538,7 +4681,8 @@
     "fuente": [
       "PAC HTA niños y niñas 2023",
       "Archivo combinado: criteria-data.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "pedia_general",
@@ -4570,7 +4714,8 @@
     "fuente": [
       "Pediatría 2020",
       "Archivo combinado: criteria-data.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "pedia_rinitis_alergica_2020",
@@ -4602,7 +4747,8 @@
     "fuente": [
       "Pediatría 2020",
       "Archivo combinado: criteria-data.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "pedia_sincope_prioridad",
@@ -4635,7 +4781,8 @@
     "fuente": [
       "Pediatría 2020",
       "Archivo combinado: criteria-data.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "pedia_sincope_acupo",
@@ -4667,7 +4814,8 @@
     "fuente": [
       "Pediatría 2020",
       "Archivo combinado: criteria-data.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "pedia_tdah",
@@ -4699,7 +4847,8 @@
     "fuente": [
       "Pediatría 2020",
       "Archivo combinado: criteria-data.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "pedia_rinitis_alergica_2025",
@@ -4736,7 +4885,8 @@
     "fuente": [
       "Rinitis alérgica niños y niñas 2025-2030",
       "Archivo combinado: criteria-data.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "psicologia_segundo_nivel_criterio_general",
@@ -4768,7 +4918,8 @@
     "fuente": [
       "Lineamiento Psicología 2024",
       "Archivo combinado: criteria-data.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "psicologia-general-2024",
@@ -4805,7 +4956,8 @@
     "fuente": [
       "Fuente: Psicología 2024.",
       "Archivo combinado: criteria_data_expanded.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "psiquiatria_depresion_moderada_grave",
@@ -4843,7 +4995,8 @@
     "fuente": [
       "Psiquiatría 2022",
       "Archivo combinado: criteria-data.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "psiquiatria_psicosis",
@@ -4875,7 +5028,8 @@
     "fuente": [
       "Psiquiatría 2022",
       "Archivo combinado: criteria-data.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "psiquiatria-general-2022",
@@ -4907,7 +5061,8 @@
     "fuente": [
       "Fuente: Psiquiatría 2022.",
       "Archivo combinado: criteria_data_expanded.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "psiquiatria_trastorno_bipolar",
@@ -4941,7 +5096,8 @@
     "fuente": [
       "Psiquiatría 2022",
       "Archivo combinado: criteria-data.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "radiologia-reglas-generales-2021",
@@ -4973,7 +5129,8 @@
     "fuente": [
       "Las boletas sin información suficiente pueden devolverse para aclarar o corregir. Fuente: LT.GM.DDSS.AAIP.280421.",
       "Archivo combinado: criteria_data_expanded.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "urologia-circuncision",
@@ -5005,7 +5162,8 @@
     "fuente": [
       "Fuente: Urología 2021.",
       "Archivo combinado: criteria_data_expanded.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "urologia-cancer-prostata",
@@ -5038,7 +5196,8 @@
     "fuente": [
       "Mayor riesgo en raza negra, mayores de 50 años y antecedente heredofamiliar de primera línea. Fuente: Urología 2021.",
       "Archivo combinado: criteria_data_expanded.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "urologia_epididimitis_orquitis_aguda",
@@ -5070,7 +5229,8 @@
     "fuente": [
       "Urología 2021",
       "Archivo combinado: criteria-data.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "urologia_hpb_luts",
@@ -5102,7 +5262,8 @@
     "fuente": [
       "Urología 2021",
       "Archivo combinado: criteria-data.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "urologia_incontinencia_femenina",
@@ -5135,7 +5296,8 @@
     "fuente": [
       "Urología 2021",
       "Archivo combinado: criteria-data.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "urologia_infertilidad",
@@ -5168,7 +5330,8 @@
     "fuente": [
       "Urología 2021",
       "Archivo combinado: criteria-data.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "urologia-litiasis-renal-colico",
@@ -5205,7 +5368,8 @@
     "fuente": [
       "Fuente: Urología 2021.",
       "Archivo combinado: criteria_data_expanded.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "urologia_orquialgia",
@@ -5242,7 +5406,8 @@
     "fuente": [
       "Urología 2021",
       "Archivo combinado: criteria-data.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "urologia-patologia-escrotal",
@@ -5279,7 +5444,8 @@
     "fuente": [
       "Fuente: Urología 2021.",
       "Archivo combinado: criteria_data_expanded.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "urologia-prostatitis",
@@ -5316,7 +5482,8 @@
     "fuente": [
       "Fuente: Urología 2021.",
       "Archivo combinado: criteria_data_expanded.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "urologia-general-2021",
@@ -5353,7 +5520,8 @@
     "fuente": [
       "Fuente: Urología 2021.",
       "Archivo combinado: criteria_data_expanded.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "urologia-sepsis-urinaria-repeticion",
@@ -5390,7 +5558,8 @@
     "fuente": [
       "Fuente: Urología 2021.",
       "Archivo combinado: criteria_data_expanded.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "urologia_cancer_prostata",
@@ -5423,6 +5592,7 @@
     "fuente": [
       "Urología 2021",
       "Archivo combinado: criteria-data.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   }
 ]

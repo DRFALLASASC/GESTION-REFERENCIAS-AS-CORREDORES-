@@ -29,7 +29,8 @@ window.CRITERIA_DATA = [
     "fuente": [
       "Criterio específico de valoración de disnea y edemas en protocolo de cardiología HCN.",
       "Archivo combinado: criteria_data_expanded.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "cardio_ref_general_adultos",
@@ -77,7 +78,8 @@ window.CRITERIA_DATA = [
     "fuente": [
       "Protocolo Cardiología HCN",
       "Archivo combinado: criteria-data.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "cardio-consulta-valoracion-general-hcn-2021",
@@ -109,7 +111,8 @@ window.CRITERIA_DATA = [
     "fuente": [
       "Requisitos de referencia a cardiología de adultos y procedimientos. Fuente: Protocolo Cardiología HCN y addendum 2021.",
       "Archivo combinado: criteria_data_expanded.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "bariatrica_niveles_atencion",
@@ -141,7 +144,8 @@ window.CRITERIA_DATA = [
     "fuente": [
       "Manual de cirugía bariátrica 2020",
       "Archivo combinado: criteria-data.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "bariatrica_candidatura",
@@ -173,7 +177,8 @@ window.CRITERIA_DATA = [
     "fuente": [
       "Manual de cirugía bariátrica 2020",
       "Archivo combinado: criteria-data.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "bariatrica_educacion_preoperatoria",
@@ -205,7 +210,8 @@ window.CRITERIA_DATA = [
     "fuente": [
       "Manual de cirugía bariátrica 2020",
       "Archivo combinado: criteria-data.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "bariatrica_valoracion_psico_psiquia",
@@ -237,7 +243,8 @@ window.CRITERIA_DATA = [
     "fuente": [
       "Manual de cirugía bariátrica 2020",
       "Archivo combinado: criteria-data.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "bariatrica_sesion_seguimiento",
@@ -269,7 +276,8 @@ window.CRITERIA_DATA = [
     "fuente": [
       "Manual de cirugía bariátrica 2020",
       "Archivo combinado: criteria-data.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "cirugia_pediatrica_absceso_perianal",
@@ -301,7 +309,8 @@ window.CRITERIA_DATA = [
     "fuente": [
       "Cirugía Pediátrica 2020",
       "Archivo combinado: criteria-data.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "cirugia_pediatrica_apendices_preauriculares",
@@ -333,7 +342,8 @@ window.CRITERIA_DATA = [
     "fuente": [
       "Cirugía Pediátrica Hospital Ciudad Neily 2023",
       "Archivo combinado: criteria-data.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "cirugia_pediatrica_criptorquidea",
@@ -365,7 +375,8 @@ window.CRITERIA_DATA = [
     "fuente": [
       "Cirugía Pediátrica Hospital Ciudad Neily 2023",
       "Archivo combinado: criteria-data.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "cirugia_pediatrica_fimosis",
@@ -397,7 +408,8 @@ window.CRITERIA_DATA = [
     "fuente": [
       "Cirugía Pediátrica Hospital Ciudad Neily 2023",
       "Archivo combinado: criteria-data.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "cirugia_pediatrica_fusion_labios_menores",
@@ -429,7 +441,8 @@ window.CRITERIA_DATA = [
     "fuente": [
       "Cirugía Pediátrica 2020",
       "Archivo combinado: criteria-data.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "cirugia_pediatrica_fistula_preauricular",
@@ -461,7 +474,8 @@ window.CRITERIA_DATA = [
     "fuente": [
       "Cirugía Pediátrica Hospital Ciudad Neily 2023",
       "Archivo combinado: criteria-data.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "cirugia_pediatrica_hernia_umbilical",
@@ -493,7 +507,8 @@ window.CRITERIA_DATA = [
     "fuente": [
       "Cirugía Pediátrica Hospital Ciudad Neily 2023",
       "Archivo combinado: criteria-data.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "cirugia_pediatrica_hernias_inguinales",
@@ -525,7 +540,8 @@ window.CRITERIA_DATA = [
     "fuente": [
       "Cirugía Pediátrica Hospital Ciudad Neily 2023",
       "Archivo combinado: criteria-data.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "cirugia_pediatrica_hidrocele_quiste_cordon",
@@ -557,7 +573,8 @@ window.CRITERIA_DATA = [
     "fuente": [
       "Cirugía Pediátrica Hospital Ciudad Neily 2023",
       "Archivo combinado: criteria-data.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "cirugia_pediatrica_hipertrofia_labios_menores",
@@ -589,7 +606,8 @@ window.CRITERIA_DATA = [
     "fuente": [
       "Cirugía Pediátrica Hospital Ciudad Neily 2023",
       "Archivo combinado: criteria-data.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "cirugia_pediatrica_malformaciones_anorrectales",
@@ -621,7 +639,8 @@ window.CRITERIA_DATA = [
     "fuente": [
       "Cirugía Pediátrica Hospital Ciudad Neily 2023",
       "Archivo combinado: criteria-data.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "cirugia_pediatrica_parafimosis",
@@ -653,7 +672,8 @@ window.CRITERIA_DATA = [
     "fuente": [
       "Cirugía Pediátrica Hospital Ciudad Neily 2023 / Cirugía Pediátrica 2020",
       "Archivo combinado: criteria-data.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "cirugia_pediatrica_quiste_tirogloso",
@@ -685,7 +705,8 @@ window.CRITERIA_DATA = [
     "fuente": [
       "Cirugía Pediátrica 2020 / HCN 2023",
       "Archivo combinado: criteria-data.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "cirugia_pediatrica_quistes_fistulas_cervicales",
@@ -717,7 +738,8 @@ window.CRITERIA_DATA = [
     "fuente": [
       "Cirugía Pediátrica 2020 / HCN 2023",
       "Archivo combinado: criteria-data.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "cirugia_pediatrica_general",
@@ -754,7 +776,8 @@ window.CRITERIA_DATA = [
     "fuente": [
       "Cirugía Pediátrica 2020",
       "Archivo combinado: criteria-data.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "cirugia_pediatrica_torsion_testicular",
@@ -786,7 +809,8 @@ window.CRITERIA_DATA = [
     "fuente": [
       "Cirugía Pediátrica Hospital Ciudad Neily 2023",
       "Archivo combinado: criteria-data.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "derm_leishmaniasis",
@@ -818,7 +842,8 @@ window.CRITERIA_DATA = [
     "fuente": [
       "Criterios de referencia Dermatología",
       "Archivo combinado: criteria-data.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "derm_onicomicosis",
@@ -850,7 +875,8 @@ window.CRITERIA_DATA = [
     "fuente": [
       "Criterios de referencia Dermatología",
       "Archivo combinado: criteria-data.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "derm_pitiriasis_versicolor",
@@ -882,7 +908,8 @@ window.CRITERIA_DATA = [
     "fuente": [
       "Criterios de referencia Dermatología",
       "Archivo combinado: criteria-data.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "derm_tina_capitis_querion",
@@ -914,7 +941,8 @@ window.CRITERIA_DATA = [
     "fuente": [
       "Criterios de referencia Dermatología",
       "Archivo combinado: criteria-data.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "derm_tinas_candidas",
@@ -946,7 +974,8 @@ window.CRITERIA_DATA = [
     "fuente": [
       "Criterios de referencia Dermatología",
       "Archivo combinado: criteria-data.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "derm_verrugas_condilomatosis",
@@ -983,7 +1012,8 @@ window.CRITERIA_DATA = [
     "fuente": [
       "Criterios de referencia Dermatología",
       "Archivo combinado: criteria-data.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "pedia_rinosinusitis_bacteriana",
@@ -1018,7 +1048,8 @@ window.CRITERIA_DATA = [
     "fuente": [
       "Rinosinusitis bacteriana aguda 2025-2030",
       "Archivo combinado: criteria-data.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "infectologia_meningitis_bacteriana",
@@ -1050,7 +1081,8 @@ window.CRITERIA_DATA = [
     "fuente": [
       "Protocolo meningitis bacteriana 2023",
       "Archivo combinado: criteria-data.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "lumbar_cauda_equina",
@@ -1082,7 +1114,8 @@ window.CRITERIA_DATA = [
     "fuente": [
       "Patología lumbar CCSS 2024-2028",
       "Archivo combinado: criteria-data.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "neurologia_ictus_agudo",
@@ -1119,7 +1152,8 @@ window.CRITERIA_DATA = [
     "fuente": [
       "Protocolo ECV isquémico agudo CCSS 2023",
       "Archivo combinado: criteria-data.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "neurologia_encefalitis_meningoencefalitis",
@@ -1151,7 +1185,8 @@ window.CRITERIA_DATA = [
     "fuente": [
       "Protocolo encefalitis y meningoencefalitis virales Costa Rica",
       "Archivo combinado: criteria-data.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "pedia_crup",
@@ -1185,7 +1220,8 @@ window.CRITERIA_DATA = [
     "fuente": [
       "Crup 2025-2030",
       "Archivo combinado: criteria-data.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "lumbar_lumbago_ciatica",
@@ -1223,7 +1259,8 @@ window.CRITERIA_DATA = [
     "fuente": [
       "Patología lumbar CCSS 2024-2028",
       "Archivo combinado: criteria-data.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "gastro-disfagia",
@@ -1255,7 +1292,8 @@ window.CRITERIA_DATA = [
     "fuente": [
       "Fuente: Gastroenterología 2021.",
       "Archivo combinado: criteria_data_expanded.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "gastro-pirosis-reflujo-rutina",
@@ -1287,7 +1325,8 @@ window.CRITERIA_DATA = [
     "fuente": [
       "Esofagitis C y D se refieren a consulta de gastroenterología; esofagitis A y B no ameritan control endoscópico, solo manejo en primer nivel. Fuente: Gastroenterología 2021.",
       "Archivo combinado: criteria_data_expanded.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "gastro_pirosis_reflujo",
@@ -1319,7 +1358,8 @@ window.CRITERIA_DATA = [
     "fuente": [
       "Gastroenterología 2021",
       "Archivo combinado: criteria-data.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "gastro_ref_general",
@@ -1356,7 +1396,8 @@ window.CRITERIA_DATA = [
     "fuente": [
       "Gastroenterología 2021",
       "Archivo combinado: criteria-data.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "gastro-generales-2021",
@@ -1403,7 +1444,8 @@ window.CRITERIA_DATA = [
     "fuente": [
       "No referir síndrome digestivo irritable sin signos de alarma, hemorroides, pancreatitis, masa epigástrica, entre otros excluidos expresamente. Fuente: LT.GM.DDSS-AAIP-06052021.",
       "Archivo combinado: criteria_data_expanded.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "gastro-dispepsia",
@@ -1441,7 +1483,8 @@ window.CRITERIA_DATA = [
     "fuente": [
       "Si la gastroscopía es negativa no amerita control. Fuente: Gastroenterología 2021.",
       "Archivo combinado: criteria_data_expanded.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "geriatria_comorbilidades_descompensadas",
@@ -1473,7 +1516,8 @@ window.CRITERIA_DATA = [
     "fuente": [
       "Geriatría 2022",
       "Archivo combinado: criteria-data.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "geriatria_deterioro_funcional_subagudo",
@@ -1505,7 +1549,8 @@ window.CRITERIA_DATA = [
     "fuente": [
       "Geriatría 2022",
       "Archivo combinado: criteria-data.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "geriatria_enfermedad_renal_cronica",
@@ -1537,7 +1582,8 @@ window.CRITERIA_DATA = [
     "fuente": [
       "Geriatría 2022",
       "Archivo combinado: criteria-data.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "geriatria_incontinencia_urinaria",
@@ -1570,7 +1616,8 @@ window.CRITERIA_DATA = [
     "fuente": [
       "Geriatría 2022",
       "Archivo combinado: criteria-data.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "geriatria_malnutricion",
@@ -1602,7 +1649,8 @@ window.CRITERIA_DATA = [
     "fuente": [
       "Geriatría 2022",
       "Archivo combinado: criteria-data.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "geriatria_osteoporosis",
@@ -1634,7 +1682,8 @@ window.CRITERIA_DATA = [
     "fuente": [
       "Geriatría 2022",
       "Archivo combinado: criteria-data.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "geriatria_perdida_peso_involuntaria",
@@ -1666,7 +1715,8 @@ window.CRITERIA_DATA = [
     "fuente": [
       "Geriatría 2022",
       "Archivo combinado: criteria-data.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "geriatria_general",
@@ -1703,7 +1753,8 @@ window.CRITERIA_DATA = [
     "fuente": [
       "Geriatría 2022",
       "Archivo combinado: criteria-data.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "geriatria_sindrome_caidas",
@@ -1735,7 +1786,8 @@ window.CRITERIA_DATA = [
     "fuente": [
       "Geriatría 2022",
       "Archivo combinado: criteria-data.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "geriatria_sindrome_depresivo",
@@ -1774,7 +1826,8 @@ window.CRITERIA_DATA = [
     "fuente": [
       "Geriatría 2022",
       "Archivo combinado: criteria-data.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "geriatria_memoria_cognicion",
@@ -1806,7 +1859,8 @@ window.CRITERIA_DATA = [
     "fuente": [
       "Geriatría 2022",
       "Archivo combinado: criteria-data.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "iu_abordaje_inicial",
@@ -1839,7 +1893,8 @@ window.CRITERIA_DATA = [
     "fuente": [
       "Protocolo de incontinencia urinaria 2022",
       "Archivo combinado: criteria-data.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "iu_ref_2do_3er_nivel",
@@ -1872,7 +1927,8 @@ window.CRITERIA_DATA = [
     "fuente": [
       "Protocolo de incontinencia urinaria 2022",
       "Archivo combinado: criteria-data.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "iu_rehabilitacion",
@@ -1905,7 +1961,8 @@ window.CRITERIA_DATA = [
     "fuente": [
       "Protocolo de incontinencia urinaria 2022",
       "Archivo combinado: criteria-data.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "iu_psicologia",
@@ -1938,7 +1995,8 @@ window.CRITERIA_DATA = [
     "fuente": [
       "Protocolo de incontinencia urinaria 2022",
       "Archivo combinado: criteria-data.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "iu_complicaciones_postquirurgicas",
@@ -1971,7 +2029,8 @@ window.CRITERIA_DATA = [
     "fuente": [
       "Protocolo de incontinencia urinaria 2022",
       "Archivo combinado: criteria-data.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "fisiatria_algias_cronicas_no_referir",
@@ -2009,7 +2068,8 @@ window.CRITERIA_DATA = [
     "fuente": [
       "Criterios referencia Fisiatría nuevos HEP",
       "Archivo combinado: criteria-data.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "fisiatria_amputaciones",
@@ -2041,7 +2101,8 @@ window.CRITERIA_DATA = [
     "fuente": [
       "Criterios referencia Fisiatría nuevos HEP",
       "Archivo combinado: criteria-data.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "fisiatria_pediatrica_defecto_postural",
@@ -2073,7 +2134,8 @@ window.CRITERIA_DATA = [
     "fuente": [
       "Criterios referencia Fisiatría nuevos HEP",
       "Archivo combinado: criteria-data.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "fisiatria_rehab_general_requisitos",
@@ -2110,7 +2172,8 @@ window.CRITERIA_DATA = [
     "fuente": [
       "Criterios referencia Fisiatría nuevos HEP",
       "Archivo combinado: criteria-data.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "fisiatria_ecv_secuelas",
@@ -2142,7 +2205,8 @@ window.CRITERIA_DATA = [
     "fuente": [
       "Criterios referencia Fisiatría nuevos HEP",
       "Archivo combinado: criteria-data.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "fisiatria_lesion_medular_tce",
@@ -2174,7 +2238,8 @@ window.CRITERIA_DATA = [
     "fuente": [
       "Criterios referencia Fisiatría nuevos HEP",
       "Archivo combinado: criteria-data.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "fisiatria_postquirurgicos_ortopedicos",
@@ -2206,7 +2271,8 @@ window.CRITERIA_DATA = [
     "fuente": [
       "Criterios referencia Fisiatría nuevos HEP",
       "Archivo combinado: criteria-data.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "fisiatria_paralisis_facial",
@@ -2238,7 +2304,8 @@ window.CRITERIA_DATA = [
     "fuente": [
       "Criterios referencia Fisiatría nuevos HEP",
       "Archivo combinado: criteria-data.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "paliativos-dolor-cronico-dificil-manejo",
@@ -2270,7 +2337,8 @@ window.CRITERIA_DATA = [
     "fuente": [
       "Referencia por especialista en medicina paliativa o médico tratante de enfermedad dolorosa crónica cuando cumpla criterios. Fuente: Consolidado Cuidados Paliativos CCSS.",
       "Archivo combinado: criteria_data_expanded.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "paliativos-enfermedad-oncologica",
@@ -2302,7 +2370,8 @@ window.CRITERIA_DATA = [
     "fuente": [
       "Todo paciente con patología oncológica puede ser atendido en unidad de control del dolor y cuidados paliativos. Fuente: Consolidado Cuidados Paliativos CCSS.",
       "Archivo combinado: criteria_data_expanded.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "lumbar_trastorno_disco_mielopatia",
@@ -2334,7 +2403,8 @@ window.CRITERIA_DATA = [
     "fuente": [
       "Patología lumbar CCSS 2024-2028",
       "Archivo combinado: criteria-data.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "cefalalgia_manejo_referencia_neurologia",
@@ -2366,7 +2436,8 @@ window.CRITERIA_DATA = [
     "fuente": [
       "Lineamiento cefaleas Neurología CCSS",
       "Archivo combinado: criteria-data.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "neurologia-cefalea-general-2022",
@@ -2398,7 +2469,8 @@ window.CRITERIA_DATA = [
     "fuente": [
       "Fuente: LT.GM.DDSS.AAIP.140522.",
       "Archivo combinado: criteria_data_expanded.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "nut_2025_cancer",
@@ -2444,7 +2516,9 @@ window.CRITERIA_DATA = [
     ],
     "fuente": [
       "L.GM.DDSS.ARSDT-CNN-01092025. Lineamiento de referencia y contrarreferencia a los Servicios de Consulta Externa de Nutrición en los establecimientos de salud de la CCSS. Vigencia 2025-2029."
-    ]
+    ],
+    "clasificacion_motor": "consulta_externa_nutricion",
+    "nota_validacion": "Nutrición se maneja como especialidad de consulta externa por nivel I, II o III. No clasifica casos como Emergencias; si hay inestabilidad, se emite alerta de seguridad para ruta médica correspondiente."
   },
   {
     "id": "nut_2025_desnutricion_perdida_peso",
@@ -2490,7 +2564,9 @@ window.CRITERIA_DATA = [
     ],
     "fuente": [
       "L.GM.DDSS.ARSDT-CNN-01092025. Lineamiento de referencia y contrarreferencia a los Servicios de Consulta Externa de Nutrición en los establecimientos de salud de la CCSS. Vigencia 2025-2029."
-    ]
+    ],
+    "clasificacion_motor": "consulta_externa_nutricion",
+    "nota_validacion": "Nutrición se maneja como especialidad de consulta externa por nivel I, II o III. No clasifica casos como Emergencias; si hay inestabilidad, se emite alerta de seguridad para ruta médica correspondiente."
   },
   {
     "id": "nut_2025_dm",
@@ -2537,7 +2613,9 @@ window.CRITERIA_DATA = [
     ],
     "fuente": [
       "L.GM.DDSS.ARSDT-CNN-01092025. Lineamiento de referencia y contrarreferencia a los Servicios de Consulta Externa de Nutrición en los establecimientos de salud de la CCSS. Vigencia 2025-2029."
-    ]
+    ],
+    "clasificacion_motor": "consulta_externa_nutricion",
+    "nota_validacion": "Nutrición se maneja como especialidad de consulta externa por nivel I, II o III. No clasifica casos como Emergencias; si hay inestabilidad, se emite alerta de seguridad para ruta médica correspondiente."
   },
   {
     "id": "nut_2025_dislipidemias",
@@ -2584,7 +2662,9 @@ window.CRITERIA_DATA = [
     ],
     "fuente": [
       "L.GM.DDSS.ARSDT-CNN-01092025. Lineamiento de referencia y contrarreferencia a los Servicios de Consulta Externa de Nutrición en los establecimientos de salud de la CCSS. Vigencia 2025-2029."
-    ]
+    ],
+    "clasificacion_motor": "consulta_externa_nutricion",
+    "nota_validacion": "Nutrición se maneja como especialidad de consulta externa por nivel I, II o III. No clasifica casos como Emergencias; si hay inestabilidad, se emite alerta de seguridad para ruta médica correspondiente."
   },
   {
     "id": "nut_2025_embarazo",
@@ -2633,7 +2713,9 @@ window.CRITERIA_DATA = [
     ],
     "fuente": [
       "L.GM.DDSS.ARSDT-CNN-01092025. Lineamiento de referencia y contrarreferencia a los Servicios de Consulta Externa de Nutrición en los establecimientos de salud de la CCSS. Vigencia 2025-2029."
-    ]
+    ],
+    "clasificacion_motor": "consulta_externa_nutricion",
+    "nota_validacion": "Nutrición se maneja como especialidad de consulta externa por nivel I, II o III. No clasifica casos como Emergencias; si hay inestabilidad, se emite alerta de seguridad para ruta médica correspondiente."
   },
   {
     "id": "nut_2025_enfermedad_renal",
@@ -2678,7 +2760,9 @@ window.CRITERIA_DATA = [
     ],
     "fuente": [
       "L.GM.DDSS.ARSDT-CNN-01092025. Lineamiento de referencia y contrarreferencia a los Servicios de Consulta Externa de Nutrición en los establecimientos de salud de la CCSS. Vigencia 2025-2029."
-    ]
+    ],
+    "clasificacion_motor": "consulta_externa_nutricion",
+    "nota_validacion": "Nutrición se maneja como especialidad de consulta externa por nivel I, II o III. No clasifica casos como Emergencias; si hay inestabilidad, se emite alerta de seguridad para ruta médica correspondiente."
   },
   {
     "id": "nut_2025_hepatobiliar_pancreas",
@@ -2729,7 +2813,9 @@ window.CRITERIA_DATA = [
     ],
     "fuente": [
       "L.GM.DDSS.ARSDT-CNN-01092025. Lineamiento de referencia y contrarreferencia a los Servicios de Consulta Externa de Nutrición en los establecimientos de salud de la CCSS. Vigencia 2025-2029."
-    ]
+    ],
+    "clasificacion_motor": "consulta_externa_nutricion",
+    "nota_validacion": "Nutrición se maneja como especialidad de consulta externa por nivel I, II o III. No clasifica casos como Emergencias; si hay inestabilidad, se emite alerta de seguridad para ruta médica correspondiente."
   },
   {
     "id": "nut_2025_hta",
@@ -2775,7 +2861,9 @@ window.CRITERIA_DATA = [
     ],
     "fuente": [
       "L.GM.DDSS.ARSDT-CNN-01092025. Lineamiento de referencia y contrarreferencia a los Servicios de Consulta Externa de Nutrición en los establecimientos de salud de la CCSS. Vigencia 2025-2029."
-    ]
+    ],
+    "clasificacion_motor": "consulta_externa_nutricion",
+    "nota_validacion": "Nutrición se maneja como especialidad de consulta externa por nivel I, II o III. No clasifica casos como Emergencias; si hay inestabilidad, se emite alerta de seguridad para ruta médica correspondiente."
   },
   {
     "id": "nut_2025_maltrato_negligencia",
@@ -2821,7 +2909,9 @@ window.CRITERIA_DATA = [
     ],
     "fuente": [
       "L.GM.DDSS.ARSDT-CNN-01092025. Lineamiento de referencia y contrarreferencia a los Servicios de Consulta Externa de Nutrición en los establecimientos de salud de la CCSS. Vigencia 2025-2029."
-    ]
+    ],
+    "clasificacion_motor": "consulta_externa_nutricion",
+    "nota_validacion": "Nutrición se maneja como especialidad de consulta externa por nivel I, II o III. No clasifica casos como Emergencias; si hay inestabilidad, se emite alerta de seguridad para ruta médica correspondiente."
   },
   {
     "id": "nut_2025_menores_12",
@@ -2874,7 +2964,9 @@ window.CRITERIA_DATA = [
     ],
     "fuente": [
       "L.GM.DDSS.ARSDT-CNN-01092025. Lineamiento de referencia y contrarreferencia a los Servicios de Consulta Externa de Nutrición en los establecimientos de salud de la CCSS. Vigencia 2025-2029."
-    ]
+    ],
+    "clasificacion_motor": "consulta_externa_nutricion",
+    "nota_validacion": "Nutrición se maneja como especialidad de consulta externa por nivel I, II o III. No clasifica casos como Emergencias; si hay inestabilidad, se emite alerta de seguridad para ruta médica correspondiente."
   },
   {
     "id": "nut_2025_obesidad",
@@ -2922,7 +3014,9 @@ window.CRITERIA_DATA = [
     ],
     "fuente": [
       "L.GM.DDSS.ARSDT-CNN-01092025. Lineamiento de referencia y contrarreferencia a los Servicios de Consulta Externa de Nutrición en los establecimientos de salud de la CCSS. Vigencia 2025-2029."
-    ]
+    ],
+    "clasificacion_motor": "consulta_externa_nutricion",
+    "nota_validacion": "Nutrición se maneja como especialidad de consulta externa por nivel I, II o III. No clasifica casos como Emergencias; si hay inestabilidad, se emite alerta de seguridad para ruta médica correspondiente."
   },
   {
     "id": "nut_2025_hnn",
@@ -2970,7 +3064,9 @@ window.CRITERIA_DATA = [
     ],
     "fuente": [
       "L.GM.DDSS.ARSDT-CNN-01092025. Lineamiento de referencia y contrarreferencia a los Servicios de Consulta Externa de Nutrición en los establecimientos de salud de la CCSS. Vigencia 2025-2029."
-    ]
+    ],
+    "clasificacion_motor": "consulta_externa_nutricion",
+    "nota_validacion": "Nutrición se maneja como especialidad de consulta externa por nivel I, II o III. No clasifica casos como Emergencias; si hay inestabilidad, se emite alerta de seguridad para ruta médica correspondiente."
   },
   {
     "id": "nut_2025_requisitos_generales",
@@ -3015,7 +3111,9 @@ window.CRITERIA_DATA = [
     ],
     "fuente": [
       "L.GM.DDSS.ARSDT-CNN-01092025. Lineamiento de referencia y contrarreferencia a los Servicios de Consulta Externa de Nutrición en los establecimientos de salud de la CCSS. Vigencia 2025-2029."
-    ]
+    ],
+    "clasificacion_motor": "consulta_externa_nutricion",
+    "nota_validacion": "Nutrición se maneja como especialidad de consulta externa por nivel I, II o III. No clasifica casos como Emergencias; si hay inestabilidad, se emite alerta de seguridad para ruta médica correspondiente."
   },
   {
     "id": "nut_2025_soporte_nutricional",
@@ -3062,7 +3160,9 @@ window.CRITERIA_DATA = [
     ],
     "fuente": [
       "L.GM.DDSS.ARSDT-CNN-01092025. Lineamiento de referencia y contrarreferencia a los Servicios de Consulta Externa de Nutrición en los establecimientos de salud de la CCSS. Vigencia 2025-2029."
-    ]
+    ],
+    "clasificacion_motor": "consulta_externa_nutricion",
+    "nota_validacion": "Nutrición se maneja como especialidad de consulta externa por nivel I, II o III. No clasifica casos como Emergencias; si hay inestabilidad, se emite alerta de seguridad para ruta médica correspondiente."
   },
   {
     "id": "oftalmo_diabetes_fondo_ojo",
@@ -3095,7 +3195,8 @@ window.CRITERIA_DATA = [
     "fuente": [
       "Oftalmología HCN 2024",
       "Archivo combinado: criteria-data.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "oftalmo_estrabismo",
@@ -3127,7 +3228,8 @@ window.CRITERIA_DATA = [
     "fuente": [
       "Oftalmología HCN 2024",
       "Archivo combinado: criteria-data.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "oftalmo-pterigion",
@@ -3159,7 +3261,8 @@ window.CRITERIA_DATA = [
     "fuente": [
       "Fuente: Oftalmología HCN.",
       "Archivo combinado: criteria_data_expanded.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "oftalmo_perdida_visual_subita",
@@ -3191,7 +3294,8 @@ window.CRITERIA_DATA = [
     "fuente": [
       "Oftalmología HCN 2024",
       "Archivo combinado: criteria-data.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "oftalmo_general",
@@ -3229,7 +3333,8 @@ window.CRITERIA_DATA = [
     "fuente": [
       "Protocolo Oftalmología HCN",
       "Archivo combinado: criteria-data.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "oftalmo-referencia-general-hcn",
@@ -3267,7 +3372,8 @@ window.CRITERIA_DATA = [
     "fuente": [
       "Fuente: Protocolo Oftalmología HCN.",
       "Archivo combinado: criteria_data_expanded.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "oftalmo_requisitos_generales",
@@ -3300,7 +3406,8 @@ window.CRITERIA_DATA = [
     "fuente": [
       "Oftalmología HCN 2024",
       "Archivo combinado: criteria-data.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "oftalmo_glaucoma_sospecha",
@@ -3333,7 +3440,8 @@ window.CRITERIA_DATA = [
     "fuente": [
       "Oftalmología HCN 2024",
       "Archivo combinado: criteria-data.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "lumbar_radiculopatia_espondilosis",
@@ -3371,7 +3479,8 @@ window.CRITERIA_DATA = [
     "fuente": [
       "Patología lumbar CCSS 2024-2028",
       "Archivo combinado: criteria-data.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "orl-absceso-periamigdalino",
@@ -3403,7 +3512,8 @@ window.CRITERIA_DATA = [
     "fuente": [
       "Al palpar pueden sentirse fluctuaciones o crépitos, no solo induración. Fuente: ORL 2021.",
       "Archivo combinado: criteria_data_expanded.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "orl-amigdalitis-cronica",
@@ -3435,7 +3545,8 @@ window.CRITERIA_DATA = [
     "fuente": [
       "Fuente: ORL 2021.",
       "Archivo combinado: criteria_data_expanded.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "orl-general-2021",
@@ -3467,7 +3578,8 @@ window.CRITERIA_DATA = [
     "fuente": [
       "Fuente: ORL 2021.",
       "Archivo combinado: criteria_data_expanded.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "pedia_adenopatias_prioridad",
@@ -3499,7 +3611,8 @@ window.CRITERIA_DATA = [
     "fuente": [
       "Pediatría 2020",
       "Archivo combinado: criteria-data.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "pedia_adenopatias_cupo",
@@ -3531,7 +3644,164 @@ window.CRITERIA_DATA = [
     "fuente": [
       "Pediatría 2020",
       "Archivo combinado: criteria-data.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
+  },
+  {
+    "id": "anemia_ped_leve",
+    "especialidad": "Pediatría",
+    "condicion": "Anemia pediátrica leve por probable deficiencia de hierro",
+    "grupo_etario": "Niños y niñas",
+    "prioridad": "Según severidad, estabilidad hemodinámica y respuesta terapéutica",
+    "cie10_sugeridos": [
+      "D50"
+    ],
+    "nivel_referencia_sugerido": "Primer nivel / no referir inicialmente",
+    "severidad": [
+      {
+        "nivel": "Azul",
+        "criterio": "6 meses a <5 años: Hb 10 a 10.9 g/dL.",
+        "decision": "I nivel"
+      },
+      {
+        "nivel": "Azul",
+        "criterio": "5 a <12 años: Hb 11 a 11.4 g/dL.",
+        "decision": "I nivel"
+      },
+      {
+        "nivel": "Azul",
+        "criterio": "12 a <14 años: Hb 11 a 11.9 g/dL.",
+        "decision": "I nivel"
+      },
+      {
+        "nivel": "Naranja",
+        "criterio": "Persiste anemia al final del tratamiento con adherencia adecuada.",
+        "decision": "Pediatría prioritaria"
+      }
+    ],
+    "criterios_referencia": "Manejo inicial en EBAIS. Valorar hemograma integral con VCM bajo, hipocromía y microcitosis. Prescribir hierro elemental polimaltosado 4-6 mg/kg/día durante 4 meses ininterrumpidos. Realizar hemograma al final del tratamiento. Si Hb no normaliza, valorar adherencia; si adherencia adecuada, referir a Pediatría con prioridad.",
+    "signos_alarma_urgencias": "Emergencias aplica únicamente si existe anemia severa con inestabilidad hemodinámica o compromiso clínico importante. La anemia leve y moderada estable se manejan inicialmente en primer nivel con seguimiento.",
+    "examenes_laboratorio": "Hemograma completo. Si persiste anemia: hemograma con reticulocitos, morfología, heces por parásitos seriado x3, sangre oculta en heces y EGO.",
+    "gabinete_requerido": "No aplica de rutina. Según sospecha etiológica o criterio pediátrico.",
+    "requisitos_expediente": "Edad, peso, Hb, VCM/HCM/RDW si disponibles, morfología, síntomas, estabilidad hemodinámica, dosis de hierro mg/kg/día, adherencia, alimentación, fecha de inicio del tratamiento, fecha y resultado de hemograma control, interpretación de prueba terapéutica.",
+    "manejo_previo": "Hierro elemental polimaltosado vía oral 4-6 mg/kg/día para tratamiento. Profilaxis según edad y riesgo. Educación alimentaria y adherencia. Ajustar dosis al peso en cada cita.",
+    "pasos_previos": "Clasificar severidad por edad y Hb; verificar estabilidad; documentar adherencia y dosis; interpretar hemograma completo; decidir seguimiento, Nutrición o Pediatría según algoritmo.",
+    "no_corresponde_o_destino_alterno": "No referir anemia leve sin completar tratamiento y control. No referir anemia moderada estable sin prueba terapéutica, salvo datos clínicos/laboratorio de importancia. Referir a Nutrición si hay problemas alimentarios/adherencia que limitan respuesta.",
+    "observaciones": "Motor v8: anemia pediátrica depende de severidad, estabilidad hemodinámica y respuesta a prueba terapéutica.",
+    "alertas": [
+      "No referir anemia leve de entrada",
+      "Falta hemograma control a 4 meses",
+      "Si persiste con adherencia adecuada: Pediatría"
+    ],
+    "fuente": [
+      "LT.GM.DDSS.310323. Diagnóstico y manejo de anemia ferropénica en niños y niñas en el Primer Nivel de Atención. CCSS. Vigencia 2023-2026."
+    ],
+    "motor_especial": "anemia_pediatrica"
+  },
+  {
+    "id": "anemia_ped_moderada",
+    "especialidad": "Pediatría",
+    "condicion": "Anemia pediátrica moderada y prueba terapéutica",
+    "grupo_etario": "Niños y niñas",
+    "prioridad": "Según severidad, estabilidad hemodinámica y respuesta terapéutica",
+    "cie10_sugeridos": [
+      "D64.9",
+      "D50"
+    ],
+    "nivel_referencia_sugerido": "Primer nivel con prueba terapéutica; Pediatría si falla con adherencia adecuada",
+    "severidad": [
+      {
+        "nivel": "Naranja",
+        "criterio": "6 meses a <5 años: Hb 7 a 9.9 g/dL, estable.",
+        "decision": "I nivel + control 1 mes"
+      },
+      {
+        "nivel": "Naranja",
+        "criterio": "5 a <12 años o 12 a <14 años: Hb 8 a 10.9 g/dL, estable.",
+        "decision": "I nivel + control 1 mes"
+      },
+      {
+        "nivel": "Verde",
+        "criterio": "Prueba terapéutica positiva: Hb aumenta ≥1 g/dL al mes.",
+        "decision": "Continuar I nivel"
+      },
+      {
+        "nivel": "Naranja",
+        "criterio": "Prueba negativa con problemas de adherencia/alimentación.",
+        "decision": "Corregir + Nutrición prioritaria"
+      },
+      {
+        "nivel": "Naranja",
+        "criterio": "Prueba negativa sin problemas de adherencia/alimentación.",
+        "decision": "Pediatría prioritaria"
+      }
+    ],
+    "criterios_referencia": "Indicar hierro elemental polimaltosado 4-6 mg/kg/día. Control de hemograma después de 1 mes completo de terapia oral. Prueba positiva: Hb aumenta ≥1 g/dL; continuar hierro terapéutico hasta normalización y luego 3 meses adicionales. Prueba negativa: revisar adherencia, dosis por kg y alimentación. Si hay problemas de adherencia/alimentación, corregir, referir a Nutrición prioritaria y repetir seguimiento en 1-2 meses. Si no hay problemas de adherencia/alimentación, referir a Pediatría prioritaria manteniendo hierro. Si no normaliza máximo a 4 meses aun con prueba positiva, referir a Pediatría.",
+    "signos_alarma_urgencias": "Emergencias aplica únicamente si existe anemia severa con inestabilidad hemodinámica o compromiso clínico importante. La anemia leve y moderada estable se manejan inicialmente en primer nivel con seguimiento.",
+    "examenes_laboratorio": "Hemograma completo al mes. Para Pediatría: hemograma con reticulocitos, morfología, heces por parásitos seriado x3, sangre oculta en heces y EGO.",
+    "gabinete_requerido": "No aplica de rutina. Según sospecha etiológica o criterio pediátrico.",
+    "requisitos_expediente": "Edad, peso, Hb, VCM/HCM/RDW si disponibles, morfología, síntomas, estabilidad hemodinámica, dosis de hierro mg/kg/día, adherencia, alimentación, fecha de inicio del tratamiento, fecha y resultado de hemograma control, interpretación de prueba terapéutica.",
+    "manejo_previo": "Hierro elemental polimaltosado vía oral 4-6 mg/kg/día para tratamiento. Profilaxis según edad y riesgo. Educación alimentaria y adherencia. Ajustar dosis al peso en cada cita.",
+    "pasos_previos": "Clasificar severidad por edad y Hb; verificar estabilidad; documentar adherencia y dosis; interpretar hemograma completo; decidir seguimiento, Nutrición o Pediatría según algoritmo.",
+    "no_corresponde_o_destino_alterno": "No referir anemia leve sin completar tratamiento y control. No referir anemia moderada estable sin prueba terapéutica, salvo datos clínicos/laboratorio de importancia. Referir a Nutrición si hay problemas alimentarios/adherencia que limitan respuesta.",
+    "observaciones": "Motor v8: anemia pediátrica depende de severidad, estabilidad hemodinámica y respuesta a prueba terapéutica.",
+    "alertas": [
+      "No referir moderada estable sin prueba terapéutica salvo alarma",
+      "Prueba válida solo con ≥1 mes completo de hierro",
+      "Si falla y adherencia adecuada: Pediatría",
+      "Si falla por alimentación/adherencia: Nutrición prioritaria"
+    ],
+    "fuente": [
+      "LT.GM.DDSS.310323. Diagnóstico y manejo de anemia ferropénica en niños y niñas en el Primer Nivel de Atención. CCSS. Vigencia 2023-2026."
+    ],
+    "motor_especial": "anemia_pediatrica"
+  },
+  {
+    "id": "anemia_ped_severa",
+    "especialidad": "Pediatría",
+    "condicion": "Anemia pediátrica severa",
+    "grupo_etario": "Niños y niñas",
+    "prioridad": "Según severidad, estabilidad hemodinámica y respuesta terapéutica",
+    "cie10_sugeridos": [
+      "D64.9",
+      "D50"
+    ],
+    "nivel_referencia_sugerido": "Pediatría prioritaria si estable; Emergencias si inestable",
+    "severidad": [
+      {
+        "nivel": "Naranja",
+        "criterio": "<5 años: Hb <7 g/dL, hemodinámicamente estable.",
+        "decision": "Pediatría prioritaria"
+      },
+      {
+        "nivel": "Naranja",
+        "criterio": ">=5 años: Hb <8 g/dL, hemodinámicamente estable.",
+        "decision": "Pediatría prioritaria"
+      },
+      {
+        "nivel": "Rojo",
+        "criterio": "Anemia severa con inestabilidad hemodinámica o compromiso clínico.",
+        "decision": "Emergencias"
+      }
+    ],
+    "criterios_referencia": "Si está hemodinámicamente estable: indicar hierro elemental polimaltosado 4-6 mg/kg/día por 1 mes y referir a Pediatría con prioridad o comentar con Pediatra según red. Si está hemodinámicamente inestable: referir al Servicio de Emergencias.",
+    "signos_alarma_urgencias": "Emergencias aplica únicamente si existe anemia severa con inestabilidad hemodinámica o compromiso clínico importante. La anemia leve y moderada estable se manejan inicialmente en primer nivel con seguimiento.",
+    "examenes_laboratorio": "Hemograma completo. Para Pediatría: hemograma con reticulocitos, morfología, heces por parásitos seriado x3, sangre oculta en heces y EGO. Según condición clínica, laboratorios urgentes por ruta médica.",
+    "gabinete_requerido": "No aplica de rutina. Según sospecha etiológica o criterio pediátrico.",
+    "requisitos_expediente": "Edad, peso, Hb, VCM/HCM/RDW si disponibles, morfología, síntomas, estabilidad hemodinámica, dosis de hierro mg/kg/día, adherencia, alimentación, fecha de inicio del tratamiento, fecha y resultado de hemograma control, interpretación de prueba terapéutica.",
+    "manejo_previo": "Hierro elemental polimaltosado vía oral 4-6 mg/kg/día para tratamiento. Profilaxis según edad y riesgo. Educación alimentaria y adherencia. Ajustar dosis al peso en cada cita.",
+    "pasos_previos": "Clasificar severidad por edad y Hb; verificar estabilidad; documentar adherencia y dosis; interpretar hemograma completo; decidir seguimiento, Nutrición o Pediatría según algoritmo.",
+    "no_corresponde_o_destino_alterno": "No referir anemia leve sin completar tratamiento y control. No referir anemia moderada estable sin prueba terapéutica, salvo datos clínicos/laboratorio de importancia. Referir a Nutrición si hay problemas alimentarios/adherencia que limitan respuesta.",
+    "observaciones": "Motor v8: anemia pediátrica depende de severidad, estabilidad hemodinámica y respuesta a prueba terapéutica.",
+    "alertas": [
+      "Anemia severa estable: Pediatría prioritaria",
+      "Anemia severa inestable: Emergencias",
+      "No esperar 4 meses en anemia severa"
+    ],
+    "fuente": [
+      "LT.GM.DDSS.310323. Diagnóstico y manejo de anemia ferropénica en niños y niñas en el Primer Nivel de Atención. CCSS. Vigencia 2023-2026."
+    ],
+    "motor_especial": "anemia_pediatrica"
   },
   {
     "id": "pedia_arritmia_cupo",
@@ -3563,7 +3833,8 @@ window.CRITERIA_DATA = [
     "fuente": [
       "Pediatría 2020",
       "Archivo combinado: criteria-data.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "pedia_arritmia_urgencias",
@@ -3595,7 +3866,8 @@ window.CRITERIA_DATA = [
     "fuente": [
       "Pediatría 2020",
       "Archivo combinado: criteria-data.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "pedia_asma",
@@ -3627,7 +3899,8 @@ window.CRITERIA_DATA = [
     "fuente": [
       "Pediatría 2020",
       "Archivo combinado: criteria-data.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "pedia_baja_talla",
@@ -3659,7 +3932,8 @@ window.CRITERIA_DATA = [
     "fuente": [
       "Pediatría 2020",
       "Archivo combinado: criteria-data.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "pedia_bronquiolitis",
@@ -3691,7 +3965,8 @@ window.CRITERIA_DATA = [
     "fuente": [
       "Pediatría 2020",
       "Archivo combinado: criteria-data.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "pedia_cefalea_cupo",
@@ -3723,7 +3998,8 @@ window.CRITERIA_DATA = [
     "fuente": [
       "Pediatría 2020",
       "Archivo combinado: criteria-data.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "pedia_cefalea_prioridad",
@@ -3760,7 +4036,8 @@ window.CRITERIA_DATA = [
     "fuente": [
       "Pediatría 2020",
       "Archivo combinado: criteria-data.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "pedia_crup_recurrente",
@@ -3792,7 +4069,8 @@ window.CRITERIA_DATA = [
     "fuente": [
       "Pediatría 2020",
       "Archivo combinado: criteria-data.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "pedia_dermatitis_atopica",
@@ -3825,7 +4103,8 @@ window.CRITERIA_DATA = [
     "fuente": [
       "Pediatría 2020",
       "Archivo combinado: criteria-data.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "pedia_desnutricion_acupo",
@@ -3862,7 +4141,8 @@ window.CRITERIA_DATA = [
     "fuente": [
       "Pediatría 2020",
       "Archivo combinado: criteria-data.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "pedia_desnutricion_prioridad",
@@ -3894,7 +4174,8 @@ window.CRITERIA_DATA = [
     "fuente": [
       "Pediatría 2020",
       "Archivo combinado: criteria-data.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "pedia_dolor_abdominal_recurrente_prioridad",
@@ -3926,7 +4207,8 @@ window.CRITERIA_DATA = [
     "fuente": [
       "Pediatría 2020",
       "Archivo combinado: criteria-data.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "pedia_dolor_toracico_prioridad",
@@ -3964,7 +4246,8 @@ window.CRITERIA_DATA = [
     "fuente": [
       "Pediatría 2020",
       "Archivo combinado: criteria-data.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "pedia_dolor_toracico_cupo",
@@ -4001,7 +4284,8 @@ window.CRITERIA_DATA = [
     "fuente": [
       "Pediatría 2020",
       "Archivo combinado: criteria-data.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "pedia_no_referir_dolores_crecimiento",
@@ -4033,7 +4317,8 @@ window.CRITERIA_DATA = [
     "fuente": [
       "Pediatría 2020",
       "Archivo combinado: criteria-data.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "pedia_encopresis",
@@ -4065,7 +4350,8 @@ window.CRITERIA_DATA = [
     "fuente": [
       "Pediatría 2020",
       "Archivo combinado: criteria-data.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "pedia_estrenimiento",
@@ -4102,7 +4388,8 @@ window.CRITERIA_DATA = [
     "fuente": [
       "Pediatría 2020",
       "Archivo combinado: criteria-data.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "pedia_hipertrofia_adenoides",
@@ -4134,7 +4421,8 @@ window.CRITERIA_DATA = [
     "fuente": [
       "Pediatría 2020",
       "Archivo combinado: criteria-data.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "pedia_hipertrofia_amigdalas",
@@ -4171,7 +4459,8 @@ window.CRITERIA_DATA = [
     "fuente": [
       "Pediatría 2020",
       "Archivo combinado: criteria-data.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "pedia_ictericia",
@@ -4203,7 +4492,8 @@ window.CRITERIA_DATA = [
     "fuente": [
       "Pediatría 2020",
       "Archivo combinado: criteria-data.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "pedia_itu_prioridad",
@@ -4240,7 +4530,8 @@ window.CRITERIA_DATA = [
     "fuente": [
       "Pediatría 2020",
       "Archivo combinado: criteria-data.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "pedia_itu_acupo",
@@ -4272,7 +4563,8 @@ window.CRITERIA_DATA = [
     "fuente": [
       "Pediatría 2020",
       "Archivo combinado: criteria-data.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "pedia_infeccion_recurrente",
@@ -4304,7 +4596,8 @@ window.CRITERIA_DATA = [
     "fuente": [
       "Pediatría 2020",
       "Archivo combinado: criteria-data.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "pedia_leucopenia_prioridad",
@@ -4336,7 +4629,8 @@ window.CRITERIA_DATA = [
     "fuente": [
       "Pediatría 2020",
       "Archivo combinado: criteria-data.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "pedia_leucopenia_acupo",
@@ -4368,7 +4662,8 @@ window.CRITERIA_DATA = [
     "fuente": [
       "Pediatría 2020",
       "Archivo combinado: criteria-data.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "pedia_macrocefalia_prioridad",
@@ -4400,7 +4695,8 @@ window.CRITERIA_DATA = [
     "fuente": [
       "Pediatría 2020",
       "Archivo combinado: criteria-data.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "pedia_macrocefalia_acupo",
@@ -4432,7 +4728,8 @@ window.CRITERIA_DATA = [
     "fuente": [
       "Pediatría 2020",
       "Archivo combinado: criteria-data.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "pedia_microcefalia_prioridad",
@@ -4464,7 +4761,8 @@ window.CRITERIA_DATA = [
     "fuente": [
       "Pediatría 2020",
       "Archivo combinado: criteria-data.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "pedia_microcefalia_acupo",
@@ -4496,7 +4794,8 @@ window.CRITERIA_DATA = [
     "fuente": [
       "Pediatría 2020",
       "Archivo combinado: criteria-data.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "pedia_hta_presion_elevada",
@@ -4538,7 +4837,55 @@ window.CRITERIA_DATA = [
     "fuente": [
       "PAC HTA niños y niñas 2023",
       "Archivo combinado: criteria-data.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
+  },
+  {
+    "id": "anemia_ped_nutricion_apoyo",
+    "especialidad": "Pediatría",
+    "condicion": "Referencia a Nutrición por anemia ferropénica infantil",
+    "grupo_etario": "Niños y niñas",
+    "prioridad": "Según severidad, estabilidad hemodinámica y respuesta terapéutica",
+    "cie10_sugeridos": [
+      "D50",
+      "Z71.3"
+    ],
+    "nivel_referencia_sugerido": "Nutrición prioritaria como apoyo cuando hay problemas de alimentación/adherencia",
+    "severidad": [
+      {
+        "nivel": "Verde",
+        "criterio": "Problemas de calidad alimentaria, dieta restrictiva, baja ingesta de hierro o inhibidores de absorción.",
+        "decision": "Nutrición"
+      },
+      {
+        "nivel": "Naranja",
+        "criterio": "Anemia moderada con prueba negativa asociada a alimentación/adherencia.",
+        "decision": "Nutrición prioritaria + seguimiento médico"
+      },
+      {
+        "nivel": "Azul",
+        "criterio": "Anemia leve sin barreras alimentarias y manejo médico claro.",
+        "decision": "I nivel médico"
+      }
+    ],
+    "criterios_referencia": "Nutrición se recomienda como apoyo prioritario cuando la falta de respuesta se asocia a adherencia, calidad alimentaria, dieta baja en hierro, uso de inhibidores de absorción o necesidad de educación intensiva. No sustituye Pediatría cuando la falla terapéutica persiste con adherencia adecuada.",
+    "signos_alarma_urgencias": "Emergencias aplica únicamente si existe anemia severa con inestabilidad hemodinámica o compromiso clínico importante. La anemia leve y moderada estable se manejan inicialmente en primer nivel con seguimiento.",
+    "examenes_laboratorio": "Hemograma, datos antropométricos, historia alimentaria, tratamiento indicado, dosis de hierro y adherencia.",
+    "gabinete_requerido": "No aplica de rutina. Según sospecha etiológica o criterio pediátrico.",
+    "requisitos_expediente": "Edad, peso, Hb, VCM/HCM/RDW si disponibles, morfología, síntomas, estabilidad hemodinámica, dosis de hierro mg/kg/día, adherencia, alimentación, fecha de inicio del tratamiento, fecha y resultado de hemograma control, interpretación de prueba terapéutica.",
+    "manejo_previo": "Hierro elemental polimaltosado vía oral 4-6 mg/kg/día para tratamiento. Profilaxis según edad y riesgo. Educación alimentaria y adherencia. Ajustar dosis al peso en cada cita.",
+    "pasos_previos": "Clasificar severidad por edad y Hb; verificar estabilidad; documentar adherencia y dosis; interpretar hemograma completo; decidir seguimiento, Nutrición o Pediatría según algoritmo.",
+    "no_corresponde_o_destino_alterno": "No referir anemia leve sin completar tratamiento y control. No referir anemia moderada estable sin prueba terapéutica, salvo datos clínicos/laboratorio de importancia. Referir a Nutrición si hay problemas alimentarios/adherencia que limitan respuesta.",
+    "observaciones": "Motor v8: anemia pediátrica depende de severidad, estabilidad hemodinámica y respuesta a prueba terapéutica.",
+    "alertas": [
+      "Nutrición no sustituye Pediatría si falla terapéutica con adherencia adecuada",
+      "Educar: hierro no mancha ni daña dientes",
+      "Evitar administrar hierro con café, té o lácteos excepto leche materna"
+    ],
+    "fuente": [
+      "LT.GM.DDSS.310323. Diagnóstico y manejo de anemia ferropénica en niños y niñas en el Primer Nivel de Atención. CCSS. Vigencia 2023-2026."
+    ],
+    "motor_especial": "anemia_pediatrica"
   },
   {
     "id": "pedia_general",
@@ -4570,7 +4917,8 @@ window.CRITERIA_DATA = [
     "fuente": [
       "Pediatría 2020",
       "Archivo combinado: criteria-data.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "pedia_rinitis_alergica_2020",
@@ -4602,7 +4950,8 @@ window.CRITERIA_DATA = [
     "fuente": [
       "Pediatría 2020",
       "Archivo combinado: criteria-data.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "pedia_sincope_prioridad",
@@ -4635,7 +4984,8 @@ window.CRITERIA_DATA = [
     "fuente": [
       "Pediatría 2020",
       "Archivo combinado: criteria-data.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "pedia_sincope_acupo",
@@ -4667,7 +5017,55 @@ window.CRITERIA_DATA = [
     "fuente": [
       "Pediatría 2020",
       "Archivo combinado: criteria-data.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
+  },
+  {
+    "id": "anemia_ped_tamizaje_profilaxis",
+    "especialidad": "Pediatría",
+    "condicion": "Tamizaje y profilaxis de anemia ferropénica en niños y niñas",
+    "grupo_etario": "Niños y niñas",
+    "prioridad": "Según severidad, estabilidad hemodinámica y respuesta terapéutica",
+    "cie10_sugeridos": [
+      "Z13.0",
+      "Z00.1"
+    ],
+    "nivel_referencia_sugerido": "Primer nivel / seguimiento preventivo",
+    "severidad": [
+      {
+        "nivel": "Azul",
+        "criterio": "Hemograma a los 6 meses; solicitud desde consulta de 4 meses; oportuno entre 5 meses 21 días y 9 meses.",
+        "decision": "I nivel"
+      },
+      {
+        "nivel": "Azul",
+        "criterio": "Tamizaje tardío si consulta entre 9 y 12 meses sin hemograma previo.",
+        "decision": "I nivel"
+      },
+      {
+        "nivel": "Azul",
+        "criterio": "Del año a los 12 años: hemograma anual; escenario educativo 4-5 años y niñas de 10 años.",
+        "decision": "I nivel"
+      }
+    ],
+    "criterios_referencia": "Tamizaje con hemograma completo. Menores de un año: realizar a los 6 meses, solicitado desde consulta de 4 meses; oportuno entre 5 meses 21 días y 9 meses; tardío entre 9 y 12 meses. Del año a los 12 años, hemograma anual. Escenario educativo: niños y niñas de 4 y 5 años y niñas de 10 años. Profilaxis: pretérmino o pequeño para edad gestacional 2 mg/kg/día desde 1 mes hasta 12 meses; recién nacido a término 1 mg/kg/día desde 4 meses hasta 12 meses si hemograma normal.",
+    "signos_alarma_urgencias": "Emergencias aplica únicamente si existe anemia severa con inestabilidad hemodinámica o compromiso clínico importante. La anemia leve y moderada estable se manejan inicialmente en primer nivel con seguimiento.",
+    "examenes_laboratorio": "Hemograma completo. Ajuste de Hb por altitud si aplica.",
+    "gabinete_requerido": "No aplica de rutina. Según sospecha etiológica o criterio pediátrico.",
+    "requisitos_expediente": "Edad, peso, Hb, VCM/HCM/RDW si disponibles, morfología, síntomas, estabilidad hemodinámica, dosis de hierro mg/kg/día, adherencia, alimentación, fecha de inicio del tratamiento, fecha y resultado de hemograma control, interpretación de prueba terapéutica.",
+    "manejo_previo": "Hierro elemental polimaltosado vía oral 4-6 mg/kg/día para tratamiento. Profilaxis según edad y riesgo. Educación alimentaria y adherencia. Ajustar dosis al peso en cada cita.",
+    "pasos_previos": "Clasificar severidad por edad y Hb; verificar estabilidad; documentar adherencia y dosis; interpretar hemograma completo; decidir seguimiento, Nutrición o Pediatría según algoritmo.",
+    "no_corresponde_o_destino_alterno": "No referir anemia leve sin completar tratamiento y control. No referir anemia moderada estable sin prueba terapéutica, salvo datos clínicos/laboratorio de importancia. Referir a Nutrición si hay problemas alimentarios/adherencia que limitan respuesta.",
+    "observaciones": "Motor v8: anemia pediátrica depende de severidad, estabilidad hemodinámica y respuesta a prueba terapéutica.",
+    "alertas": [
+      "No duplicar hemograma si ya existe resultado normal en el año",
+      "Interpretación del hemograma debe anotarse en expediente",
+      "Ajustar profilaxis al peso"
+    ],
+    "fuente": [
+      "LT.GM.DDSS.310323. Diagnóstico y manejo de anemia ferropénica en niños y niñas en el Primer Nivel de Atención. CCSS. Vigencia 2023-2026."
+    ],
+    "motor_especial": "anemia_pediatrica"
   },
   {
     "id": "pedia_tdah",
@@ -4699,7 +5097,8 @@ window.CRITERIA_DATA = [
     "fuente": [
       "Pediatría 2020",
       "Archivo combinado: criteria-data.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "pedia_rinitis_alergica_2025",
@@ -4736,7 +5135,8 @@ window.CRITERIA_DATA = [
     "fuente": [
       "Rinitis alérgica niños y niñas 2025-2030",
       "Archivo combinado: criteria-data.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "psicologia_segundo_nivel_criterio_general",
@@ -4768,7 +5168,8 @@ window.CRITERIA_DATA = [
     "fuente": [
       "Lineamiento Psicología 2024",
       "Archivo combinado: criteria-data.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "psicologia-general-2024",
@@ -4805,7 +5206,8 @@ window.CRITERIA_DATA = [
     "fuente": [
       "Fuente: Psicología 2024.",
       "Archivo combinado: criteria_data_expanded.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "psiquiatria_depresion_moderada_grave",
@@ -4843,7 +5245,8 @@ window.CRITERIA_DATA = [
     "fuente": [
       "Psiquiatría 2022",
       "Archivo combinado: criteria-data.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "psiquiatria_psicosis",
@@ -4875,7 +5278,8 @@ window.CRITERIA_DATA = [
     "fuente": [
       "Psiquiatría 2022",
       "Archivo combinado: criteria-data.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "psiquiatria-general-2022",
@@ -4907,7 +5311,8 @@ window.CRITERIA_DATA = [
     "fuente": [
       "Fuente: Psiquiatría 2022.",
       "Archivo combinado: criteria_data_expanded.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "psiquiatria_trastorno_bipolar",
@@ -4941,7 +5346,8 @@ window.CRITERIA_DATA = [
     "fuente": [
       "Psiquiatría 2022",
       "Archivo combinado: criteria-data.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "radiologia-reglas-generales-2021",
@@ -4973,7 +5379,8 @@ window.CRITERIA_DATA = [
     "fuente": [
       "Las boletas sin información suficiente pueden devolverse para aclarar o corregir. Fuente: LT.GM.DDSS.AAIP.280421.",
       "Archivo combinado: criteria_data_expanded.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "urologia-circuncision",
@@ -5005,7 +5412,8 @@ window.CRITERIA_DATA = [
     "fuente": [
       "Fuente: Urología 2021.",
       "Archivo combinado: criteria_data_expanded.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "urologia-cancer-prostata",
@@ -5038,7 +5446,8 @@ window.CRITERIA_DATA = [
     "fuente": [
       "Mayor riesgo en raza negra, mayores de 50 años y antecedente heredofamiliar de primera línea. Fuente: Urología 2021.",
       "Archivo combinado: criteria_data_expanded.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "urologia_epididimitis_orquitis_aguda",
@@ -5070,7 +5479,8 @@ window.CRITERIA_DATA = [
     "fuente": [
       "Urología 2021",
       "Archivo combinado: criteria-data.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "urologia_hpb_luts",
@@ -5102,7 +5512,8 @@ window.CRITERIA_DATA = [
     "fuente": [
       "Urología 2021",
       "Archivo combinado: criteria-data.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "urologia_incontinencia_femenina",
@@ -5135,7 +5546,8 @@ window.CRITERIA_DATA = [
     "fuente": [
       "Urología 2021",
       "Archivo combinado: criteria-data.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "urologia_infertilidad",
@@ -5168,7 +5580,8 @@ window.CRITERIA_DATA = [
     "fuente": [
       "Urología 2021",
       "Archivo combinado: criteria-data.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "urologia-litiasis-renal-colico",
@@ -5205,7 +5618,8 @@ window.CRITERIA_DATA = [
     "fuente": [
       "Fuente: Urología 2021.",
       "Archivo combinado: criteria_data_expanded.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "urologia_orquialgia",
@@ -5242,7 +5656,8 @@ window.CRITERIA_DATA = [
     "fuente": [
       "Urología 2021",
       "Archivo combinado: criteria-data.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "urologia-patologia-escrotal",
@@ -5279,7 +5694,8 @@ window.CRITERIA_DATA = [
     "fuente": [
       "Fuente: Urología 2021.",
       "Archivo combinado: criteria_data_expanded.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "urologia-prostatitis",
@@ -5316,7 +5732,8 @@ window.CRITERIA_DATA = [
     "fuente": [
       "Fuente: Urología 2021.",
       "Archivo combinado: criteria_data_expanded.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "urologia-general-2021",
@@ -5353,7 +5770,8 @@ window.CRITERIA_DATA = [
     "fuente": [
       "Fuente: Urología 2021.",
       "Archivo combinado: criteria_data_expanded.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "urologia-sepsis-urinaria-repeticion",
@@ -5390,7 +5808,8 @@ window.CRITERIA_DATA = [
     "fuente": [
       "Fuente: Urología 2021.",
       "Archivo combinado: criteria_data_expanded.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   },
   {
     "id": "urologia_cancer_prostata",
@@ -5423,6 +5842,7 @@ window.CRITERIA_DATA = [
     "fuente": [
       "Urología 2021",
       "Archivo combinado: criteria-data.js"
-    ]
+    ],
+    "clasificacion_motor": "especialidad_clinica_general"
   }
 ];
